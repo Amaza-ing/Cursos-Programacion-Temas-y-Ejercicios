@@ -262,4 +262,10 @@ console.log(matrix[1][2]); // Salida: 6
 
 Los arrays son una herramienta fundamental en JavaScript para manejar colecciones de datos. Con la amplia gama de métodos y operaciones disponibles, es posible realizar tareas complejas de manera eficiente y sencilla.
 
-En el próximo tema veremos la diferencia entre paso por valor y paso por referencia y cómo afecta eso a cosas como copiar y trabajar con arrays y objetos.
+En el próximo tema veremos cómo se copian los valores en JavaScript y qué ocurre al compartir referencias a arrays y objetos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Arrays.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-06-Arrays)

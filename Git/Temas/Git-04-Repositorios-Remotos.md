@@ -157,3 +157,9 @@ GitHub permite colaborar en proyectos mediante diversas herramientas como **fork
 ---
 
 En el próximo tema, exploraremos **cómo trabajar con etiquetas (tags) y releases en Git para gestionar versiones del código de manera eficiente**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-Repositorios-Remotos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-04-Repositorios-Remotos)

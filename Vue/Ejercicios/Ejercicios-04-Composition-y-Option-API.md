@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 4: Composition API vs Option API**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre Composition API y Option API en Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre Composition API y Option API en Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -205,5 +205,65 @@ p {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Traduce una acción a Options API
+
+Reescribe `const saldo = ref(1)` y una función que lo incremente usando `data` y `methods`.
+
+<details><summary>Mostrar solución</summary>
+
+`export default { data() { return { saldo: 1 } }, methods: { sumar() { this.saldo++ } } }`. Un clic en `sumar` deja el saldo en 2.
+
+</details>
+
+---
+
+## Ejercicio 7. Traduce una propiedad calculada
+
+Convierte un `computed` de Options API que duplica `this.aforo` en código de `script setup`.
+
+<details><summary>Mostrar solución</summary>
+
+Importa `ref` y `computed`. Con `const aforo = ref(8)` usa `const doble = computed(() => aforo.value * 2)`. La plantilla mostrará 16.
+
+</details>
+
+---
+
+## Ejercicio 8. Distingue acceso en script y plantilla
+
+En Composition API un ref se llama `sala`. Indica cómo asignar «Sur» desde una función y cómo mostrarlo en la plantilla.
+
+<details><summary>Mostrar solución</summary>
+
+En el script usa `sala.value = 'Sur'`. Como ref de nivel superior, en la plantilla se lee con `{{ sala }}`.
+
+</details>
+
+---
+
+## Ejercicio 9. Conserva datos por instancia
+
+Crea dos contadores con Options API. Asegura que al pulsar uno el otro siga en cero.
+
+<details><summary>Mostrar solución</summary>
+
+`data() { return { visitas: 0 } }` genera un objeto por instancia. El manejador puede hacer `this.visitas++`.
+
+</details>
+
+---
+
+## Ejercicio 10. Compara el resultado observable
+
+Implementa el mismo aviso de abierto o cerrado en ambas API. ¿Qué comprobarías para saber si son equivalentes?
+
+<details><summary>Mostrar solución</summary>
+
+Una versión puede usar `data() { return { abierto: false } }` y la otra `const abierto = ref(false)`. Con la misma plantilla y un botón que alterne el valor deben producir «Cerrado», «Abierto», «Cerrado».
 
 </details>

@@ -155,3 +155,9 @@ SELECT * FROM customers WHERE customer_id = 5;
 ---
 
 En el próximo tema aprenderemos a realizar **consultas avanzadas con SELECT y condiciones usando WHERE, ORDER BY, LIMIT y operadores lógicos.**
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-datos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-05-Datos)

@@ -153,3 +153,9 @@ El elemento `<div>` se utiliza como un contenedor genérico sin significado sem�
 ---
 
 En el próximo tema, exploraremos **el uso de accesibilidad en HTML**, incluyendo atributos como `aria-label` y buenas prácticas para mejorar la experiencia de usuario.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11-Semantico.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-11-Semantico)

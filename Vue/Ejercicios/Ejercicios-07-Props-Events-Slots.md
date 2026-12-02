@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 7: Comunicación entre Componentes - Props, Component Events y Slots**
 
-A continuación, encontrarás 7 ejercicios prácticos sobre comunicación entre componentes en Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre comunicación entre componentes en Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -232,5 +232,41 @@ button {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 8. Ofrece contenido de reserva
+
+Un componente de aviso debe mostrar «Sin avisos» si el padre no proporciona contenido.
+
+<details><summary>Mostrar solución</summary>
+
+En el hijo usa `<slot>Sin avisos</slot>`. Comprueba tanto `<Aviso />` como `<Aviso>Cierre a las seis</Aviso>`.
+
+</details>
+
+---
+
+## Ejercicio 9. Declara una entrada obligatoria
+
+Una ficha necesita siempre una propiedad numérica `aforo`. Declárala y pásale el número 12 desde el padre.
+
+<details><summary>Mostrar solución</summary>
+
+En `script setup` usa `defineProps({ aforo: { type: Number, required: true } })`. El padre escribe `<Ficha :aforo="12" />`.
+
+</details>
+
+---
+
+## Ejercicio 10. Devuelve una selección al padre
+
+Un hijo recibe un código por prop y el padre debe decidir qué hacer al confirmarlo. Evita modificar la prop en el hijo.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `const emit = defineEmits(['confirmar'])` y llama a `emit('confirmar', props.codigo)` con `props` obtenido de `defineProps`. El padre escucha `@confirmar="seleccionar"`.
 
 </details>

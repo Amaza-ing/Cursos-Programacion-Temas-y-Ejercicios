@@ -62,11 +62,11 @@ https://github.com/
 
 ### 3.2. Acceso a GitHub Copilot
 
-GitHub Copilot requiere acceso mediante una suscripción, licencia educativa, licencia de empresa o activación dentro de una organización.
+Inicia sesión con una cuenta de GitHub que tenga acceso a Copilot. Para las primeras pruebas se puede usar Copilot Free dentro de sus límites. Una licencia educativa, individual de pago o de la organización puede habilitar otras funciones. [Planes de GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans)
 
 Dependiendo del contexto del curso, puede ocurrir una de estas situaciones:
 
-- Tienes una suscripción individual.
+- Usas el plan gratuito o una suscripción individual de pago.
 - Tu empresa o centro de formación te ha asignado una licencia.
 - Usas una cuenta educativa con acceso a Copilot.
 - El profesor proporciona instrucciones concretas para acceder durante la formación.
@@ -785,3 +785,9 @@ A partir del siguiente tema empezaremos a trabajar con una de las partes más im
 - Installing the GitHub Copilot extension: `https://docs.github.com/copilot/managing-copilot/configure-personal-settings/installing-the-github-copilot-extension-in-your-environment`
 - Getting code suggestions in your IDE: `https://docs.github.com/copilot/using-github-copilot/getting-code-suggestions-in-your-ide-with-github-copilot`
 - Troubleshooting GitHub Copilot: `https://docs.github.com/copilot/troubleshooting-github-copilot/troubleshooting-common-issues-with-github-copilot`
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-Instalación.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-04-Instalaci%C3%B3n)

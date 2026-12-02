@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 6 ejercicios prácticos sobre unidades de medida en CSS.
+A continuación, encontrarás 10 ejercicios prácticos sobre unidades de medida en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -150,5 +150,53 @@ Define un contenedor flexible con `width: 80%`, `max-width: 600px` y `min-width:
 ```html
 <div class="responsive-box">Este contenedor es flexible.</div>
 ```
+
+</details>
+
+---
+
+### Ejercicio 7. Calcula un tamaño relativo
+
+La raíz mide 16 px. Una nota usa `font-size: 1.25rem`. Calcula el tamaño y compruébalo en el inspector.
+
+<details><summary>Mostrar solución</summary>
+
+`1.25 × 16 = 20` px. Si cambias la raíz a 20 px, la misma nota pasa a 25 px.
+
+</details>
+
+---
+
+### Ejercicio 8. Sigue dos niveles de texto
+
+Un bloque mide 20 px de fuente y su hijo usa `font-size: 0.8em`. ¿Qué tamaño tendrá un nieto que repita la regla?
+
+<details><summary>Mostrar solución</summary>
+
+El hijo mide 16 px y el nieto 12,8 px. Para `font-size`, cada `em` toma como referencia el tamaño heredado.
+
+</details>
+
+---
+
+### Ejercicio 9. Limita una columna de lectura
+
+Haz que una columna ocupe el 90 % del contenedor sin superar 40 rem.
+
+<details><summary>Mostrar solución</summary>
+
+`.lectura { width: 90%; max-width: 40rem; }`. En un contenedor estrecho manda el porcentaje y en uno amplio entra el límite.
+
+</details>
+
+---
+
+### Ejercicio 10. Relaciona longitud y ventana
+
+Comprueba el ancho de una franja de `25vw` con ventanas de 800 y 1200 píxeles CSS.
+
+<details><summary>Mostrar solución</summary>
+
+La franja mide aproximadamente 200 y 300 px respectivamente. Prueba los dos anchos en el modo de diseño adaptable.
 
 </details>

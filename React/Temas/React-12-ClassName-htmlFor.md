@@ -152,8 +152,10 @@ En React se usa:
 En React, los booleanos se pueden escribir de forma corta:
 
 ```js
-<input disabled />
-<input required />
+<>
+  <input disabled />
+  <input required />
+</>
 ```
 
 Y también de forma dinámica:
@@ -169,8 +171,10 @@ Y también de forma dinámica:
 En inputs **no controlados**, se usan:
 
 ```js
-<input defaultValue="Hello" />
-<input type="checkbox" defaultChecked />
+<>
+  <input defaultValue="Hello" />
+  <input type="checkbox" defaultChecked />
+</>
 ```
 
 Esto es útil cuando:
@@ -182,7 +186,7 @@ Esto es útil cuando:
 
 ### **4.7. `dangerouslySetInnerHTML` (caso avanzado)**
 
-A veces necesitas insertar HTML que viene de fuera (por ejemplo, de una API). React lo bloquea por seguridad, y exige usar esta propiedad.
+Si escribes `{html}` dentro de un componente, React muestra las etiquetas como texto. En este ejemplo, `dangerouslySetInnerHTML` interpreta una cadena escrita por nosotros y pone la palabra en negrita.
 
 ```js
 function HtmlBlock() {
@@ -194,7 +198,7 @@ function HtmlBlock() {
 export default HtmlBlock;
 ```
 
-> Nota: úsalo con cuidado, porque puede causar problemas de seguridad (XSS) si el HTML no está sanitizado.
+Usa esta propiedad solo con HTML de confianza. Si la cadena contiene contenido de terceros, hay que sanearlo antes de insertarlo.
 
 ---
 
@@ -277,3 +281,9 @@ Debe ser un objeto:
 ---
 
 En el próximo tema veremos **Props Hijo a Padre y Elevar el Estado**, para que un componente hijo pueda comunicar información al padre mediante funciones.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-12-ClassName-htmlFor)

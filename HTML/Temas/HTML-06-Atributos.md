@@ -138,3 +138,9 @@ En este caso:
 ---
 
 En el próximo tema, exploraremos **los enlaces en HTML**, su sintaxis, atributos y cómo crear vínculos dentro y fuera de una página web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Atributos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-06-Atributos)

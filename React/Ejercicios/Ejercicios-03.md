@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 3: Componentes en React**
 
-A continuación, encontrarás **8 ejercicios prácticos** sobre componentes en React.
+A continuación, encontrarás **10 ejercicios prácticos** sobre componentes en React.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -350,5 +350,29 @@ Marca la opción más recomendable en cada caso:
 1. b) `Navbar.jsx` (PascalCase).
 2. b) Uno por archivo.
 3. b) Ser pequeño y con una responsabilidad clara.
+
+</details>
+
+---
+
+## Ejercicio 9. Distingue componente y etiqueta
+
+Una función `Aviso` devuelve un párrafo, pero el padre usa `<aviso />`. Corrige el uso para que React llame a la función.
+
+<details><summary>Mostrar solución</summary>
+
+Importa `Aviso` y renderiza `<Aviso />`. El nombre con mayúscula identifica la referencia al componente.
+
+</details>
+
+---
+
+## Ejercicio 10. Devuelve contenido en varias líneas
+
+Una función coloca `return` en una línea y el JSX en la siguiente. Consigue que muestre dos párrafos.
+
+<details><summary>Mostrar solución</summary>
+
+Empieza `return (` en la misma línea y agrupa los párrafos en un fragmento, por ejemplo `return (<><p>Hoy</p><p>Mañana</p></>);`.
 
 </details>

@@ -225,3 +225,9 @@ Ejemplo correcto:
 ---
 
 En el próximo tema veremos **useState**, que nos permitirá guardar información en el componente y actualizar la UI cuando cambie.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-06-Eventos)

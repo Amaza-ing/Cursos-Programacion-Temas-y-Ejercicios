@@ -159,3 +159,9 @@ div {
 ---
 
 En el próximo tema, exploraremos **tipografías y fuentes en CSS**, incluyendo cómo personalizar textos y utilizar fuentes externas.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-Colores-y-Background.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-05-Colores-y-Background)

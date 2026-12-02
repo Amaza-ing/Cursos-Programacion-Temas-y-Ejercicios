@@ -140,3 +140,9 @@ console.log(`Número de visitas: ${visits}`);
 El uso de `localStorage` y `sessionStorage` permite mejorar la experiencia del usuario almacenando datos de manera rápida y sencilla sin necesidad de bases de datos. Se debe usar con precaución, ya que los datos son accesibles desde el navegador del usuario y no deben contener información sensible como contraseñas o tokens de seguridad.
 
 En el próximo tema veremos algunas curiosidades y comportamientos extraños en JavaScript.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-14-localStorage.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-14-localStorage)

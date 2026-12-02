@@ -110,3 +110,9 @@ SHOW TRIGGERS;
 ---
 
 En el próximo tema aprenderemos a **crear y usar funciones** y veremos la diferencia con los procedimientos almacenados.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-triggers.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-12-Triggers)

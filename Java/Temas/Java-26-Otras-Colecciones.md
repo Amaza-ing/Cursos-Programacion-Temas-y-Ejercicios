@@ -1053,3 +1053,7 @@ Cada estructura está pensada para un tipo de problema.
 Saber distinguir estos casos es muy importante porque, en proyectos reales, la elección de la colección adecuada simplifica mucho el código y evita errores innecesarios.
 
 ---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-26-Otras-Colecciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-26-Otras-Colecciones)

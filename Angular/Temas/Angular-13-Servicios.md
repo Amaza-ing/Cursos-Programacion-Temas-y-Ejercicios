@@ -121,6 +121,7 @@ import { UserService } from "../services/user.service";
 
 @Component({
   selector: "app-user",
+  templateUrl: "./user.component.html",
 })
 export class UserComponent {
   constructor(public userService: UserService) {}
@@ -183,3 +184,9 @@ Aquí se usa:
 ---
 
 En el próximo tema, exploraremos **cómo usar el Router para crear rutas en una SPA y cómo usar RouterLink para crear enlaces**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-Servicios.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-13-Servicios)

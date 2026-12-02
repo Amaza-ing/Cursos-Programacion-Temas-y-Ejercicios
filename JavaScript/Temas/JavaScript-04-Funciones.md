@@ -381,3 +381,9 @@ greetPerson(fullName); // Salida: ¡Hola, Laura García!
 Las funciones son esenciales en JavaScript para estructurar y reutilizar código. Dominar los diferentes tipos y técnicas para modularizar mejorará la eficiencia y legibilidad de tus proyectos.
 
 En el próximo tema, exploraremos los **objetos** y cómo representan datos más complejos en JavaScript.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-Funciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-04-Funciones)

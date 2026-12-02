@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 9: Funciones Avanzadas en JavaScript**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre funciones avanzadas en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre funciones avanzadas en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -120,5 +120,65 @@ function factorial(n) {
 
 console.log(factorial(5)); // Salida: 120
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Crea contadores independientes
+
+Dos mostradores usan la misma fábrica de contadores. Haz que uno registre dos visitas sin cambiar el otro.
+
+<details><summary>Mostrar solución</summary>
+
+`function contador() { let n = 0; return () => ++n; }`. Con `const a = contador(), b = contador();` las llamadas `a(), a(), b()` dan 1, 2 y 1.
+
+</details>
+
+---
+
+### Ejercicio 7. Configura una tarifa por etapas
+
+Crea una función que reciba el precio por hora y devuelva otra que calcule el coste según las horas.
+
+<details><summary>Mostrar solución</summary>
+
+`const tarifa = precio => horas => precio * horas;`. `tarifa(8)(3)` devuelve 24.
+
+</details>
+
+---
+
+### Ejercicio 8. Evita un efecto lateral
+
+Una función debe añadir una sala a la lista sin modificar la lista recibida.
+
+<details><summary>Mostrar solución</summary>
+
+`const agregar = (salas, sala) => [...salas, sala];`. Con una lista vacía, el resultado tiene una sala y la entrada sigue vacía.
+
+</details>
+
+---
+
+### Ejercicio 9. Localiza el caso base
+
+Calcula la suma de los enteros desde 1 hasta un `n` entero no negativo mediante recursión.
+
+<details><summary>Mostrar solución</summary>
+
+`function suma(n) { return n === 0 ? 0 : n + suma(n - 1); }`. Prueba 0 y 3, que producen 0 y 6.
+
+</details>
+
+---
+
+### Ejercicio 10. Compón dos operaciones
+
+Una etiqueta necesita quitar espacios exteriores y después convertir a minúsculas. Reúne las dos operaciones sin repetirlas.
+
+<details><summary>Mostrar solución</summary>
+
+`const componer = (f, g) => x => g(f(x)); const etiqueta = componer(s => s.trim(), s => s.toLowerCase());`. `etiqueta("  SOL ")` da «sol».
 
 </details>

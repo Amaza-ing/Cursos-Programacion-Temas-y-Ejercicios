@@ -493,3 +493,9 @@ No se puede, porque una subclase no puede sobrescribir algo privado.
 ---
 
 En el siguiente tema veremos **interfaces**, que son otra forma (muy común en Java) de definir contratos, y compararemos cuándo conviene usar interfaces vs clases abstractas.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-20-Clases-Abstractas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-20-Clases-Abstractas)

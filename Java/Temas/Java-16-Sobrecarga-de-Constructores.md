@@ -452,3 +452,9 @@ Por eso el patrón recomendado es:
 ---
 
 En el siguiente tema seguiremos profundizando en POO con conceptos como **`static`**, miembros de clase vs instancia, y patrones comunes para organizar modelos en proyectos reales.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-16-Sobrecarga-de-Constructores.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-16-Sobrecarga-de-Constructores)

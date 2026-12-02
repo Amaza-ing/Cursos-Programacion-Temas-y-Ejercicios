@@ -5,7 +5,7 @@
 En Angular, la comunicación entre componentes es clave para la construcción de aplicaciones escalables. Existen varias formas de pasar datos entre componentes, pero las más comunes son:
 
 - `@Input()` y `@Output()`, que permiten la comunicación entre un componente padre y un componente hijo.
-- Las **Signals** `input` y `output`, que son una alternativa más eficiente introducida en Angular 17 y estable desde Angular 19.
+- Las funciones `input()` y `output()`, estables desde Angular 19. La primera declara una entrada de tipo señal y la segunda un emisor de eventos.
 
 En este tema, exploraremos cómo utilizar estas técnicas para la comunicación entre componentes.
 
@@ -42,9 +42,11 @@ export class ChildComponent {
 
 ```ts
 import { Component } from "@angular/core";
+import { ChildComponent } from "../child/child.component";
 
 @Component({
   selector: "app-parent",
+  imports: [ChildComponent],
   templateUrl: "./parent.component.html",
 })
 export class ParentComponent {
@@ -100,9 +102,11 @@ export class ChildComponent {
 
 ```ts
 import { Component } from "@angular/core";
+import { ChildComponent } from "../child/child.component";
 
 @Component({
   selector: "app-parent",
+  imports: [ChildComponent],
   templateUrl: "./parent.component.html",
 })
 export class ParentComponent {
@@ -127,9 +131,9 @@ export class ParentComponent {
 
 ---
 
-## **4. Comunicación con Signals `input` y `output`**
+## **4. Comunicación con `input()` y `output()`**
 
-En Angular 17.1 y 17.3 se introdujeron, respectivamente, `input()` y `output()` (estables desde Angular 19), una alternativa más optimizada a `@Input()` y `@Output()`.
+En Angular 17.1 y 17.3 se introdujeron, respectivamente, `input()` y `output()` (estables desde Angular 19), dos formas de declarar la comunicación del componente. La entrada se lee con `message()` y la salida se emite con `.emit()`.
 
 ### **Ejemplo de `input()`**
 
@@ -191,9 +195,11 @@ export class ChildComponent {
 
 ```ts
 import { Component } from "@angular/core";
+import { ChildComponent } from "../child/child.component";
 
 @Component({
   selector: "app-parent",
+  imports: [ChildComponent],
   templateUrl: "./parent.component.html",
 })
 export class ParentComponent {
@@ -211,21 +217,25 @@ export class ParentComponent {
 
 ## **5. Comparación entre `@Input/@Output` y `input()/output()`**
 
-| **Característica**      | **@Input/@Output**        | **input()/output()**         |
-| ----------------------- | ------------------------- | ---------------------------- |
-| Forma de declarar       | Decoradores en la clase   | Variables dentro de la clase |
-| Reactividad             | No reactivo por defecto   | Reactivo automáticamente     |
-| Facilidad de uso        | Más conocido y compatible | Más eficiente en rendimiento |
-| Requiere `EventEmitter` | Sí                        | No                           |
+| Operación | Decoradores | Funciones de inicialización |
+| --- | --- | --- |
+| Leer la entrada | `message` | `message()` |
+| Declarar la salida | `@Output() emittedMsg = new EventEmitter<string>()` | `emittedMsg = output<string>()` |
+| Enviar el evento | `emittedMsg.emit(texto)` | `emittedMsg.emit(texto)` |
 
 ---
 
 ## **6. Conclusión**
 
 - `@Input()` y `@Output()` son la forma clásica de comunicación entre componentes en Angular.
-- `input()` y `output()` introducen una forma más eficiente y reactiva de manejar el flujo de datos.
-- La elección entre ambos depende de la compatibilidad con versiones anteriores y la optimización de rendimiento.
+- El padre actualiza la entrada mediante un enlace y escucha la salida con `(emittedMsg)`. En los ejemplos se supone que `parent` y `child` son carpetas hermanas.
 
 ---
 
 En el próximo tema, exploraremos el **constructor y el ngOnInit** y cómo influyen en el ciclo de vida del componente
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Input-Output.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-06-Input-Output)

@@ -165,3 +165,9 @@ npm run dev
 ---
 
 En el siguiente tema exploraremos **los componentes en Vue.js**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-Introduccion.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-01-Introduccion)

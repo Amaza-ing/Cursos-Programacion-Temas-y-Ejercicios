@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre colores y fondos en CSS.
+A continuación, encontrarás 10 ejercicios prácticos sobre colores y fondos en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -110,5 +110,65 @@ div {
 ```html
 <div>Este es un contenedor con una imagen de fondo fija.</div>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Colorea solo la superficie
+
+Aplica un fondo azul al 50 % sobre blanco conservando el texto negro completamente opaco.
+
+<details><summary>Mostrar solución</summary>
+
+`.cartel { background-color: rgb(0 80 200 / 50%); color: black; }`. La transparencia afecta únicamente al fondo.
+
+</details>
+
+---
+
+### Ejercicio 7. Repite una trama horizontal
+
+Usa la imagen local `puntos.png` como franja repetida solo a lo ancho de una cabecera.
+
+<details><summary>Mostrar solución</summary>
+
+`.cabecera { background-image: url("puntos.png"); background-repeat: repeat-x; }`.
+
+</details>
+
+---
+
+### Ejercicio 8. Ajusta una foto completa
+
+En una caja cuadrada muestra completa una foto rectangular sin deformarla.
+
+<details><summary>Mostrar solución</summary>
+
+`background-size: contain; background-position: center; background-repeat: no-repeat;` conserva la proporción. Puede quedar espacio a los lados o arriba y abajo.
+
+</details>
+
+---
+
+### Ejercicio 9. Cubre un panel
+
+El mismo panel debe quedar cubierto incluso si se recortan los extremos de la imagen. ¿Qué propiedad cambiarías?
+
+<details><summary>Mostrar solución</summary>
+
+Sustituye `contain` por `cover`. Con `background-position: center` el recorte se reparte alrededor del centro.
+
+</details>
+
+---
+
+### Ejercicio 10. Comprueba el color alternativo
+
+Una banda con imagen debe seguir distinguiéndose si no carga el archivo. Prepara la hoja y prueba una ruta inexistente.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `background-color: navy; color: white;` junto a `background-image`. Al fallar la imagen quedan el fondo marino y el texto blanco.
 
 </details>

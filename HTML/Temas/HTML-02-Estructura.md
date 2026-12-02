@@ -113,3 +113,9 @@ Para crear un archivo HTML en tu computadora:
 ---
 
 En el próximo tema, aprenderemos sobre **los elementos en línea y en bloque en HTML**, fundamentales para el desarrollo web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Estructura.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-02-Estructura)

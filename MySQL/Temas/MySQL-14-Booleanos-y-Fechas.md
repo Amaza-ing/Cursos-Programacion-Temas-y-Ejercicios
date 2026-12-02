@@ -149,3 +149,9 @@ SELECT * FROM customers WHERE is_active = 1;
 ---
 
 En el siguiente tema aprenderemos a **crear subconsultas y a utilizar WITH**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-14-funciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-14-Booleanos-y-Fechas)

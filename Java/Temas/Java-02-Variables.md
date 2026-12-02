@@ -507,3 +507,9 @@ boolean canAccess;
 ---
 
 En el próximo tema aprenderás a trabajar con **operadores y expresiones**, para empezar a calcular, comparar y construir condiciones en Java.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Variables.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-02-Variables)

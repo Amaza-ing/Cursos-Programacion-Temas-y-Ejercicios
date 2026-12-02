@@ -209,3 +209,75 @@ deleteUser(id: number) {
 ```
 
 </details>
+
+---
+
+### Ejercicio 5. Tipa la respuesta
+
+La API de salas devuelve objetos con `id` numérico y `nombre`. Declara una petición que espere esa lista.
+
+<details><summary>Mostrar solución</summary>
+
+Con `interface Sala { id: number; nombre: string }` usa `this.http.get<Sala[]>('/api/salas')`. La anotación describe la forma esperada.
+
+</details>
+
+---
+
+### Ejercicio 6. Activa la petición
+
+Una llamada a `http.get` está preparada y en la pestaña Red no aparece nada. Haz que la vista consuma una vez el resultado.
+
+<details><summary>Mostrar solución</summary>
+
+Suscríbete con `this.http.get<Sala[]>('/api/salas').subscribe(salas => this.salas = salas)` o utiliza `async` en la plantilla.
+
+</details>
+
+---
+
+### Ejercicio 7. Envía un filtro
+
+Solicita a `/api/salas` solo las salas de la planta 2 usando parámetros de consulta.
+
+<details><summary>Mostrar solución</summary>
+
+`this.http.get<Sala[]>('/api/salas', { params: { planta: '2' } })` produce una petición cuya consulta incluye `planta=2` al suscribirse.
+
+</details>
+
+---
+
+### Ejercicio 8. Separa vacío y error
+
+Una consulta puede devolver `[]` o fallar con 503. Distingue los dos casos en el componente.
+
+<details><summary>Mostrar solución</summary>
+
+En `subscribe({ next: salas => this.salas = salas, error: () => this.aviso = 'Servicio no disponible' })` el array vacío pasa por `next`. Presenta el aviso solo en la rama de error.
+
+</details>
+
+---
+
+### Ejercicio 9. Recupera el estado HTTP
+
+Necesitas saber si un alta obtiene el estado 201 además de la sala creada. Solicita la respuesta completa.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `this.http.post<Sala>('/api/salas', datos, { observe: 'response' })`. Al suscribirte puedes consultar `respuesta.status` y `respuesta.body`.
+
+</details>
+
+---
+
+### Ejercicio 10. Configura el cliente standalone
+
+Un proyecto standalone no puede inyectar `HttpClient`. Identifica el proveedor necesario.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `provideHttpClient()` a los `providers` de la configuración de aplicación. Impórtalo desde `@angular/common/http`.
+
+</details>

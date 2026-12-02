@@ -177,3 +177,9 @@ git rebase --abort
 ---
 
 En el próximo tema, aprenderemos sobre **repositorios remotos, `git push`, `git pull` y la colaboración en GitHub**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-Ramas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-03-Ramas)

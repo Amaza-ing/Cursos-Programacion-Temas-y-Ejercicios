@@ -120,3 +120,9 @@ En este caso:
 ---
 
 En el siguiente tema, exploraremos las signals y las nuevas formas de gestionar la reactividad en Angular.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-if-for.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-04-Control-de-Flujo)

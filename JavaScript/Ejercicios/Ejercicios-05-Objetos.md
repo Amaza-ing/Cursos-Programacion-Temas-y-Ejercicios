@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 5: Objetos en JavaScript**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre el uso de objetos en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre el uso de objetos en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -96,5 +96,65 @@ const { title, author } = book;
 console.log(title); // Salida: Cien años de soledad
 console.log(author); // Salida: Gabriel García Márquez
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Lee una clave variable
+
+Obtén el horario de `{ lunes: 9, martes: 11 }` cuando el día llega en una variable.
+
+<details><summary>Mostrar solución</summary>
+
+`const dia = "martes"; console.log(horarios[dia]);` muestra 11. `horarios.dia` buscaría la clave literal «dia».
+
+</details>
+
+---
+
+### Ejercicio 7. Enumera solo las claves
+
+De `{ sala: "A", planta: 2 }` obtén la lista de nombres de propiedad.
+
+<details><summary>Mostrar solución</summary>
+
+`Object.keys(ficha)` devuelve `["sala", "planta"]` para ese objeto.
+
+</details>
+
+---
+
+### Ejercicio 8. Distingue propiedad ausente y cero
+
+Una ficha tiene `plazas: 0`. Comprueba si la propiedad existe sin interpretar su valor como falso.
+
+<details><summary>Mostrar solución</summary>
+
+`Object.hasOwn(ficha, "plazas")` devuelve `true` y también distingue una ficha vacía.
+
+</details>
+
+---
+
+### Ejercicio 9. Conserva el receptor
+
+Crea un objeto con `titulo` y un método que devuelva ese mismo título mediante `this`.
+
+<details><summary>Mostrar solución</summary>
+
+`const sala = { titulo: "Patio", leer() { return this.titulo; } };`. `sala.leer()` devuelve «Patio».
+
+</details>
+
+---
+
+### Ejercicio 10. Renombra al extraer
+
+Extrae la propiedad `nombre` de `{ nombre: "Norte" }` usando una variable llamada `destino`.
+
+<details><summary>Mostrar solución</summary>
+
+`const { nombre: destino } = ficha;` guarda «Norte» en `destino` sin cambiar el objeto.
 
 </details>

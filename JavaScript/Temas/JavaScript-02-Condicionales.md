@@ -393,3 +393,9 @@ Comprender los conceptos de **truthy** y **falsy** en JavaScript es esencial par
 Las estructuras condicionales son fundamentales para el control del flujo en JavaScript. Saber cuándo usar `if/else`, `switch` o el operador ternario te permitirá escribir código más limpio y eficiente.
 
 En el próximo tema, profundizaremos en los **bucles** y cómo iterar sobre datos en JavaScript.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Condicionales.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-02-Condicionales)

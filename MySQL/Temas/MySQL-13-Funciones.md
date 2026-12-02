@@ -131,3 +131,9 @@ DROP FUNCTION IF EXISTS precio_con_iva;
 ---
 
 En el siguiente tema aprenderemos a **trabajar con variables booleanas y de tipo fecha**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-funciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-13-Funciones)

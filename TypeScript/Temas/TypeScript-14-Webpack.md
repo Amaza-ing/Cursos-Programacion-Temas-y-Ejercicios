@@ -106,3 +106,5 @@ Si Webpack dice que no puede resolver `./rotulo`, mira el nombre del módulo y s
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-14-Webpack.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-14-Webpack)

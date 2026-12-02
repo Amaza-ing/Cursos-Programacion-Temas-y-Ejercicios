@@ -190,3 +190,9 @@ Por defecto, todos los elementos tienen `order: 0`. Un número menor se posicion
 ---
 
 En el próximo tema, exploraremos **CSS Grid**, un sistema de diseño más avanzado para organizar elementos en dos dimensiones.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Flexbox.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-08-Flexbox)

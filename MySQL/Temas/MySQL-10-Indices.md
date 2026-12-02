@@ -123,3 +123,9 @@ DROP INDEX idx_nombre ON customers;
 ---
 
 En el próximo tema aprenderemos a **crear y utilizar procedimientos almacenados para reutilizar el código**
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-10-indices.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-10-Indices)

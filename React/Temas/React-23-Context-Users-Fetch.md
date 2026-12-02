@@ -27,7 +27,7 @@ Sin Context:
 
 Con Context:
 
-- El fetch se hace **una sola vez**.
+- El proveedor comparte una sola lista entre los consumidores. La petición se inicia al montar el proveedor, y un montaje nuevo o la comprobación de desarrollo de `StrictMode` puede iniciarla de nuevo.
 - Los datos se comparten.
 - Los componentes solo consumen lo que necesitan.
 
@@ -78,10 +78,11 @@ import UsersContext from "./UsersContext";
 
 function UsersProvider({ children }) {
   const [users, setUsers] = useState([]);
-  const [isLoading, setIsLoading] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState(null);
 
   useEffect(() => {
+    let ignore = false;
     const loadUsers = async () => {
       try {
         setIsLoading(true);
@@ -93,15 +94,16 @@ function UsersProvider({ children }) {
         if (!response.ok) throw new Error("Request failed");
 
         const data = await response.json();
-        setUsers(data);
+        if (!ignore) setUsers(data);
       } catch (err) {
-        setError(err.message);
+        if (!ignore) setError(err.message);
       } finally {
-        setIsLoading(false);
+        if (!ignore) setIsLoading(false);
       }
     };
 
     loadUsers();
+    return () => { ignore = true; };
   }, []);
 
   return (
@@ -166,17 +168,23 @@ export default UsersList;
 
 ## **8. Compartir funciones en Context**
 
-El Context no solo sirve para datos, también para funciones.
+Para que un formulario pueda añadir un usuario a la lista, declara `addUser` dentro de `UsersProvider`, antes de su `return`. Después inclúyela en el valor que reciben los componentes hijos.
 
 ```js
 const addUser = (newUser) => {
   setUsers((prevUsers) => [...prevUsers, newUser]);
 };
-
-<UsersContext.Provider value={{ users, addUser }}>
 ```
 
-Esto permite modificar el estado global desde cualquier componente.
+Sustituye el contenido del `return` del proveedor por este elemento.
+
+```jsx
+<UsersContext.Provider value={{ users, isLoading, error, addUser }}>
+  {children}
+</UsersContext.Provider>
+```
+
+El cambio se refleja en los componentes que consumen el mismo proveedor. Para conservarlo después de recargar la página, también habría que guardarlo.
 
 ---
 
@@ -191,8 +199,10 @@ import UsersContext from "../context/UsersContext";
 
 function UserDetail() {
   const { id } = useParams();
-  const { users } = useContext(UsersContext);
+  const { users, isLoading, error } = useContext(UsersContext);
 
+  if (isLoading) return <p>Loading...</p>;
+  if (error) return <p>Error: {error}</p>;
   const user = users.find((u) => u.id === Number(id));
 
   if (!user) return <p>User not found</p>;
@@ -241,3 +251,9 @@ Siempre deben existir.
 ---
 
 En el siguiente tema profundizarás en **optimización con React Memo**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-23.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-23-Context-Users-Fetch)

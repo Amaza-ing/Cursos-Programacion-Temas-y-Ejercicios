@@ -2619,3 +2619,9 @@ La frase clave que debemos recordar es:
 El controlador no necesita leer manualmente cada campo del formulario.
 Spring MVC recibe los datos, crea el objeto, lo valida y permite decidir qué vista mostrar.
 ```
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-Formularios.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-03-Formularios)

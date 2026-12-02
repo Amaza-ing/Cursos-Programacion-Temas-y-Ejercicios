@@ -132,3 +132,63 @@ Un orden lógico sería:
 La idea importante es que Copilot puede ayudar durante el proceso, pero no debe sustituir la revisión, la verificación ni la decisión final de la persona.
 
 </details>
+
+---
+
+## Ejercicio 6. Extrae un dato comprobable
+
+Da al asistente esta nota ficticia: «La sala abre el lunes a las 9 y el martes a las 11». Pide el horario del martes y comprueba la respuesta.
+
+<details><summary>Mostrar solución</summary>
+
+Un prompt posible es «Responde solo con el día y la hora indicados para el martes». La respuesta debe decir martes, 11. Contrástala con la segunda parte de la nota.
+
+</details>
+
+---
+
+## Ejercicio 7. Detecta un dato ausente
+
+A partir de la misma nota, pide la hora del domingo y define de antemano qué respuesta aceptarías.
+
+<details><summary>Mostrar solución</summary>
+
+Pide señalar expresamente las ausencias. «La nota no indica el horario del domingo» es comprobable. Cualquier hora concreta necesita otra fuente.
+
+</details>
+
+---
+
+## Ejercicio 8. Cambia el público
+
+Explica la frase «Se suspenden los préstamos por inventario» a una persona que visita la biblioteca por primera vez.
+
+<details><summary>Mostrar solución</summary>
+
+Pide una frase breve que conserve el motivo. Por ejemplo, «Mientras contamos los libros, no podemos prestarlos». Comprueba que no se inventa una fecha de reapertura.
+
+</details>
+
+---
+
+## Ejercicio 9. Compara dos borradores
+
+Genera dos carteles para una sesión gratuita el jueves a las 17. Elige uno usando dos condiciones observables.
+
+<details><summary>Mostrar solución</summary>
+
+Acepta el borrador que conserve «jueves a las 17» y «gratuita». Descarta una versión que añada una reserva obligatoria sin que figure en el encargo.
+
+</details>
+
+---
+
+## Ejercicio 10. Reconoce una transformación
+
+Pasa una lista de tres salas a una tabla manteniendo el orden y las grafías Norte, Río, Sur. ¿Cómo verificarías la salida?
+
+<details><summary>Mostrar solución</summary>
+
+Pide una columna «Sala» y cuenta tres filas de datos. Compara los nombres uno a uno, incluida la tilde de «Río».
+
+</details>

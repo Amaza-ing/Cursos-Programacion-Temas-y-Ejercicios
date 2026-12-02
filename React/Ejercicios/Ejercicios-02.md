@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 2: Esquema de Ficheros en React**
 
-A continuación, encontrarás **5 ejercicios prácticos** sobre el esquema de ficheros y organización de un proyecto React.
+A continuación, encontrarás **10 ejercicios prácticos** sobre el esquema de ficheros y organización de un proyecto React.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -158,5 +158,65 @@ Tienes estos casos. Indica si lo guardarías en `public/` o en `src/assets/` y e
 2. `src/assets/` (se importará desde JavaScript y pasa por el bundler).
 3. `public/` (debe estar accesible como `/robots.txt`).
 4. `public/` (si quieres acceso directo por URL: `/terms.pdf`).
+
+</details>
+
+---
+
+## Ejercicio 6. Sigue una ruta relativa
+
+Desde `src/pages/Agenda.jsx` importa una exportación predeterminada de `src/components/Fila.jsx`.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `import Fila from '../components/Fila.jsx';`. El primer `..` sube de `pages` a `src`.
+
+</details>
+
+---
+
+## Ejercicio 7. Mueve un componente
+
+Traslada `src/Ficha.jsx` a `src/components/Ficha.jsx` y úsalo desde `src/App.jsx`. Comprueba el resultado en producción.
+
+<details><summary>Mostrar solución</summary>
+
+Actualiza la importación a `./components/Ficha.jsx` y ejecuta `npm run build`. La ruta debe respetar el uso real de mayúsculas.
+
+</details>
+
+---
+
+## Ejercicio 8. Identifica los archivos generados
+
+La portada compilada tiene un error de texto. Decide dónde corregirlo para que sobreviva a la próxima compilación.
+
+<details><summary>Mostrar solución</summary>
+
+Edita el componente de `src` que contiene el texto y reconstruye. Los archivos de `dist` se vuelven a generar.
+
+</details>
+
+---
+
+## Ejercicio 9. Carga un fichero público
+
+Coloca `horario.pdf` en `public` y enlázalo desde la portada de una aplicación servida en la raíz del dominio.
+
+<details><summary>Mostrar solución</summary>
+
+Escribe `<a href="/horario.pdf">Consultar horario</a>`. La URL pública no incluye el segmento `public`.
+
+</details>
+
+---
+
+## Ejercicio 10. Localiza el script de arranque
+
+Al recibir un proyecto desconocido, averigua qué ejecuta `npm run dev` sin iniciar el servidor.
+
+<details><summary>Mostrar solución</summary>
+
+Lee la propiedad `scripts.dev` de `package.json`, por ejemplo con `npm pkg get scripts.dev`. En el proyecto inicial debe figurar `vite`.
 
 </details>

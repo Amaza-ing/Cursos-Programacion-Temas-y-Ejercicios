@@ -1,6 +1,6 @@
-# **Ejercicios - Tema 7: Paso por Valor y Paso por Referencia**
+# **Ejercicios - Tema 7: Paso por valor y referencias a objetos**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre el paso por valor y paso por referencia en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre el paso por valor y las referencias a objetos en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -25,7 +25,7 @@ console.log(y); // Salida: 100
 
 ---
 
-### **Ejercicio 2: Modificación de un Objeto por Referencia**
+### **Ejercicio 2: Modificación de un objeto compartido**
 
 Crea un objeto `car` con propiedades `brand` y `year`. Luego, asigna este objeto a una nueva variable `carCopy` y modifica `year` en `carCopy`. ¿Qué sucede con `car`?
 
@@ -113,5 +113,65 @@ studentCopy.info.grade = "B";
 console.log(student.info.grade); // Salida: A
 console.log(studentCopy.info.grade); // Salida: B
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Distingue reasignar de modificar
+
+Una función recibe un objeto y ejecuta `x = { saldo: 0 }`. Predice el saldo del objeto original si era 8.
+
+<details><summary>Mostrar solución</summary>
+
+Sigue en 8. El parámetro recibe una copia de la referencia y la asignación cambia solo a qué objeto apunta ese parámetro.
+
+</details>
+
+---
+
+### Ejercicio 7. Observa dos alias
+
+Tras `const a = [1]; const b = a;`, añade un 2 con `b.push(2)`. ¿Qué muestran las dos longitudes?
+
+<details><summary>Mostrar solución</summary>
+
+Ambas valen 2 porque los dos nombres se refieren al mismo array.
+
+</details>
+
+---
+
+### Ejercicio 8. Comprueba una copia superficial
+
+Copia con spread `{ sede: { nombre: "Sol" } }` y cambia `copia.sede.nombre`. Explica qué verá el original.
+
+<details><summary>Mostrar solución</summary>
+
+Ambos verán el cambio. El objeto exterior es nuevo y `sede` sigue siendo la misma referencia.
+
+</details>
+
+---
+
+### Ejercicio 9. Actualiza solo una rama
+
+Cambia a «Luna» la sede de la copia anterior sin modificar el original.
+
+<details><summary>Mostrar solución</summary>
+
+`const nueva = { ...original, sede: { ...original.sede, nombre: "Luna" } };`. El original conserva «Sol».
+
+</details>
+
+---
+
+### Ejercicio 10. Compara dos fechas copiadas
+
+Clona con `structuredClone` una ficha que contenga una fecha y verifica su tipo y su independencia.
+
+<details><summary>Mostrar solución</summary>
+
+`const c = structuredClone(ficha);`. `c.fecha instanceof Date` es verdadero y `c.fecha !== ficha.fecha`. Ambas fechas tienen inicialmente el mismo `getTime()`.
 
 </details>

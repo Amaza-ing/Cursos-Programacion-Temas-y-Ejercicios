@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 12: Triggers (Disparadores) en MySQL**
 
-A continuación, encontrarás 5 ejercicios prácticos para trabajar con **triggers** en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos para trabajar con **triggers** en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -116,5 +116,67 @@ BEGIN
 END $$
 DELIMITER ;
 ```
+
+</details>
+
+---
+
+Trabaja en una base de práctica con `CREATE TABLE tickets_demo (id INT PRIMARY KEY, asunto VARCHAR(40));` y `CREATE TABLE tickets_log (ticket INT, texto VARCHAR(40));`.
+
+### Ejercicio 6. Normaliza antes de insertar
+
+Elimina espacios de los extremos del asunto antes de guardar cada ticket.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE TRIGGER tr_limpia BEFORE INSERT ON tickets_demo FOR EACH ROW SET NEW.asunto=TRIM(NEW.asunto);`. Inserta `(1,'  Luz  ')` y consulta «Luz».
+
+</details>
+
+---
+
+### Ejercicio 7. Registra el valor anterior
+
+Al editar el asunto, guarda en la bitácora el texto que tenía antes del cambio.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE TRIGGER tr_anterior AFTER UPDATE ON tickets_demo FOR EACH ROW INSERT INTO tickets_log VALUES (OLD.id,OLD.asunto);`. Cambia «Luz» por «Lámpara» y busca «Luz» en la bitácora.
+
+</details>
+
+---
+
+### Ejercicio 8. Comprueba una inserción múltiple
+
+Inserta en una sola orden los tickets 2 y 3 con espacios en sus asuntos. Predice cuántas veces actúa `tr_limpia`.
+
+<details><summary>Mostrar solución</summary>
+
+`INSERT INTO tickets_demo VALUES (2,' A '),(3,' B ');` activa el trigger una vez por fila. Las dos consultas devuelven «A» y «B» como asuntos.
+
+</details>
+
+---
+
+### Ejercicio 9. Distingue dos momentos
+
+Quieres registrar el id de una fila con `AUTO_INCREMENT` cuyo id asigna el servidor. ¿Guardarías el registro en un trigger BEFORE o AFTER INSERT?
+
+<details><summary>Mostrar solución</summary>
+
+Usa `AFTER INSERT` para leer `NEW.id` una vez asignado. La fila de bitácora podrá referirse al id efectivo.
+
+</details>
+
+---
+
+### Ejercicio 10. Consulta el evento asociado
+
+Comprueba si el trigger que guarda el asunto anterior escucha las inserciones o las actualizaciones.
+
+<details><summary>Mostrar solución</summary>
+
+`SHOW CREATE TRIGGER tr_anterior;` muestra `AFTER UPDATE` y el uso de `OLD.asunto`.
 
 </details>

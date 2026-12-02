@@ -120,3 +120,9 @@ Para crear un archivo HTML en tu computadora:
 ---
 
 En el próximo tema, aprenderemos sobre la **estructura básica de un documento HTML** y su importancia en la creación de sitios web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-Introduccion.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-01-Introduccion)

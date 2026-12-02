@@ -573,3 +573,9 @@ Puntos clave:
 ---
 
 En el próximo tema aprenderemos a repetir acciones con **bucles** (`while` y `for`), donde los condicionales serán clave para controlar cuándo parar o continuar.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-Condicionales.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-05-Condicionales)

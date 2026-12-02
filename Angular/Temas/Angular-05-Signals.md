@@ -2,7 +2,7 @@
 
 ## **1. Introducción**
 
-Angular cuenta con un mecanismo de reactividad basado en **Signals**, que llegó en Angular 16 como versión preliminar (*developer preview*) y es estable desde Angular 17. Las Signals permiten gestionar el estado de manera más eficiente y predecible en comparación con los enfoques tradicionales como `RxJS` y `ChangeDetectionStrategy.OnPush`.
+Angular cuenta con un mecanismo de reactividad basado en **Signals**, que llegó en Angular 16 como versión preliminar (*developer preview*) y es estable desde Angular 17. Una señal expone un valor actual y registra qué consumidores lo leen. Puede usarse en un componente con `OnPush` y junto a flujos de RxJS.
 
 En este tema, aprenderás:
 
@@ -15,7 +15,7 @@ En este tema, aprenderás:
 
 ## **2. ¿Qué son las Signals en Angular?**
 
-Las **Signals** son un nuevo modelo de reactividad en Angular que permiten un control más granular sobre el flujo de datos en la aplicación. Son funciones puras que permiten:
+Las **Signals** son un nuevo modelo de reactividad en Angular que permiten un control más granular sobre el flujo de datos en la aplicación. Se leen llamándolas como funciones. Una señal escribible conserva su valor actual y permite:
 
 - **Propagar cambios automáticamente** sin necesidad de `ChangeDetection` manual.
 - **Minimizar el impacto en el rendimiento** evitando cambios innecesarios en la UI.
@@ -64,7 +64,7 @@ this.count.update((value) => value + 1); // Incrementa en 1
 
 ### **3.2. Computed Signals**
 
-Las **Computed Signals** permiten definir valores derivados que se recalculan automáticamente cuando cambian sus dependencias.
+Una señal calculada recuerda su último resultado. Cuando cambia una dependencia, Angular marca ese resultado como pendiente y lo recalcula la próxima vez que se lee.
 
 Ejemplo:
 
@@ -106,12 +106,11 @@ Cada vez que `message` cambia, el efecto se ejecuta automáticamente.
 
 ## **4. Comparación: Signals vs. RxJS vs. ChangeDetection**
 
-| **Característica**     | **Signals** | **RxJS (BehaviorSubject)** | **ChangeDetectionStrategy.OnPush** |
-| ---------------------- | ----------- | -------------------------- | ---------------------------------- |
-| Reactividad            | Automática  | Basada en observables      | Basada en detección de cambios     |
-| Simplicidad            | Alta        | Media                      | Media                              |
-| Rendimiento            | Muy alto    | Depende de suscripciones   | Alto                               |
-| Necesita suscripciones | No          | Sí                         | No                                 |
+| Herramienta | Qué resuelve |
+| --- | --- |
+| `signal` y `computed` | Guardan un valor actual y calculan otros valores a partir de él. |
+| Un observable de RxJS | Emite valores a lo largo del tiempo y permite combinar, filtrar o cancelar flujos. |
+| `OnPush` | Determina cuándo comprueba Angular una vista. Una señal leída en esa plantilla puede marcarla para su actualización. |
 
 ---
 
@@ -120,7 +119,7 @@ Cada vez que `message` cambia, el efecto se ejecuta automáticamente.
 1. **Usar Signals para datos que cambian frecuentemente** en la UI (por ejemplo, contadores, formularios dinámicos).
 2. **No mezclar Signals y RxJS sin necesidad**. Usa uno u otro dependiendo del caso de uso.
 3. **Optimizar con `computed()`** para evitar cálculos innecesarios.
-4. **Evitar efectos secundarios dentro de Computed Signals**. Usa `effect()` para lógica derivada.
+4. **Evitar efectos secundarios dentro de Computed Signals**. Usa `computed()` para derivar valores y `effect()` para acciones como escribir un registro.
 
 ---
 
@@ -128,9 +127,15 @@ Cada vez que `message` cambia, el efecto se ejecuta automáticamente.
 
 - Las **Signals** en Angular 19 ofrecen un modelo de reactividad más eficiente y claro.
 - Son una alternativa ligera a `RxJS` para gestionar el estado.
-- Reducen la necesidad de `ChangeDetectionStrategy.OnPush`, mejorando el rendimiento.
+- En una plantilla con `OnPush`, leer una señal permite a Angular saber qué vista debe actualizar.
 - Facilitan la gestión del estado sin necesidad de suscripciones manuales.
 
 ---
 
 En el próximo tema, exploraremos **la comunicación entre componentes padre-hijo con input y output**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-signals.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-05-Signals)

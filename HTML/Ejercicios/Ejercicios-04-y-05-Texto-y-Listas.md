@@ -2,11 +2,13 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 10 ejercicios prácticos sobre el uso de encabezados, párrafos y listas en HTML. Realiza cada uno de ellos en un editor de código y visualiza los resultados en tu navegador.
+A continuación, encontrarás 20 ejercicios prácticos sobre el uso de encabezados, párrafos y listas en HTML. Realiza cada uno de ellos en un editor de código y visualiza los resultados en tu navegador.
 
 Intenta resolverlos antes de consultar la solución.
 
 ---
+
+<a id="tema-04"></a>
 
 ## **Ejercicios sobre encabezados y párrafos**
 
@@ -104,9 +106,83 @@ Y tú también.
 
 ---
 
+### Ejercicio 5. Divide una crónica
+
+Un texto contiene el relato de la llegada y una explicación de la ruta. Marca ambos con un título principal y dos subtítulos del mismo nivel.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<h1>La excursión</h1>` y dos `h2`, «Llegada» y «Ruta», seguidos de sus párrafos.
+
+</details>
+
+---
+
+### Ejercicio 6. Marca una rectificación
+
+Indica que el precio cambió de 8 a 6 euros y que el primer importe se ha retirado.
+
+<details><summary>Mostrar solución</summary>
+
+`<p>Entrada: <del>8 €</del> <ins>6 €</ins>.</p>` conserva el significado de la corrección.
+
+</details>
+
+---
+
+### Ejercicio 7. Escribe una abreviatura
+
+Introduce «Av.» en una dirección y ofrece su desarrollo completo en el marcado.
+
+<details><summary>Mostrar solución</summary>
+
+`<p><abbr title="Avenida">Av.</abbr> del Lago, 8</p>`. Si la expansión es necesaria para entender el contenido, inclúyela también en el texto visible.
+
+</details>
+
+---
+
+### Ejercicio 8. Reproduce un verso
+
+Presenta dos versos del mismo poema dentro de un único párrafo y conserva el salto entre ellos.
+
+<details><summary>Mostrar solución</summary>
+
+`<p>Sube la marea<br>bajo el puente.</p>` produce el salto sin crear otro párrafo.
+
+</details>
+
+---
+
+### Ejercicio 9. Distingue un comando
+
+En una frase explica que el comando `pwd` imprime la carpeta actual y marca solo el nombre del comando como código.
+
+<details><summary>Mostrar solución</summary>
+
+`<p>El comando <code>pwd</code> imprime la carpeta actual.</p>`.
+
+</details>
+
+---
+
+### Ejercicio 10. Cita una frase breve
+
+Integra en un párrafo las palabras «Nos vemos en la estación» como cita corta.
+
+<details><summary>Mostrar solución</summary>
+
+`<p>Su mensaje decía <q>Nos vemos en la estación</q>.</p>` conserva la cita dentro de la frase.
+
+</details>
+
+---
+
+<a id="tema-05"></a>
+
 ## **Ejercicios sobre listas**
 
-### **Ejercicio 5: Lista desordenada de elementos favoritos**
+### **Ejercicio 11: Lista desordenada de elementos favoritos**
 
 Crea una lista desordenada (`<ul>`) con al menos tres elementos que representen tus comidas, películas o libros favoritos.
 
@@ -124,7 +200,7 @@ Crea una lista desordenada (`<ul>`) con al menos tres elementos que representen 
 
 ---
 
-### **Ejercicio 6: Lista ordenada de pasos en un proceso**
+### **Ejercicio 12: Lista ordenada de pasos en un proceso**
 
 Crea una lista ordenada (`<ol>`) que describa los pasos para hacer una receta sencilla (por ejemplo, preparar un café o una ensalada).
 
@@ -144,7 +220,7 @@ Crea una lista ordenada (`<ol>`) que describa los pasos para hacer una receta se
 
 ---
 
-### **Ejercicio 7: Lista anidada de categorías y subcategorías**
+### **Ejercicio 13: Lista anidada de categorías y subcategorías**
 
 Crea una lista anidada en la que haya categorías principales (`<ul>`) y subcategorías (`<li>` con listas internas).
 Ejemplo: Lista de géneros musicales y algunos artistas dentro de cada género.
@@ -174,7 +250,7 @@ Ejemplo: Lista de géneros musicales y algunos artistas dentro de cada género.
 
 ---
 
-### **Ejercicio 8: Corrección de una lista mal estructurada**
+### **Ejercicio 14: Corrección de una lista mal estructurada**
 
 Corrige el siguiente código para que la estructura de la lista sea válida:
 
@@ -212,7 +288,7 @@ Explica qué estaba mal y cómo lo corregiste.
 
 ---
 
-### **Ejercicio 9: Lista de descripción con términos y definiciones**
+### **Ejercicio 15: Lista de descripción con términos y definiciones**
 
 Crea una lista de descripción (`<dl>`) donde definas al menos tres términos y sus respectivas explicaciones.
 
@@ -235,7 +311,7 @@ Crea una lista de descripción (`<dl>`) donde definas al menos tres términos y 
 
 ---
 
-### **Ejercicio 10: Crear una lista combinada**
+### **Ejercicio 16: Crear una lista combinada**
 
 Crea una estructura de lista que combine listas ordenadas, desordenadas y de descripción dentro de un mismo documento HTML.
 
@@ -270,5 +346,53 @@ Crea una estructura de lista que combine listas ordenadas, desordenadas y de des
   </li>
 </ul>
 ```
+
+</details>
+
+---
+
+### Ejercicio 17. Retoma una numeración
+
+La segunda página de un manual debe empezar por el paso 4 y contener otros dos pasos.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<ol start="4"><li>Encender</li><li>Medir</li><li>Anotar</li></ol>`. Verás los números 4, 5 y 6.
+
+</details>
+
+---
+
+### Ejercicio 18. Cuenta hacia atrás
+
+Presenta tres puestos de una carrera empezando por el tercero y terminando por el primero.
+
+<details><summary>Mostrar solución</summary>
+
+`<ol reversed><li>Sol</li><li>Mar</li><li>Luz</li></ol>` muestra 3, 2 y 1.
+
+</details>
+
+---
+
+### Ejercicio 19. Corrige una sublista huérfana
+
+Una lista de estaciones contiene otra `ul` directamente bajo la primera `ul`. Coloca «Andén 2» dentro de «Estación Norte».
+
+<details><summary>Mostrar solución</summary>
+
+`<ul><li>Estación Norte<ul><li>Andén 2</li></ul></li></ul>` anida la lista dentro del elemento al que pertenece.
+
+</details>
+
+---
+
+### Ejercicio 20. Asocia dos definiciones
+
+El término «Banco» tiene dos acepciones en un glosario local. Represéntalas sin repetir el término.
+
+<details><summary>Mostrar solución</summary>
+
+`<dl><dt>Banco</dt><dd>Asiento alargado.</dd><dd>Entidad financiera.</dd></dl>` vincula las dos descripciones con el mismo término.
 
 </details>

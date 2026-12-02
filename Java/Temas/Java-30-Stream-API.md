@@ -1139,3 +1139,9 @@ Dominar `Stream API` te ayudará muchísimo a escribir código más limpio y exp
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos **Optional**, una herramienta muy útil para representar la presencia o ausencia de un valor de forma más segura.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-30-Stream-API.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-30-Stream-API)

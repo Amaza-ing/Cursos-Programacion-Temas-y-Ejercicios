@@ -126,3 +126,9 @@ Destrucción:
 Comprender el ciclo de vida permite crear componentes más eficientes, limpios y con mejor manejo de recursos. Usar el hook correcto en cada momento mejora el rendimiento y la estabilidad de la aplicación.
 
 En el próximo tema exploraremos **Cómo realizar Tests Unitarios usando Vitest**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-Ciclo-de-Vida.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-13-Ciclo-de-Vida)

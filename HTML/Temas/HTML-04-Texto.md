@@ -99,3 +99,9 @@ Se usa para agrupar contenido en bloques sin un significado semántico específi
 ---
 
 En el próximo tema, exploraremos **las listas en HTML**, tanto ordenadas como desordenadas, y su importancia en la organización de la información en una página web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-y-05-Texto-y-Listas.md#tema-04)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-04-Texto)

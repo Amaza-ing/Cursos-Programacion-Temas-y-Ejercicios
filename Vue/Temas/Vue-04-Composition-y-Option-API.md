@@ -149,3 +149,9 @@ p {
 ---
 
 En el próximo tema exploraremos **las Estructuras de Control Condicional y Listas dinámicas en Vue.js** para mostrar contenido condicional y recorrer arrays.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-Composition-y-Option-API.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-04-Composition-y-Option-API)

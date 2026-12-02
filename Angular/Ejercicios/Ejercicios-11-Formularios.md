@@ -109,3 +109,87 @@ userAge: number: "";
 ```
 
 </details>
+
+---
+
+### Ejercicio 4. Registra el campo de un formulario
+
+Un campo con `[(ngModel)]` dentro de `form` debe registrarse como `alias`. ¿Qué atributo añadirías?
+
+<details><summary>Mostrar solución</summary>
+
+Con `FormsModule` importado, usa `<input name="alias" [(ngModel)]="alias">`. En `ngForm.value` aparecerá la clave `alias`.
+
+</details>
+
+---
+
+### Ejercicio 5. Exige aceptación
+
+Impide enviar una inscripción hasta que se marque una casilla obligatoria.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<form #f="ngForm">` con `<input type="checkbox" name="acepto" ngModel required>` y `<button [disabled]="f.invalid">Enviar</button>`.
+
+</details>
+
+---
+
+### Ejercicio 6. Muestra un aviso tras salir
+
+Muestra «Falta el nombre» cuando un campo requerido esté vacío y ya haya perdido el foco.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `<input name="nombre" ngModel required #n="ngModel">` y escribe `@if (n.invalid && n.touched) { <p>Falta el nombre</p> }`.
+
+</details>
+
+---
+
+### Ejercicio 7. Fija una longitud mínima
+
+Un código admite al menos cuatro caracteres. Distingue «sol» de «luna».
+
+<details><summary>Mostrar solución</summary>
+
+Configura `required minlength="4"` en el campo registrado con `ngModel`. «sol» provoca el error `minlength` y «luna» cumple la regla.
+
+</details>
+
+---
+
+### Ejercicio 8. Elige el valor de una opción
+
+Muestra «Sala Norte» pero guarda únicamente «N» en una propiedad `sala`.
+
+<details><summary>Mostrar solución</summary>
+
+`<select name="sala" [(ngModel)]="sala"><option value="N">Sala Norte</option></select>` conserva el código como valor.
+
+</details>
+
+---
+
+### Ejercicio 9. Restablece el formulario
+
+Tras un envío válido, vacía los campos y haz que dejen de figurar como tocados.
+
+<details><summary>Mostrar solución</summary>
+
+Con `#f="ngForm"`, llama a `f.resetForm()` después de procesar el envío. El formulario vuelve a su estado inicial de interacción.
+
+</details>
+
+---
+
+### Ejercicio 10. Lee todos los datos
+
+Un formulario registra `nombre` y `sala`. Entrega ambos valores a `guardar` con un único argumento al enviarlo.
+
+<details><summary>Mostrar solución</summary>
+
+`<form #f="ngForm" (ngSubmit)="guardar(f.value)">` pasa un objeto con ambas claves si los dos controles tienen `name`.
+
+</details>

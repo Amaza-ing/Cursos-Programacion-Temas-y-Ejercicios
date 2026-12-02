@@ -20,6 +20,7 @@ Ejemplo básico:
 
 ```javascript
 const response = await fetch("https://jsonplaceholder.typicode.com/posts");
+if (!response.ok) throw new Error("HTTP " + response.status);
 const data = await response.json();
 ```
 
@@ -41,11 +42,12 @@ const posts = ref([]);
 
 async function fetchPosts() {
   const response = await fetch("https://jsonplaceholder.typicode.com/posts");
+  if (!response.ok) throw new Error("HTTP " + response.status);
   posts.value = await response.json();
 }
 
 onMounted(() => {
-  fetchPosts();
+  fetchPosts().catch(error => console.error(error.message));
 });
 </script>
 
@@ -159,3 +161,9 @@ export const usePostStore = defineStore("post", {
 ---
 
 En el próximo tema exploraremos **El Ciclo de Vida de los Componentes**, para ejecutar código en los momentos adecuados en cada caso.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-fetch-API.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-12-fetch-API)

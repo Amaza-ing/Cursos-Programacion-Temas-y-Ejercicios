@@ -165,3 +165,51 @@ Este prompt es mejor porque concreta:
 - La necesidad de incluir precauciones.
 
 </details>
+
+---
+
+## Ejercicio 7. Comprueba dos horarios públicos
+
+Dos páginas de ejemplo dan horas de cierre distintas, 18:00 y 19:00. Pide una comparación que conserve el desacuerdo.
+
+<details><summary>Mostrar solución</summary>
+
+Aporta ambas páginas o sus extractos e indica «Asocia cada hora a su fuente y señala la discrepancia». Comprueba que no se elija una como oficial sin evidencia.
+
+</details>
+
+---
+
+## Ejercicio 8. Acota un resumen a un fragmento
+
+Una página de diez apartados tiene una sección sobre devoluciones. Redacta una petición que solo use esa sección.
+
+<details><summary>Mostrar solución</summary>
+
+«Resume el apartado Devoluciones en tres líneas y cita el plazo si figura expresamente». Compara la respuesta con el párrafo original.
+
+</details>
+
+---
+
+## Ejercicio 9. Convierte instrucciones en pasos
+
+Un texto ficticio dice «abre Ajustes, elige Idioma y confirma». Pide una guía para quien empieza y comprueba su fidelidad.
+
+<details><summary>Mostrar solución</summary>
+
+Solicita una lista numerada que conserve los tres nombres y su orden. No atribuyas a la aplicación botones ausentes del texto.
+
+</details>
+
+---
+
+## Ejercicio 10. Comprueba qué puede ver el asistente
+
+El chat devuelve un resumen que no menciona un encabezado de la página actual. ¿Cómo comprobarías si tuvo acceso?
+
+<details><summary>Mostrar solución</summary>
+
+Pide el encabezado exacto y verifica los permisos y el contexto compartido. Si falta, pega un fragmento público y limita la consulta a ese texto.
+
+</details>

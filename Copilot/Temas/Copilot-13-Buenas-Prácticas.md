@@ -654,3 +654,9 @@ Las ideas principales son:
 - Microsoft Learn — Copilot Studio documentation: https://learn.microsoft.com/en-us/microsoft-copilot-studio/
 - GitHub Docs — GitHub Copilot documentation: https://docs.github.com/copilot
 - GitHub Docs — Responsible use of GitHub Copilot: https://docs.github.com/en/copilot/responsible-use
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-Buenas-Prácticas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-13-Buenas-Pr%C3%A1cticas)

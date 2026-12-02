@@ -28,7 +28,7 @@ Antes de empezar, necesitamos tener:
 
 - IntelliJ IDEA instalado.
 - Un proyecto Maven de Spring MVC.
-- Un JDK instalado, por ejemplo Java 21 o Java 25.
+- Un JDK 17, como el del proyecto del tema 1.
 - Apache Tomcat descargado y descomprimido.
 
 En este curso se usará Tomcat de forma manual porque la integración directa de Tomcat dentro de IntelliJ solo está disponible en la versión Ultimate.
@@ -47,18 +47,18 @@ Descarga Apache Tomcat desde su página oficial:
 https://tomcat.apache.org/
 ```
 
-Para un proyecto moderno con Jakarta y Spring MVC actual, usaremos Tomcat 11.
+Para ejecutar el WAR del tema 1, usa Tomcat 10.1. El proyecto declara Jakarta Servlet 6.0 y Java 17. El nombre del WAR determina la ruta de despliegue. Los ejemplos de este anexo usan `my-project`.
 
 Después de descargarlo, descomprime el archivo en una carpeta sencilla, por ejemplo:
 
 ```text
-C:\apache-tomcat-11
+C:\apache-tomcat-10.1
 ```
 
 La estructura debería ser parecida a esta:
 
 ```text
-apache-tomcat-11
+apache-tomcat-10.1
 ├── bin
 ├── conf
 ├── lib
@@ -71,7 +71,7 @@ apache-tomcat-11
 La carpeta más importante para nosotros será:
 
 ```text
-apache-tomcat-11\webapps
+apache-tomcat-10.1\webapps
 ```
 
 Ahí copiaremos el archivo `.war` generado por Maven.
@@ -211,13 +211,13 @@ target\my-project.war
 y pégalo dentro de la carpeta `webapps` de Tomcat:
 
 ```text
-C:\apache-tomcat-11\webapps
+C:\apache-tomcat-10.1\webapps
 ```
 
 La estructura quedaría así:
 
 ```text
-apache-tomcat-11
+apache-tomcat-10.1
 └── webapps
     └── my-project.war
 ```
@@ -225,7 +225,7 @@ apache-tomcat-11
 Cuando Tomcat arranque, desplegará automáticamente el `.war` y creará una carpeta:
 
 ```text
-apache-tomcat-11\webapps\my-project
+apache-tomcat-10.1\webapps\my-project
 ```
 
 ---
@@ -237,7 +237,7 @@ Abre una terminal en la carpeta raíz de Tomcat.
 Por ejemplo:
 
 ```text
-C:\apache-tomcat-11
+C:\apache-tomcat-10.1
 ```
 
 Ejecuta:
@@ -351,13 +351,13 @@ package
 3. Borrar de Tomcat el `.war` antiguo:
 
 ```text
-C:\apache-tomcat-11\webapps\my-project.war
+C:\apache-tomcat-10.1\webapps\my-project.war
 ```
 
 4. Borrar también la carpeta desplegada antigua:
 
 ```text
-C:\apache-tomcat-11\webapps\my-project
+C:\apache-tomcat-10.1\webapps\my-project
 ```
 
 5. Copiar el nuevo archivo:
@@ -369,7 +369,7 @@ target\my-project.war
 a:
 
 ```text
-C:\apache-tomcat-11\webapps
+C:\apache-tomcat-10.1\webapps
 ```
 
 6. Arrancar Tomcat otra vez:
@@ -503,7 +503,7 @@ C:\Program Files\Java\jdk-25
 Dentro de la carpeta de Tomcat, entra en:
 
 ```text
-C:\apache-tomcat-11\bin
+C:\apache-tomcat-10.1\bin
 ```
 
 Crea un archivo llamado:
@@ -538,13 +538,13 @@ Solución:
 Antes de copiar el nuevo `.war`, borra:
 
 ```text
-C:\apache-tomcat-11\webapps\my-project.war
+C:\apache-tomcat-10.1\webapps\my-project.war
 ```
 
 y también:
 
 ```text
-C:\apache-tomcat-11\webapps\my-project
+C:\apache-tomcat-10.1\webapps\my-project
 ```
 
 Después copia el `.war` nuevo y arranca Tomcat otra vez.
@@ -586,7 +586,7 @@ Solución:
 Revisa el nombre del `.war` dentro de:
 
 ```text
-C:\apache-tomcat-11\webapps
+C:\apache-tomcat-10.1\webapps
 ```
 
 O añade en el `pom.xml`:
@@ -722,7 +722,7 @@ Soluciones posibles:
 Para cambiar el puerto, abre:
 
 ```text
-C:\apache-tomcat-11\conf\server.xml
+C:\apache-tomcat-10.1\conf\server.xml
 ```
 
 Busca:
@@ -785,7 +785,7 @@ target\my-project.war
 a:
 
 ```text
-C:\apache-tomcat-11\webapps
+C:\apache-tomcat-10.1\webapps
 ```
 
 3. Arrancar Tomcat:
@@ -848,3 +848,9 @@ El navegador accede a la aplicación
 Spring MVC dirige la petición al controlador
 El controlador devuelve una vista JSP
 ```
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01b-Anexo-Tomcat.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-01b-Anexo-Tomcat)

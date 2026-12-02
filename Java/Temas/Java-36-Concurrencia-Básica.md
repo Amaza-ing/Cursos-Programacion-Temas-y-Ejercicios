@@ -1456,3 +1456,9 @@ La concurrencia es un tema amplio, pero con esta base ya puedes entender cómo J
 ---
 
 En el siguiente tema veremos qué son y cómo puedes trabajar con **Anotaciones**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-36-Concurrencia-Básica.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-36-Concurrencia-B%C3%A1sica)

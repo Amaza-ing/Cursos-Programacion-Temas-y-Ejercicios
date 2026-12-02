@@ -16,7 +16,7 @@ La **normalización** es un proceso que se aplica al diseño de bases de datos p
 - Evitar **anomalías** en las operaciones de inserción, actualización y eliminación.
 - Mejorar la **integridad de los datos**.
 
-Normalizar una base de datos significa **dividir los datos en varias tablas relacionadas** correctamente.
+Al normalizar, identificamos qué dato depende de qué clave. Si el mismo hecho se repite en muchas filas, llevarlo a su propia tabla permite corregirlo en un solo sitio.
 
 ---
 
@@ -43,12 +43,14 @@ Las formas normales son reglas o niveles que nos ayudan a decidir si una base de
 | 1   | Laura  | 123456    |
 | 1   | Laura  | 789101112 |
 
+Aquí `id` identifica a la persona. La pareja `(id, teléfono)` identifica cada fila de la tabla de teléfonos.
+
 ---
 
 ### **2ª Forma Normal (2NF)**
 
 - Debe cumplir la 1NF.
-- Todos los atributos no clave deben depender de **toda** la clave primaria (no sólo de una parte).
+- Una clave candidata es un conjunto mínimo de columnas que identifica cada fila. Un atributo que no pertenece a ninguna clave candidata debe depender de **toda** la clave, también cuando hay varias claves candidatas.
 
 **Ejemplo incorrecto:**
 
@@ -80,23 +82,27 @@ Separar en dos tablas:
 
 **Ejemplo incorrecto:**
 
-| id  | nombre_cliente | ciudad  | código_postal |
-| --- | -------------- | ------- | ------------- |
-| 1   | Raúl Pérez     | Sevilla | 41001         |
+| cliente_id | nombre_cliente | sede_id | nombre_sede |
+| ---------- | -------------- | ------- | ----------- |
+| 1          | Raúl Pérez     | 3       | Triana      |
+| 2          | Lola Gómez     | 3       | Triana      |
 
-`código_postal` depende de `ciudad`, no directamente de `id`.
+Cada cliente tiene una sede asignada y cada sede tiene un único nombre. Al conocer `cliente_id` averiguamos `sede_id`, y a través de `sede_id` averiguamos `nombre_sede`. Si cambia el nombre de la sede, habría que editar dos filas.
 
-**Solución:** Separar en dos tablas:
+Guarda el nombre de la sede una sola vez y conserva su identificador en la ficha del cliente.
 
-**Tabla `customers`:**
-| id | nombre_cliente | ciudad_id |
-|----|----------------|-----------|
-| 1 | Raúl Pérez | 3 |
+**Tabla `customers`**
 
-**Tabla `cities`:**
-| ciudad_id | ciudad | código_postal |
-|-----------|---------|----------------|
-| 3 | Sevilla | 41001 |
+| cliente_id | nombre_cliente | sede_id |
+| ---------- | -------------- | ------- |
+| 1          | Raúl Pérez     | 3       |
+| 2          | Lola Gómez     | 3       |
+
+**Tabla `sedes`**
+
+| sede_id | nombre_sede |
+| ------- | ----------- |
+| 3       | Triana      |
 
 ---
 
@@ -135,10 +141,12 @@ Esta tabla mezcla información de clientes, pedidos y productos.
 | 2 | 1 |
 
 **Tabla `order_details`:**
-| order_id | product_id | cantidad |
-|----------|------------|----------|
-| 1 | 1 | 2 |
-| 2 | 2 | 1 |
+| order_id | product_id | cantidad | precio_unitario_venta |
+|----------|------------|----------|-----------------------|
+| 1 | 1 | 2 | 0.50 |
+| 2 | 2 | 1 | 2.00 |
+
+El detalle guarda el precio que se cobró ese día. Así puedes reconstruir el total del pedido incluso si después cambia el precio del catálogo.
 
 ---
 
@@ -149,7 +157,7 @@ Esta tabla mezcla información de clientes, pedidos y productos.
 ## **4. Ventajas de la normalización**
 
 - Evita la repetición innecesaria de datos.
-- Reduce el tamaño de la base de datos.
+- Puede ahorrar espacio cuando se repetían datos extensos en muchas filas.
 - Facilita la modificación y actualización.
 - Mejora la consistencia de los datos.
 
@@ -174,3 +182,9 @@ Existen hasta una cuarta y quinta formas normales, pero no suelen ser necesarias
 ---
 
 En el próximo tema aprenderemos a **insertar, actualizar y eliminar datos** usando sentencias SQL como `INSERT`, `UPDATE` y `DELETE`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-normalización.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-04-Normalizacion)

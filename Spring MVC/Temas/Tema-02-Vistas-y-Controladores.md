@@ -2410,3 +2410,9 @@ Spring decide qué vista mostrar.
 ```
 
 En el siguiente tema se trabajará el procesamiento de formularios, que permitirá enviar datos desde una página HTML hacia un controlador usando métodos GET y POST.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Vistas-y-Controladores.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-02-Vistas-y-Controladores)

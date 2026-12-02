@@ -224,12 +224,13 @@ name -> System.out.println(name)
 
 ## 8. Reemplazar una clase anónima por una lambda
 
-Este es uno de los pasos más importantes para entenderlas.
+Guarda cada versión por separado en `Main.java`. Las dos definen la misma interfaz `Calculator` y suman 10 y 20. Primero verás la implementación completa del método y después la misma operación escrita como lambda.
 
 ### 8.1. Versión con clase anónima
 
 ```java
-public interface Calculator {
+@FunctionalInterface
+interface Calculator {
     int calculate(int a, int b);
 }
 
@@ -250,7 +251,8 @@ public class Main {
 ### 8.2. Versión con lambda
 
 ```java
-public interface Calculator {
+@FunctionalInterface
+interface Calculator {
     int calculate(int a, int b);
 }
 
@@ -263,7 +265,7 @@ public class Main {
 }
 ```
 
-Ahora el código es mucho más claro.
+Ambas versiones imprimen `30`. El compilador deduce que `a` y `b` son enteros a partir de la firma de `Calculator.calculate`.
 
 ---
 
@@ -1059,3 +1061,9 @@ Dominar esta parte te ayudará muchísimo en temas como:
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos **Stream API**, una herramienta potentísima que trabaja constantemente junto a lambdas e interfaces funcionales.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-29-Expresiones-Lambda.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-29-Expresiones-Lambda)

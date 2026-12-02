@@ -294,3 +294,51 @@ async function loadUsers() {
 El problema era que faltaba `await` delante de `fetch`. Sin `await`, `response` no contiene todavía la respuesta HTTP, sino una promesa. Por eso no se puede llamar correctamente a `response.json()`.
 
 </details>
+
+---
+
+## Ejercicio 7. Conserva un comportamiento de borde
+
+Una propuesta de limpieza sustituye `valor ?? 7` por `valor || 7`. Prepara un caso que revele el cambio.
+
+<details><summary>Mostrar solución</summary>
+
+Con `valor = 0`, la expresión original devuelve 0 y la propuesta 7. Pide conservar ese caso y añádelo a las pruebas.
+
+</details>
+
+---
+
+## Ejercicio 8. Revisa documentación inventada
+
+El comentario generado dice que una función ordena el array pero el código solo filtra valores negativos. Escribe la corrección.
+
+<details><summary>Mostrar solución</summary>
+
+Describe que devuelve los elementos que cumplen la condición y conserva su orden relativo. Verifícalo con una entrada desordenada como `[4, -1, 2]`.
+
+</details>
+
+---
+
+## Ejercicio 9. Reduce un fallo a una entrada
+
+Una función de iniciales falla con nombres compuestos por espacios. ¿Qué entregarías al chat para diagnosticarlo?
+
+<details><summary>Mostrar solución</summary>
+
+La función, la entrada ficticia de tres espacios, la salida actual y la acordada para el vacío. Pide una explicación y un test que reproduzca esa entrada.
+
+</details>
+
+---
+
+## Ejercicio 10. Evalúa una prueba generada
+
+Una prueba contiene `expect(resultado).toBe(resultado)`. Sustituye la comprobación para una suma de 4 y 9.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `expect(sumar(4, 9)).toBe(13)`. Cambia temporalmente la suma por una resta y verifica que la prueba distingue ambas implementaciones.
+
+</details>

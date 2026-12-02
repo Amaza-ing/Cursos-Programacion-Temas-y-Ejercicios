@@ -821,3 +821,9 @@ Las excepciones son una herramienta fundamental para escribir programas robustos
 ---
 
 En el siguiente tema seguiremos profundizando en Java con nuevas estructuras como los `enum`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-23-Excepciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-23-Excepciones)

@@ -163,3 +163,9 @@ console.log(factorial(5)); // Salida: 120
 Dominar funciones avanzadas en JavaScript permite escribir código más limpio, modular y eficiente. Aplicando estas técnicas, puedes mejorar la reutilización y escalabilidad de tus programas.
 
 En el próximo tema veremos algunas funciones especiales que pueden resultar de utilidad, como `setTimeout()`, `setInterval()` y otras.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-09-Funciones-Avanzadas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-09-Funciones-Avanzadas)

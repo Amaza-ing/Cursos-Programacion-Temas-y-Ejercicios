@@ -23,10 +23,10 @@ Angular CLI (Command Line Interface) es la herramienta oficial para gestionar pr
 Para instalar Angular CLI globalmente en tu sistema, ejecuta el siguiente comando en la terminal:
 
 ```sh
-npm install -g @angular/cli
+npm install -g @angular/cli@19
 ```
 
-> Nota: Se requiere tener instalado Node.js y npm. Puedes descargarlo desde [nodejs.org](https://nodejs.org/).
+> Los ejemplos siguen Angular 19 y su estructura de archivos. Usa Node.js 22 con npm para esta edición. Puedes descargarlo desde [nodejs.org](https://nodejs.org/).
 
 ## **3. Verificación de la instalación**
 
@@ -130,7 +130,7 @@ Añade la extensión Angular Language Service en Visual Studio Code para desarro
 Instalar Angular
 
 ```sh
-npm install -g @angular/cli
+npm install -g @angular/cli@19
 ```
 
 Creación de nuevo proyecto
@@ -148,3 +148,9 @@ ng serve
 ---
 
 En el próximo tema, exploraremos en profundidad los **componentes en Angular** y cómo estructurar nuestra aplicación correctamente.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-y-02.md#tema-01)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-01-Introducci%C3%B3n)

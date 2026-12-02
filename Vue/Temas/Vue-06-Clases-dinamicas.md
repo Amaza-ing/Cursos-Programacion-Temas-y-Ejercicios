@@ -173,3 +173,9 @@ const customColor = ref("purple");
 ---
 
 En el próximo tema exploraremos **la Comunicación entre Componentes: Props, Component Events y Slots en Vue.js**, para aprender a pasar datos, emitir eventos y crear componentes flexibles.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Clases-dinamicas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-06-Clases-dinamicas)

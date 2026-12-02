@@ -544,3 +544,9 @@ Las ideas principales son:
 - Microsoft Learn — What is Copilot Studio?: https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio
 - Microsoft Learn — Quickstart: create and deploy an agent: https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-get-started
 - Microsoft Learn — Build agents with Agent Builder in Microsoft 365 Copilot: https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-Copilot-Studio.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-12-Copilot-Studio)

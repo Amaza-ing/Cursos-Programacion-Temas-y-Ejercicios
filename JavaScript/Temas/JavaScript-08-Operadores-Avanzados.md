@@ -156,3 +156,9 @@ console.log(grade); // Salida: "B"
 Estos operadores avanzados permiten escribir código más conciso y eficiente en JavaScript. Usarlos correctamente puede mejorar la legibilidad y reducir la necesidad de estructuras más largas y complejas.
 
 En el próximo tema, profundizaremos en el manejo de **funciones avanzadas** y técnicas para escribir código más limpio y modular.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Operadores-Avanzados.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-08-Operadores-Avanzados)

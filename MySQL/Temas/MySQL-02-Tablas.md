@@ -161,3 +161,9 @@ DROP TABLE users;
 ---
 
 En el siguiente tema aprenderemos a **crear relaciones entre tablas y aplicar restricciones de integridad con claves primarias y foráneas.**
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-tablas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-02-Tablas)

@@ -664,3 +664,9 @@ Las ideas principales son:
 - Microsoft Learn — Microsoft 365 Copilot documentation: https://learn.microsoft.com/en-us/microsoft-365/copilot/
 - Microsoft Learn — What is Microsoft 365 Copilot?: https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-overview
 - Microsoft Support — Copilot button in Microsoft 365 apps: https://support.microsoft.com/en-us/office/how-to-find-and-enable-missing-copilot-button-in-microsoft-365-apps-c8482b93-4b96-4bb8-8ec9-5148f4d42441
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11-Microsoft-365.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-11-Microsoft-365)

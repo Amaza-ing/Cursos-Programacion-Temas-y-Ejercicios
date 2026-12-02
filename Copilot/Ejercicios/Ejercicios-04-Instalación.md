@@ -183,3 +183,51 @@ console.log(calculateCartTotal(products)); // 75
 ```
 
 </details>
+
+---
+
+## Ejercicio 7. Comprueba el reconocimiento del lenguaje
+
+Abre un archivo JavaScript de prueba y revisa el modo de lenguaje antes de atribuir la ausencia de sugerencias a la extensión.
+
+<details><summary>Mostrar solución</summary>
+
+La barra de estado debe identificar JavaScript. Si indica texto sin formato, selecciona el lenguaje correcto y prueba con un comentario y una función breve.
+
+</details>
+
+---
+
+## Ejercicio 8. Recupera una sugerencia descartada
+
+Ante una sugerencia en línea que propone un nombre erróneo, descártala y escribe tu propio nombre. ¿Qué debe quedar en el archivo?
+
+<details><summary>Mostrar solución</summary>
+
+Descarta la sugerencia con la acción del editor, habitualmente Escape, y escribe el nombre deseado. Guarda y comprueba que solo está el texto que elegiste.
+
+</details>
+
+---
+
+## Ejercicio 9. Verifica la cuenta activa
+
+El editor está conectado a una cuenta personal distinta de la que tiene acceso al servicio. Explica cómo confirmarías el diagnóstico.
+
+<details><summary>Mostrar solución</summary>
+
+Consulta las cuentas del editor y el estado de GitHub Copilot. Inicia sesión con la cuenta autorizada y verifica el estado antes de probar una sugerencia.
+
+</details>
+
+---
+
+## Ejercicio 10. Comprueba el alcance de una preferencia
+
+Desactiva las sugerencias para un lenguaje de prueba y comprueba que otro sigue habilitado.
+
+<details><summary>Mostrar solución</summary>
+
+Revisa la configuración por lenguaje del editor. Abre un archivo de cada tipo y comprueba el estado de Copilot en ambos. La ausencia puntual de una sugerencia no basta para deducir que está desactivado.
+
+</details>

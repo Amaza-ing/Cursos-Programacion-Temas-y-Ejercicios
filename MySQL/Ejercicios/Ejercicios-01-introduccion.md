@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 1: Introducción a MySQL**
 
-A continuación, encontrarás 5 ejercicios prácticos para afianzar los conceptos del Tema 1.
+A continuación, encontrarás 10 ejercicios prácticos para afianzar los conceptos del Tema 1.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -87,5 +87,65 @@ Haz una consulta para mostrar todos los libros de la tabla `books`.
 ```sql
 SELECT * FROM books;
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Consulta el servidor
+
+Desde una conexión abierta averigua qué versión de MySQL está contestando.
+
+<details><summary>Mostrar solución</summary>
+
+Ejecuta `SELECT VERSION();`. El resultado corresponde al servidor de esa conexión.
+
+</details>
+
+---
+
+### Ejercicio 7. Identifica la base activa
+
+Comprueba qué base recibirá una consulta sin prefijo y qué devuelve la consulta si aún no elegiste ninguna.
+
+<details><summary>Mostrar solución</summary>
+
+`SELECT DATABASE();` muestra el nombre activo o `NULL`. Repite después de `USE library;` si creaste esa base en el ejercicio anterior.
+
+</details>
+
+---
+
+### Ejercicio 8. Distingue nombres y literales
+
+Muestra la palabra «sala» en una columna llamada `etiqueta` sin crear tablas.
+
+<details><summary>Mostrar solución</summary>
+
+`SELECT 'sala' AS etiqueta;` devuelve una fila con el texto solicitado.
+
+</details>
+
+---
+
+### Ejercicio 9. Calcula sin tabla
+
+Una biblioteca prepara tres cajas de ocho ejemplares. Usa SQL para presentar el total con el título `ejemplares`.
+
+<details><summary>Mostrar solución</summary>
+
+`SELECT 3 * 8 AS ejemplares;` devuelve 24.
+
+</details>
+
+---
+
+### Ejercicio 10. Reconoce dos sesiones
+
+Abre dos conexiones simultáneas al mismo servidor y averigua si comparten identificador.
+
+<details><summary>Mostrar solución</summary>
+
+Ejecuta `SELECT CONNECTION_ID();` en ambas. Cada conexión activa recibe un identificador distinto aunque use la misma cuenta.
 
 </details>

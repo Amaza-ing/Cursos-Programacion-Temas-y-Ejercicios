@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 2: Creación y Modificación de Tablas en MySQL**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre la creación y modificación de tablas, y el uso de tipos de datos en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos sobre la creación y modificación de tablas, y el uso de tipos de datos en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -103,5 +103,67 @@ CREATE TABLE feedback (
   FOREIGN KEY (customer_id) REFERENCES customers(customer_id)
 );
 ```
+
+</details>
+
+---
+
+Realiza estas actividades en una base de prácticas que puedas modificar. Los cambios sobre `taquillas` se siguen en orden.
+
+### Ejercicio 6. Elige un tipo exacto
+
+Crea `taquillas` con un id entero primario y una tarifa que conserve dos decimales.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE TABLE taquillas (id INT PRIMARY KEY, tarifa DECIMAL(7,2) NOT NULL);`. Comprueba los tipos con `DESCRIBE taquillas;`.
+
+</details>
+
+---
+
+### Ejercicio 7. Establece un valor inicial
+
+Añade a `taquillas` la columna `disponible` para que una fila nueva comience disponible si se omite ese campo.
+
+<details><summary>Mostrar solución</summary>
+
+`ALTER TABLE taquillas ADD disponible BOOLEAN NOT NULL DEFAULT TRUE;`. Inserta `(1, 2.50)` indicando las columnas `id, tarifa` y consulta la fila.
+
+</details>
+
+---
+
+### Ejercicio 8. Renombra una columna
+
+La tarifa corresponde a un día. Cambia su nombre a `tarifa_dia` sin perder el dato existente.
+
+<details><summary>Mostrar solución</summary>
+
+En MySQL 8 usa `ALTER TABLE taquillas RENAME COLUMN tarifa TO tarifa_dia;`. `SELECT tarifa_dia FROM taquillas WHERE id=1;` conserva 2.50.
+
+</details>
+
+---
+
+### Ejercicio 9. Permite un dato desconocido
+
+Añade una fecha de próxima revisión que pueda quedar pendiente. Comprueba la fila creada antes de añadir la columna.
+
+<details><summary>Mostrar solución</summary>
+
+`ALTER TABLE taquillas ADD proxima_revision DATE NULL;`. Para el id 1, `proxima_revision IS NULL` da verdadero.
+
+</details>
+
+---
+
+### Ejercicio 10. Inspecciona la definición real
+
+Recupera en una sola salida los tipos, la clave primaria y los valores predeterminados que conserva MySQL.
+
+<details><summary>Mostrar solución</summary>
+
+`SHOW CREATE TABLE taquillas;` muestra la definición. Localiza `PRIMARY KEY` y el valor predeterminado de `disponible`.
 
 </details>

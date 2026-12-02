@@ -1924,3 +1924,9 @@ Los atributos globales centralizan datos compartidos.
 ```
 
 Con esto, el proyecto Spring MVC queda más preparado para crecer sin volverse desordenado.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Mejoras.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-06-Mejoras)

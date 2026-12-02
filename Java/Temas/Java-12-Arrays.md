@@ -418,3 +418,9 @@ En cursos iniciales, lo más importante es dominar primero los arrays de una dim
 ---
 
 En el próximo tema aprenderás a usar **`List` y `ArrayList`**, colecciones que, a diferencia de los arrays, pueden crecer y reducirse, y verás cómo recorrerlas con bucles.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-Arrays.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-12-Arrays)

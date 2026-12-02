@@ -301,3 +301,9 @@ Existen otros métodos de los array como `map` o `filter` que se explicarán en 
 Los bucles son fundamentales para manejar datos y automatizar tareas repetitivas en JavaScript. Comprender las diferencias entre los distintos tipos de bucles te permitirá escribir código más eficiente y limpio.
 
 En el próximo tema, exploraremos las **funciones** y cómo modularizar tu código en JavaScript.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-Bucles.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-03-Bucles)

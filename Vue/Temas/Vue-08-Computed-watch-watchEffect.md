@@ -90,7 +90,7 @@ En este caso se está vigilando a la variable `age`;
 
 ### ¿Qué es watchEffect?
 
-`watchEffect` es una función que se ejecuta inmediatamente y reacciona automáticamente a cualquier dato reactivo que use dentro de ella, sin necesidad de declararlos explícitamente.
+`watchEffect` ejecuta la función al registrarla y observa los datos reactivos que lee de forma síncrona. En una función asíncrona solo se registran las lecturas anteriores al primer `await`.
 
 ### Ejemplo
 
@@ -128,7 +128,7 @@ input {
 | ----------- | ----------------------------------------------- | -------------------------- |
 | computed    | Calcular un valor derivado                      | Dependencias específicas   |
 | watch       | Ejecutar lógica cuando cambie un valor concreto | Variables observadas       |
-| watchEffect | Ejecutar lógica al usar cualquier dato reactivo | Todas las reactivas usadas |
+| watchEffect | Ejecutar lógica al usar cualquier dato reactivo | Lecturas reactivas síncronas |
 
 ---
 
@@ -143,3 +143,9 @@ input {
 ---
 
 En el próximo tema exploraremos cómo **Crear y Validar Formularios** de forma sencilla usando objetos, la directiva `v-model` y el evento `@submit.prevent`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Computed-watch-watchEffect.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-08-Computed-watch-watchEffect)

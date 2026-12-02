@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 12: Peticiones a una API con `fetch()`**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre cómo hacer peticiones HTTP utilizando `fetch()` en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre cómo hacer peticiones HTTP utilizando `fetch()` en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -145,5 +145,65 @@ async function deleteUser() {
 
 deleteUser();
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Reconoce un 404
+
+Un servidor responde con estado 404 y un cuerpo JSON. ¿Qué comprobarías antes de tratarlo como un resultado correcto?
+
+<details><summary>Mostrar solución</summary>
+
+Después de `const r = await fetch(url)`, usa `if (!r.ok) throw new Error("HTTP " + r.status);` antes de leer los datos.
+
+</details>
+
+---
+
+### Ejercicio 7. Lee texto plano
+
+El recurso `/avisos/hoy.txt` contiene únicamente «Abierto». Recupéralo sin pedir un analizador JSON.
+
+<details><summary>Mostrar solución</summary>
+
+`const r = await fetch("/avisos/hoy.txt"); if (!r.ok) throw Error(String(r.status)); const aviso = await r.text();`.
+
+</details>
+
+---
+
+### Ejercicio 8. Construye una búsqueda
+
+Solicita a `/api/salas` el término «aula azul» sin concatenar los espacios de la URL a mano.
+
+<details><summary>Mostrar solución</summary>
+
+`const p = new URLSearchParams({ q: "aula azul" }); const r = await fetch("/api/salas?" + p);`. El servidor recibe un parámetro `q` con el texto completo.
+
+</details>
+
+---
+
+### Ejercicio 9. Interpreta una baja sin cuerpo
+
+Una API responde 204 después de borrar un registro. Evita interpretar un cuerpo inexistente.
+
+<details><summary>Mostrar solución</summary>
+
+Comprueba `r.ok` y, si `r.status === 204`, da la baja por finalizada sin llamar a `r.json()`.
+
+</details>
+
+---
+
+### Ejercicio 10. Cancela una petición pendiente
+
+La persona cierra un panel mientras espera su resultado. Conecta un controlador de cancelación a la petición.
+
+<details><summary>Mostrar solución</summary>
+
+`const c = new AbortController(); const pendiente = fetch(url, { signal: c.signal });`. En el cierre llama a `c.abort()` y maneja el rechazo de `pendiente` para distinguir la cancelación.
 
 </details>

@@ -1966,3 +1966,9 @@ MySQL
 ```
 
 Pero ahora el controlador expresa mucho mejor la intención del CRUD.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Legibilidad.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-08-Legibilidad)

@@ -61,3 +61,5 @@ En el tema 12 un `import` permitía al navegador localizar el archivo del catál
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-13-Namespaces.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-13-Namespaces)

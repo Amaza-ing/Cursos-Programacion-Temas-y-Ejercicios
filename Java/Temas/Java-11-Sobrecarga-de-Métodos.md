@@ -361,3 +361,9 @@ public class Main {
 ---
 
 En el próximo tema seguiremos trabajando buenas prácticas y organización del código, preparando el terreno para **arrays** y estructuras de datos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11-Sobrecarga-de-Métodos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-11-Sobrecarga-de-M%C3%A9todos)

@@ -305,3 +305,39 @@ function filterProductsByCategory(products, category) {
 Una revisión adicional podría comprobar si `category` o `product.category` pueden ser `undefined`. Si ese caso es posible, habría que añadir validaciones.
 
 </details>
+
+---
+
+## Ejercicio 8. Delimita la selección
+
+En una selección de código aparece `return total / elementos.length`. Formula una pregunta que pueda contestarse sin conocer todo el proyecto.
+
+<details><summary>Mostrar solución</summary>
+
+«¿Qué devuelve esta expresión en JavaScript cuando total vale 0 y elementos está vacío? Explica la operación». Contrasta el resultado `NaN` en la consola.
+
+</details>
+
+---
+
+## Ejercicio 9. Solicita el dato que falta
+
+El chat propone cambiar un selector sin haber visto el HTML. Redacta el siguiente mensaje con el contexto justo.
+
+<details><summary>Mostrar solución</summary>
+
+«El código busca #turno, pero el elemento es <input id="turnos">. Explica la diferencia y sugiere un único cambio». Comprueba que la respuesta hace coincidir ambos nombres.
+
+</details>
+
+---
+
+## Ejercicio 10. Contrasta una explicación con una ejecución
+
+El chat afirma que `[2, 10].sort()` ordena los números de menor a mayor. Diseña una verificación y una repregunta.
+
+<details><summary>Mostrar solución</summary>
+
+Ejecuta la expresión y observa `[10, 2]`. Pide explicar la ordenación predeterminada y prueba `[2, 10].sort((a, b) => a - b)` para contrastarla.
+
+</details>

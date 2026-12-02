@@ -87,10 +87,11 @@ Todas las pruebas unitarias las haremos dentro de los fichero spec.ts que se gen
 
 ```ts
 import { Component } from "@angular/core";
-import { FormBuilder, FormGroup, Validators } from "@angular/forms";
+import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from "@angular/forms";
 
 @Component({
   selector: "app-root",
+  imports: [ReactiveFormsModule],
   templateUrl: "./app.component.html",
 })
 export class AppComponent {
@@ -123,7 +124,6 @@ En el siguiente ejemplo se definen los tests que podemos realizar sobre el compo
 
 ```ts
 import { ComponentFixture, TestBed } from "@angular/core/testing";
-import { ReactiveFormsModule } from "@angular/forms";
 import { AppComponent } from "./app.component";
 
 describe("AppComponent", () => {
@@ -132,8 +132,7 @@ describe("AppComponent", () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [AppComponent],
-      imports: [ReactiveFormsModule],
+      imports: [AppComponent],
     }).compileComponents();
 
     fixture = TestBed.createComponent(AppComponent);
@@ -218,3 +217,9 @@ El reporte estará disponible en `coverage/index.html`.
 - Simular dependencias es clave para aislar el código en las pruebas.
 
 Con este tema llegas al final del curso de Angular. ¡Enhorabuena! Ya tienes una buena base para crear y probar tus propias aplicaciones con Angular.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-16-Testing.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-16-Testing)

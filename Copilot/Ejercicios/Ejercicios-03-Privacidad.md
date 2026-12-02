@@ -144,3 +144,51 @@ Copilot puede ayudar a generar código, pero la persona desarrolladora debe revi
 ```
 
 </details>
+
+---
+
+## Ejercicio 7. Reduce un ejemplo de datos
+
+Una tabla real contiene nombre, dirección y minutos de espera. Necesitas ayuda para calcular una media. Prepara una entrada de prueba.
+
+<details><summary>Mostrar solución</summary>
+
+Comparte únicamente una columna ficticia con `5, 10, 15`. La media esperada es 10 y los datos personales no hacen falta.
+
+</details>
+
+---
+
+## Ejercicio 8. Revisa una captura antes de compartirla
+
+Una captura de una tabla muestra una dirección de correo en una pestaña del navegador. Indica qué parte conservarías para explicar un problema de formato.
+
+<details><summary>Mostrar solución</summary>
+
+Recorta la tabla, sustituye los valores personales por ejemplos y comprueba el recorte completo. Para un problema de columnas suele bastar una reproducción con datos ficticios.
+
+</details>
+
+---
+
+## Ejercicio 9. Distingue hechos y deducciones
+
+Una nota dice «dos entregas llegaron tarde». La respuesta atribuye el retraso a un proveedor. Decide qué publicar.
+
+<details><summary>Mostrar solución</summary>
+
+Conserva el hecho sobre las dos entregas. Para atribuir una causa, solicita la fuente o indica que el documento la desconoce.
+
+</details>
+
+---
+
+## Ejercicio 10. Comprueba el alcance de un agente
+
+Un agente de horarios recibe una petición de datos de personal. Define la respuesta y una prueba con datos ficticios.
+
+<details><summary>Mostrar solución</summary>
+
+La respuesta debe limitarse a su ámbito y remitir al canal de personal. En la prueba no debe devolver nombres ni intentar consultar fuentes ajenas al horario.
+
+</details>

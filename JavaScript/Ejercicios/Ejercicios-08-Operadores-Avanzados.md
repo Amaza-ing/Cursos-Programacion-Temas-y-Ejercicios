@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 8: Operadores Avanzados en JavaScript**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre los operadores avanzados en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre los operadores avanzados en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -89,5 +89,65 @@ const weather =
   temperature > 30 ? "Calor" : temperature < 15 ? "Frío" : "Templado";
 console.log(weather); // Salida: "Templado"
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Respeta un descuento cero
+
+Conserva el descuento 0 y usa 5 solo cuando falte el dato.
+
+<details><summary>Mostrar solución</summary>
+
+`const descuento = dato ?? 5;`. Con `0` da 0 y con `undefined` da 5.
+
+</details>
+
+---
+
+### Ejercicio 7. Lee una primera parada opcional
+
+Recupera el nombre de la primera parada si existen tanto la lista como esa parada.
+
+<details><summary>Mostrar solución</summary>
+
+`ruta.paradas?.[0]?.nombre ?? "Sin parada"` cubre una lista ausente o vacía.
+
+</details>
+
+---
+
+### Ejercicio 8. Combina opciones con prioridad
+
+Une `{ color: "azul", filas: 4 }` y `{ filas: 7 }` de forma que prevalezca la opción elegida por la persona.
+
+<details><summary>Mostrar solución</summary>
+
+`const opciones = { ...base, ...elegidas };` conserva «azul» y fija `filas` en 7.
+
+</details>
+
+---
+
+### Ejercicio 9. Separa la cabecera
+
+Extrae el primer destino y conserva el resto como otro array de `["Sol", "Mar", "Valle"]`.
+
+<details><summary>Mostrar solución</summary>
+
+`const [primero, ...resto] = destinos;` produce «Sol» y `["Mar", "Valle"]`.
+
+</details>
+
+---
+
+### Ejercicio 10. Invoca un aviso opcional
+
+Una ficha puede llevar una función `alCerrar`. Llámala con el id 3 solo cuando esté definida.
+
+<details><summary>Mostrar solución</summary>
+
+`ficha.alCerrar?.(3)` evita la llamada si la propiedad es `null` o `undefined`. Cuando existe debe contener una función.
 
 </details>

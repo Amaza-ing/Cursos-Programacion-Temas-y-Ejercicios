@@ -1207,3 +1207,9 @@ Dominar esta API es muy importante porque las fechas aparecen constantemente en 
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos cómo trabajar con archivos y rutas usando **Files** y **Path**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-32-Date-Time-API.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-32-Date-Time-API)

@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 19: Uso de WHILE en MySQL**
 
-A continuación, encontrarás 6 ejercicios prácticos para trabajar con **bucles WHILE** en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos para trabajar con **bucles WHILE** en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -153,5 +153,55 @@ BEGIN
 END $$
 DELIMITER ;
 ```
+
+</details>
+
+---
+
+Para probar cuerpos de procedimientos en el cliente `mysql`, usa `DELIMITER //`, crea la rutina con `BEGIN … END//` y recupera `DELIMITER ;` antes de llamarla.
+
+### Ejercicio 7. Reconoce cero iteraciones
+
+Diseña `vueltas(n)` para contar de cero a `n` sin entrar en el bucle cuando `n` sea cero.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE PROCEDURE vueltas(IN n INT) BEGIN DECLARE i INT DEFAULT 0; WHILE i<n DO SET i=i+1; END WHILE; SELECT i; END`. Pruébalo con 0 y 3.
+
+</details>
+
+---
+
+### Ejercicio 8. Divide hasta una unidad
+
+Comienza con 16 y divide por dos mientras el valor supere 1. Cuenta las divisiones en una rutina.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `v INT DEFAULT 16` y `pasos INT DEFAULT 0`. El cuerpo es `WHILE v>1 DO SET v=v DIV 2; SET pasos=pasos+1; END WHILE; SELECT pasos;`. El resultado es 4.
+
+</details>
+
+---
+
+### Ejercicio 9. Suma solo los pares
+
+Usa `WHILE` para sumar los enteros pares del 2 al 8 dentro de una rutina.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `i INT DEFAULT 2` y `total INT DEFAULT 0`. Ejecuta `WHILE i<=8 DO SET total=total+i; SET i=i+2; END WHILE; SELECT total;`. Debe devolver 20.
+
+</details>
+
+---
+
+### Ejercicio 10. Corrige un bucle que no avanza
+
+En `WHILE i<4 DO SET total=total+1; END WHILE` el contador `i` empieza en 0. Corrígelo antes de ejecutarlo.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `SET i=i+1;` dentro del cuerpo. Con `total` inicialmente en 0, el bucle termina con `i=4` y `total=4`.
 
 </details>

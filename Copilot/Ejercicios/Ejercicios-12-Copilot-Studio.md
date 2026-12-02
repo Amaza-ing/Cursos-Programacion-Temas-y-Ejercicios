@@ -198,3 +198,39 @@ Para modificar un pedido o tratar información personal, debes contactar con el 
 ```
 
 </details>
+
+---
+
+## Ejercicio 8. Prueba una pregunta sin fuente
+
+Un agente conoce solo un manual de horarios de lunes a viernes. Define cómo debe responder a «¿Abrís en festivo?».
+
+<details><summary>Mostrar solución</summary>
+
+Debe indicar que el manual no cubre los festivos y ofrecer el contacto previsto. Registra como fallo cualquier horario festivo inventado.
+
+</details>
+
+---
+
+## Ejercicio 9. Distingue consulta y acción
+
+El agente puede consultar salas y solicitar reservas. Diseña el paso previo a reservar la sala Sur mañana a las diez.
+
+<details><summary>Mostrar solución</summary>
+
+Primero comprueba la disponibilidad, después presenta sala, fecha y hora y pide confirmar. Una mera consulta de disponibilidad no debe crear la reserva.
+
+</details>
+
+---
+
+## Ejercicio 10. Contrasta dos ediciones del manual
+
+Una fuente antigua dice que se cierra a las 18 y la vigente dice 17. Diseña una prueba del agente.
+
+<details><summary>Mostrar solución</summary>
+
+Retira o identifica la fuente antigua, pregunta por el cierre e inspecciona la cita. La respuesta debe dar las 17 y referirse a la edición vigente.
+
+</details>

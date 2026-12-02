@@ -172,9 +172,15 @@ Esto descargará todos los archivos del repositorio y su historial de cambios.
 | `git checkout <rama>`     | Cambia a una rama específica.                       |
 | `git checkout -b <rama>`  | Crea una nueva rama y cambia a ella.                |
 | `git merge <rama>`        | Fusiona una rama con la rama actual.                |
-| `git pull`                | Descarga cambios desde un repositorio remoto.       |
+| `git pull`                | Descarga cambios e integra la rama remota en la actual.       |
 | `git push`                | Envía cambios al repositorio remoto.                |
 
 ---
 
 En el próximo tema, exploraremos la **estructura de un repositorio Git y su flujo de trabajo básico**, incluyendo el uso de `git add`, `git commit` y `git push`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-Introducción.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-01-Introducci%C3%B3n)

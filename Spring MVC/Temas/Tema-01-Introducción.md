@@ -1616,3 +1616,9 @@ Puedes consultar la documentación oficial de Spring para ampliar este tema:
 - Resolución de vistas: https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-servlet/viewresolver.html
 - Recursos estáticos en Spring MVC: https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-config/static-resources.html
 - Requisitos de Spring Framework 6: https://docs.spring.io/spring-framework/reference/overview.html
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-Introducción.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-01-Introducci%C3%B3n)

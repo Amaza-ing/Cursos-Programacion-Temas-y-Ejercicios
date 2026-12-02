@@ -287,3 +287,39 @@ console.log(sortProductsByPrice(products));
 La petición original era funcional, pero el prompt técnico indica lenguaje, nombre de función, estructura de datos, criterio de ordenación y restricción sobre no modificar el array original.
 
 </details>
+
+---
+
+## Ejercicio 8. Especifica un caso vacío
+
+Escribe un prompt para una función que devuelva la primera etiqueta de una lista y contemple una lista vacía.
+
+<details><summary>Mostrar solución</summary>
+
+«En JavaScript, devuelve el primer elemento de un array o null si está vacío. Incluye ejemplos con ['sur'] y []». Comprueba «sur» y `null`.
+
+</details>
+
+---
+
+## Ejercicio 9. Acota una edición de código
+
+Pide localizar por qué se pierden los ceros iniciales de un código postal sin cambiar la firma de la función.
+
+<details><summary>Mostrar solución</summary>
+
+Incluye la entrada «08001», la salida actual «8001», la salida esperada y la firma. Pide que señale la conversión numérica y proponga una corrección que conserve el texto.
+
+</details>
+
+---
+
+## Ejercicio 10. Pide un formato verificable
+
+Solicita tres casos de prueba para un descuento y evita recibir un párrafo difícil de contrastar.
+
+<details><summary>Mostrar solución</summary>
+
+Pide una tabla con precio inicial, porcentaje y resultado esperado. Incluye 100 con 0 %, 100 con 20 % y 0 con 20 %. Los importes finales deben ser 100, 80 y 0.
+
+</details>

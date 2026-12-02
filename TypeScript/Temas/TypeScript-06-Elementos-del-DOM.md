@@ -61,3 +61,5 @@ Con `for...of`, el nombre `entrada` se refiere a un campo distinto en cada vuelt
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-06-Elementos-del-DOM.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-06-Elementos-del-DOM)

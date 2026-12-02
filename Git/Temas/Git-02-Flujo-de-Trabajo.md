@@ -100,3 +100,9 @@ Otra manera de vincular tu equipo local con Github es mediante la creación de u
 ---
 
 En el próximo tema, aprenderemos sobre **ramas en Git**, cómo crearlas, fusionarlas y gestionar conflictos de manera eficiente.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Flujo-de-Trabajo.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-02-Flujo-de-Trabajo)

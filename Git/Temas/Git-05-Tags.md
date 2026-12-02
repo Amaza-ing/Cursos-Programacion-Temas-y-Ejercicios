@@ -127,3 +127,9 @@ git checkout -b nueva-rama nombre-de-la-etiqueta
 ---
 
 En el próximo tema, exploraremos **cómo trabajar con `git stash` para gestionar cambios temporales sin afectar la rama actual**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-Tags.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-05-Tags)

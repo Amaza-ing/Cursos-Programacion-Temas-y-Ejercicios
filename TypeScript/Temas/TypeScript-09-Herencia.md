@@ -54,3 +54,5 @@ Un buen criterio para usar `extends` es leer el parámetro como una promesa al l
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-09-Herencia.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-09-Herencia)

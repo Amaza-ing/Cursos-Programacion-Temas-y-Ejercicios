@@ -857,3 +857,9 @@ Un buen uso de Copilot no consiste en aceptar todo lo que propone, sino en usarl
 - Prompt engineering for GitHub Copilot Chat: `https://docs.github.com/copilot/concepts/prompt-engineering-for-copilot-chat`
 - Best practices for using GitHub Copilot: `https://docs.github.com/copilot/get-started/best-practices`
 - Writing tests with GitHub Copilot: `https://docs.github.com/copilot/tutorials/write-tests`
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-Prompting.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-05-Prompting)

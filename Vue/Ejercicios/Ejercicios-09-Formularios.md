@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 9: Creación y Validación de Formularios en Vue.js**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre la creación y validación de formularios en Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre la creación y validación de formularios en Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -241,5 +241,65 @@ ul {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Elimina espacios al editar
+
+Una inscripción con «  Mar  » debe guardar «Mar» como alias. Usa un modificador de `v-model`.
+
+<details><summary>Mostrar solución</summary>
+
+`<input v-model.trim="alias">` actualiza el dato con los extremos recortados.
+
+</details>
+
+---
+
+## Ejercicio 7. Acepta una cantidad numérica
+
+Un campo recoge el número de plazas. Comprueba que al escribir 3 puedas sumarle 2 y obtener 5.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<input type="number" v-model.number="plazas">` y verifica el valor cuando el campo contiene 3. Trata el campo vacío como caso separado.
+
+</details>
+
+---
+
+## Ejercicio 8. Impide un envío duplicado
+
+El guardado es asíncrono. Evita dos envíos por un doble clic y vuelve a habilitar el botón tanto con éxito como con error.
+
+<details><summary>Mostrar solución</summary>
+
+En el manejador sal si `enviando.value` ya es verdadero, actívalo antes de esperar y desactívalo en `finally`. Enlaza `:disabled="enviando"` al botón.
+
+</details>
+
+---
+
+## Ejercicio 9. Distingue dos botones
+
+Un formulario debe enviar al pulsar «Guardar» y vaciar solo el borrador al pulsar «Limpiar».
+
+<details><summary>Mostrar solución</summary>
+
+Usa `@submit.prevent="guardar"` en el formulario. Dentro, usa un botón `type="submit"` y otro `type="button" @click="limpiar"`.
+
+</details>
+
+---
+
+## Ejercicio 10. Conserva lo escrito tras un error
+
+Simula un fallo de guardado y comprueba que la persona pueda reintentar sin escribir otra vez.
+
+<details><summary>Mostrar solución</summary>
+
+Vacía los refs del formulario después de un guardado exitoso. En `catch` actualiza el aviso y conserva los datos.
 
 </details>

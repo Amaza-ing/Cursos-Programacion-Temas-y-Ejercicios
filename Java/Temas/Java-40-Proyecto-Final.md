@@ -532,7 +532,10 @@ public class FileTaskRepository implements TaskRepository {
         }
 
         try {
-            Files.createDirectories(filePath.getParent());
+            Path parent = filePath.getParent();
+            if (parent != null) {
+                Files.createDirectories(parent);
+            }
             Files.write(filePath, lines);
         } catch (IOException e) {
             throw new RuntimeException("Could not save tasks", e);
@@ -564,7 +567,7 @@ public class FileTaskRepository implements TaskRepository {
     private String toLine(Task task) {
         String dueDateText = task.dueDate() == null ? "" : task.dueDate().toString();
 
-        return task.id() + ";"
+        return "v2;" + task.id() + ";"
                 + escape(task.title()) + ";"
                 + escape(task.description()) + ";"
                 + task.priority() + ";"
@@ -574,11 +577,16 @@ public class FileTaskRepository implements TaskRepository {
     }
 
     private Task fromLine(String line) {
-        String[] parts = line.split(";", -1);
+        boolean encoded = line.startsWith("v2;");
+        String fields = encoded ? line.substring(3) : line;
+        String[] parts = fields.split(";", -1);
+        if (parts.length != 7) {
+            throw new IllegalArgumentException("Expected seven task fields");
+        }
 
         int id = Integer.parseInt(parts[0]);
-        String title = unescape(parts[1]);
-        String description = unescape(parts[2]);
+        String title = encoded ? unescape(parts[1]) : parts[1];
+        String description = encoded ? unescape(parts[2]) : parts[2];
         Priority priority = Priority.valueOf(parts[3]);
         TaskStatus status = TaskStatus.valueOf(parts[4]);
 
@@ -592,16 +600,18 @@ public class FileTaskRepository implements TaskRepository {
     }
 
     private String escape(String value) {
-        return value.replace(";", ",");
+        return value.replace("%", "%25").replace(";", "%3B")
+                .replace("\r", "%0D").replace("\n", "%0A");
     }
 
     private String unescape(String value) {
-        return value;
+        return value.replace("%0A", "\n").replace("%0D", "\r")
+                .replace("%3B", ";").replace("%25", "%");
     }
 }
 ```
 
-Este repositorio guarda cada tarea en una línea de texto separando los campos con `;`.
+Cada tarea ocupa una línea. El prefijo `v2;` identifica el formato que protege los puntos y comas, los saltos de línea y el signo `%` dentro del título y la descripción. Al leer se recupera el texto original. Las líneas antiguas, que empiezan directamente por el id, se siguen leyendo tal como quedaron guardadas.
 
 ---
 
@@ -800,8 +810,9 @@ public class TaskService {
     }
 
     public void loadTasks() {
+        List<Task> loaded = repository.load();
         tasks.clear();
-        tasks.addAll(repository.load());
+        tasks.addAll(loaded);
         updateNextId();
     }
 
@@ -1288,7 +1299,7 @@ data/tasks.txt
 Con contenido parecido a:
 
 ```text
-1;Study Java;Review final project;MEDIUM;PENDING;2026-06-30;2026-06-21T12:30:10.123
+v2;1;Study Java;Review final project;MEDIUM;PENDING;2026-06-30;2026-06-21T12:30:10.123
 ```
 
 Cada línea representa una tarea.
@@ -2134,3 +2145,9 @@ A partir de aquí, el siguiente paso natural es crear proyectos cada vez más gr
 ---
 
 ¡Enhorabuena por llegar al final del curso!
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-40-Proyecto-Final.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-40-Proyecto-Final)

@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 14: Almacenamiento en el Cliente con `localStorage` y `sessionStorage`**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre cómo utilizar `localStorage` y `sessionStorage` en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre cómo utilizar `localStorage` y `sessionStorage` en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -124,5 +124,65 @@ document.getElementById("clear-session").addEventListener("click", () => {
   console.log("sessionStorage limpiado");
 });
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Distingue una clave ausente
+
+Recupera `lectura.tema` y usa «claro» si nunca se guardó esa preferencia.
+
+<details><summary>Mostrar solución</summary>
+
+`const tema = localStorage.getItem("lectura.tema") ?? "claro";`. `getItem` devuelve `null` si falta la clave.
+
+</details>
+
+---
+
+### Ejercicio 7. Recupera un número
+
+Guarda el índice de página 7 y léelo de forma que sumarle uno produzca 8.
+
+<details><summary>Mostrar solución</summary>
+
+`localStorage.setItem("lectura.pagina", "7"); const siguiente = Number(localStorage.getItem("lectura.pagina")) + 1;`.
+
+</details>
+
+---
+
+### Ejercicio 8. Aísla dos preferencias
+
+Guarda el idioma y el tamaño de letra bajo claves diferentes. Borra solo la segunda y comprueba la primera.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `setItem("lectura.idioma", "es")` y `setItem("lectura.tamano", "18")` sobre `localStorage`. Tras `removeItem("lectura.tamano")` el idioma sigue siendo «es».
+
+</details>
+
+---
+
+### Ejercicio 9. Reconoce un valor mal formado
+
+Simula que `lectura.favoritos` contiene solo `{`. Evita que la página se detenga al leer el JSON.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `try { favoritos = JSON.parse(texto); } catch { favoritos = []; }`. Comprueba además `Array.isArray(favoritos)` si la hoja espera un array.
+
+</details>
+
+---
+
+### Ejercicio 10. Comprueba una recarga
+
+Guarda «borrador» en `sessionStorage` y recarga la misma pestaña con el mismo origen. ¿Debe seguir disponible?
+
+<details><summary>Mostrar solución</summary>
+
+Sí. `sessionStorage.setItem("lectura.estado", "borrador")` sobrevive a esa recarga. Verifícalo con `getItem` en la misma pestaña.
 
 </details>

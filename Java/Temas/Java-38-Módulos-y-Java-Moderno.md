@@ -1587,3 +1587,9 @@ Lo importante es entender qué problema resuelve cada una y aplicarla cuando mej
 ---
 
 En el siguiente tema veremos cómo trabajar con **Maven**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-38-Módulos-y-Java-Moderno.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-38-M%C3%B3dulos-y-Java-Moderno)

@@ -236,3 +236,9 @@ Si usas el parámetro en un `useEffect`, debe estar en el array de dependencias.
 ---
 
 En el siguiente tema aprenderás a trabajar con **rutas protegidas**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-19.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-19-Rutas-Param%C3%A9tricas)

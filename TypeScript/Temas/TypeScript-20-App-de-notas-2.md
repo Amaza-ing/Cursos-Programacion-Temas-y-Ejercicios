@@ -119,3 +119,5 @@ Los objetos viven en memoria mientras dure la página. Si la recargas, el array 
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-20-App-de-notas-2.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-20-App-de-notas-2)

@@ -149,3 +149,9 @@ DELIMITER ;
 - `REPEAT` evalúa la condición al final, garantizando al menos una ejecución.
 - `LOOP` requiere `LEAVE` para salir, ofreciendo flexibilidad total.
 - Elegir entre ellos depende de la lógica de control necesaria.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-20-repeat-loop.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-20-Repeat-Loop)

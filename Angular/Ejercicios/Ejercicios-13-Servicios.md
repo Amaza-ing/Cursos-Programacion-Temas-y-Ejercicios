@@ -151,3 +151,75 @@ export class UserComponent {
 ```
 
 </details>
+
+---
+
+### Ejercicio 5. Comparte una selección
+
+Dos componentes deben leer la misma sala seleccionada. ¿Dónde proporcionarías el servicio para compartirla?
+
+<details><summary>Mostrar solución</summary>
+
+Usa `@Injectable({ providedIn: 'root' })` en el servicio e inyéctalo en ambos. Evita volver a declararlo en los `providers` de cada componente.
+
+</details>
+
+---
+
+### Ejercicio 6. Aísla dos borradores
+
+Cada editor de una página necesita su propio servicio `Borrador`. Comprueba que escribir en uno no altera el otro.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `providers: [Borrador]` al componente editor. Cada instancia y su subárbol reciben su proveedor local.
+
+</details>
+
+---
+
+### Ejercicio 7. Encapsula una modificación
+
+Un servicio lleva la cuenta de entradas. Expón una acción que añada una y un método que permita consultar la cuenta.
+
+<details><summary>Mostrar solución</summary>
+
+En la clase usa `private total = 0; anotar() { this.total++; } leer() { return this.total; }`. Dos llamadas a `anotar` dejan `leer()` en 2.
+
+</details>
+
+---
+
+### Ejercicio 8. Inyecta sin constructor explícito
+
+Recupera el servicio `Agenda` en un campo de un componente standalone.
+
+<details><summary>Mostrar solución</summary>
+
+Importa `inject` desde `@angular/core` y declara `private agenda = inject(Agenda);` dentro de la clase del componente.
+
+</details>
+
+---
+
+### Ejercicio 9. Reinicia un dato común
+
+Un servicio raíz mantiene `sala = 'Norte'`. Dale una operación para volver a la selección inicial después de elegir «Sur».
+
+<details><summary>Mostrar solución</summary>
+
+`restablecer() { this.sala = 'Norte'; }`. Dos componentes que lean esa propiedad de la misma instancia obtendrán «Norte».
+
+</details>
+
+---
+
+### Ejercicio 10. Prueba el servicio por separado
+
+Para un servicio de contador sin dependencias, comprueba el saldo después de dos altas sin crear vistas.
+
+<details><summary>Mostrar solución</summary>
+
+Crea `const contador = new ContadorService();`, invoca dos veces `anotar()` y comprueba `expect(contador.leer()).toBe(2)`.
+
+</details>

@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 7 ejercicios prácticos sobre elementos en línea y en bloque en HTML. Realiza cada uno de ellos en un editor de código y visualiza los resultados en tu navegador.
+A continuación, encontrarás 10 ejercicios prácticos sobre elementos en línea y en bloque en HTML. Realiza cada uno de ellos en un editor de código y visualiza los resultados en tu navegador.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -19,7 +19,7 @@ Observa el siguiente código y responde:
 </p>
 ```
 
-¿Cuáles de estos elementos son de tipo bloque y cuáles son de tipo inline?
+Sin aplicar CSS, ¿cuáles de estos elementos comienzan en una línea nueva y cuáles continúan en la misma línea?
 
 <details><summary>Mostrar solución</summary>
 
@@ -96,7 +96,7 @@ Escribe un párrafo donde incluyas un **texto en negrita**, un **enlace** y un *
 
 <details><summary>Mostrar solución</summary>
 
-El problema en el código es que `<span>` es un elemento en línea y no puede contener un elemento en bloque como `<h2>`. La corrección sería:
+Un `<span>` solo admite contenido de fraseo, como texto o un enlace. Un encabezado `<h2>` queda fuera de esa categoría. Para agrupar el encabezado puedes usar un `<div>`.
 
 ```html
 <div>
@@ -159,5 +159,41 @@ Usa solo elementos en línea para crear un menú de navegación horizontal con e
   <a href="#">Contacto</a>
 </nav>
 ```
+
+</details>
+
+---
+
+## Ejercicio 8. Compara dos nombres
+
+Coloca dos elementos `span` consecutivos con los nombres de dos autoras. Después pon cada uno dentro de un `p` propio. ¿Qué cambia sin CSS?
+
+<details><summary>Mostrar solución</summary>
+
+Los `span` comparten línea mientras haya espacio. Los dos párrafos comienzan en líneas separadas con los estilos del navegador.
+
+</details>
+
+---
+
+## Ejercicio 9. Marca parte de una frase
+
+Dentro de un párrafo resalta solo «entrada libre» sin cortar la línea de lectura.
+
+<details><summary>Mostrar solución</summary>
+
+`<p>La sesión tiene <strong>entrada libre</strong> hasta completar el aforo.</p>` conserva la frase dentro del mismo párrafo.
+
+</details>
+
+---
+
+## Ejercicio 10. Inspecciona un párrafo interrumpido
+
+En un archivo de prueba escribe `<p>Inicio<div>Panel</div>Fin</p>`. Corrige el resultado para que haya dos párrafos y un panel entre ellos.
+
+<details><summary>Mostrar solución</summary>
+
+Escribe `<p>Inicio</p><div>Panel</div><p>Fin</p>`. El árbol del inspector refleja los tres elementos hermanos.
 
 </details>

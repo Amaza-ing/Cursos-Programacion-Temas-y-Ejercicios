@@ -162,3 +162,63 @@ export class ExampleComponent implements OnDestroy {
 ```
 
 </details>
+
+---
+
+### Ejercicio 6. Compara dos valores de entrada
+
+Una entrada `turno` cambia de «A» a «B». Recupera ambos valores en `ngOnChanges`.
+
+<details><summary>Mostrar solución</summary>
+
+En `ngOnChanges(cambios: SimpleChanges)` lee `cambios['turno'].previousValue` y `currentValue` cuando exista esa entrada. En el segundo cambio obtendrás A y B.
+
+</details>
+
+---
+
+### Ejercicio 7. Reconoce la primera asignación
+
+Distingue la creación de la ficha de una actualización posterior de su entrada `id`.
+
+<details><summary>Mostrar solución</summary>
+
+Consulta `cambios['id']?.firstChange` en `ngOnChanges`. Será verdadero en la primera asignación y falso en las siguientes.
+
+</details>
+
+---
+
+### Ejercicio 8. Sitúa una consulta a la vista
+
+Una referencia `@ViewChild` dinámica apunta a un campo que siempre está en la plantilla. ¿En qué momento puedes leerlo tras la creación?
+
+<details><summary>Mostrar solución</summary>
+
+En `ngAfterViewInit` la vista ya está inicializada y puedes consultar la referencia al campo.
+
+</details>
+
+---
+
+### Ejercicio 9. Detén un reloj
+
+El componente guarda en `reloj` el valor devuelto por `setInterval`. Evita que siga escribiendo cuando se elimine su vista.
+
+<details><summary>Mostrar solución</summary>
+
+Implementa `ngOnDestroy() { clearInterval(this.reloj); }`. Oculta el componente con `@if` y comprueba que cesan los mensajes.
+
+</details>
+
+---
+
+### Ejercicio 10. Separa contenido y vista
+
+Una tarjeta proyecta un título con `ng-content` y también tiene un botón propio. Relaciona cada parte con el hook de inicialización correspondiente.
+
+<details><summary>Mostrar solución</summary>
+
+El título proyectado se puede consultar tras `ngAfterContentInit`. El botón de la plantilla del componente pertenece a la vista, disponible en `ngAfterViewInit`.
+
+</details>

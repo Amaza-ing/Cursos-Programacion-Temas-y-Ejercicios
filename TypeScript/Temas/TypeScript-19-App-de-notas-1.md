@@ -122,3 +122,5 @@ Si la página carga sin mostrar el botón, empieza por el HTML. Si el botón apa
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-19-App-de-notas-1.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-19-App-de-notas-1)

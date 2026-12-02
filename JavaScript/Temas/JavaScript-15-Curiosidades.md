@@ -211,3 +211,7 @@ JavaScript es un lenguaje poderoso, pero algunas de sus características pueden 
 [![Fin de Curso](https://img.youtube.com/vi/pP-bbDGJZZE/0.jpg)](https://www.youtube.com/watch?v=pP-bbDGJZZE&list=PLzA2VyZwsq__JeA3Xa02uWT08Ljji931m)
 
 ---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-15-Curiosidades.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-15-Curiosidades)

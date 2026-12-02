@@ -20,9 +20,14 @@ Para usar `HttpClient`, es necesario añadir el provider `provideHttpClient()` e
 #### **Archivo: `app.config.ts`**
 
 ```ts
-import { provideHttpClient } from '@angular/common/http';
+import { ApplicationConfig } from "@angular/core";
+import { provideHttpClient } from "@angular/common/http";
+import { provideRouter } from "@angular/router";
+import { routes } from "./app.routes";
 
-providers: [provideRouter(routes), provideHttpClient()],
+export const appConfig: ApplicationConfig = {
+  providers: [provideRouter(routes), provideHttpClient()],
+};
 ```
 
 ---
@@ -46,11 +51,7 @@ import { Observable } from "rxjs";
 export class CommentService {
   private readonly API_URL = "https://jsonplaceholder.typicode.com/comments";
 
-  comments: any[];
-
-  constructor(private http: HttpClient) {
-    this.comments = [];
-  }
+  constructor(private http: HttpClient) {}
 
   getComments(): Observable<any[]> {
     return this.http.get<any[]>(this.API_URL);
@@ -62,26 +63,28 @@ export class CommentService {
 
 ```ts
 import { Component, OnInit } from "@angular/core";
+import { FormsModule } from "@angular/forms";
 import { CommentService } from "./comment.service";
 
 @Component({
   selector: "app-root",
+  imports: [FormsModule],
   templateUrl: "./app.component.html",
 })
 export class AppComponent implements OnInit {
   comments: any[] = [];
 
-  constructor(public CommentService: CommentService) {}
+  constructor(private commentService: CommentService) {}
 
   ngOnInit() {
     this.getComments();
   }
 
   getComments() {
-    this.CommentService.getComments().subscribe({
+    this.commentService.getComments().subscribe({
       next: (data) => {
         console.log(data);
-        this.CommentService.comments = data;
+        this.comments = data;
       },
       error: (e) => {
         console.log(e);
@@ -96,7 +99,7 @@ export class AppComponent implements OnInit {
 ```html
 <h1>Lista de Publicaciones</h1>
 <ul>
-  @for (comment of CommentService.comments; track comment.id) {
+  @for (comment of comments; track comment.id) {
   <li>{{ comment.name }}</li>
   }
 </ul>
@@ -120,6 +123,8 @@ Las peticiones a las APIs pueden fallar, por eso es necesario tener esto en cuen
 
 La petición POST se utiliza para enviar nuevos datos a la API.
 
+Añade el método siguiente dentro de `CommentService`. En las siguientes operaciones, los métodos del servicio y del componente también se añaden a sus clases respectivas. JSONPlaceholder simula las escrituras y devuelve una respuesta, pero una nueva lectura vuelve a mostrar los datos iniciales.
+
 #### **Archivo: `comment.service.ts`**
 
 ```ts
@@ -134,9 +139,9 @@ addComment(comment: { name: string, body: string }): Observable<any> {
 newComment = { name: '', body: '' };
 
 addNewComment() {
-  this.CommentService.addComment(this.newComment).subscribe({
+  this.commentService.addComment(this.newComment).subscribe({
     next: (data) => {
-      console.log("Comentario Añadido: " + data);
+      console.log("Comentario añadido", data);
     },
     error: (e) => {
       console.log(e);
@@ -173,9 +178,9 @@ updateComment(id: number, comment: { name: string, body: string }): Observable<a
 ```ts
 updateExistingComment() {
   const updatedComment = { name: 'Título Actualizado', body: 'Contenido Actualizado' };
-  this.CommentService.updateComment(1, updatedComment).subscribe({
+  this.commentService.updateComment(1, updatedComment).subscribe({
     next: (data) => {
-      console.log("Comentario Actualizado: " + data);
+      console.log("Comentario actualizado", data);
     },
     error: (e) => {
       console.log(e);
@@ -208,9 +213,10 @@ deleteComment(id: number): Observable<any> {
 
 ```ts
 deleteComment(id: number) {
-  this.CommentService.deleteComment(id).subscribe({
+  this.commentService.deleteComment(id).subscribe({
     next: (data) => {
-      console.log("Comentario Eliminado: " + data);
+      this.comments = this.comments.filter(comment => comment.id !== id);
+      console.log("Comentario eliminado", id);
     },
     error: (e) => {
       console.log(e);
@@ -240,13 +246,11 @@ deleteComment(id: number) {
 
 ## **7. Manejo de Errores en Peticiones HTTP**
 
-También se pueden manejar errores usando el operador `catchError` de RxJS.
+Añade `catchError` y `throwError` a las importaciones de RxJS al principio del archivo. Después sustituye el método `getComments()` dentro de `CommentService`. Si falla la petición, `catchError` registra el error y el suscriptor recibe la notificación.
 
 #### **Archivo: `comment.service.ts`**
 
 ```ts
-import { catchError, throwError } from 'rxjs';
-
 getComments(): Observable<any[]> {
   return this.http.get<any[]>(this.API_URL).pipe(
     catchError(error => {
@@ -269,3 +273,9 @@ getComments(): Observable<any[]> {
 ---
 
 En el próximo tema, exploraremos **cómo realizar tests unitarios usando Jasmine y Karma**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-15-Peticiones-a-una-API.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-15-Peticiones-a-una-API)

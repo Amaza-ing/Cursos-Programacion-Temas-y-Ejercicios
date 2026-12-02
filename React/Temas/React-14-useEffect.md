@@ -78,7 +78,7 @@ Ese array le dice a React:
 
 ## **5. Ejecutar un efecto solo al montar (equivalente a “on mount”)**
 
-Si quieres que un efecto se ejecute solo **una vez**, al montar el componente, usa un array vacío:
+Con un array vacío el efecto se ejecuta al montar cada instancia. En desarrollo, si la raíz usa `StrictMode`, React hace un ciclo adicional de preparación y limpieza para comprobar el efecto. Por eso puedes ver dos mensajes al probar este ejemplo.
 
 ```js
 import { useEffect } from "react";
@@ -97,7 +97,7 @@ export default App;
 Este patrón se usa mucho para:
 
 - Cargar datos al inicio.
-- Inicializar algo una sola vez.
+- Conectar un recurso mientras la instancia esté montada.
 
 ---
 
@@ -254,3 +254,9 @@ El efecto no es para generar JSX, sino para lógica secundaria.
 ---
 
 En el próximo tema veremos **Fetch API**, para pedir datos a una API y combinarlos con `useEffect`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-14.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-14-useEffect)

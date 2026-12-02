@@ -163,3 +163,9 @@ En este caso, `ngOnInit` es el lugar adecuado para hacer la llamada al servicio,
 ---
 
 En el próximo tema, exploraremos **los ciclos de vida completos de los componentes en Angular**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-Constructor-ngOnInit.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-07-Constructor-ngOnInit)

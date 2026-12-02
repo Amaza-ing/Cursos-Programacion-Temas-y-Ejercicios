@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 11: Asincronía en JavaScript**
 
-A continuación, encontrarás 6 ejercicios prácticos sobre la asincronía en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre la asincronía en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -153,5 +153,53 @@ async function fetchData(error) {
 fetchData(false); // Salida: "Datos obtenidos"
 fetchData(true); // Salida: "Error en la API"
 ```
+
+</details>
+
+---
+
+### Ejercicio 7. Encadena un resultado
+
+Partiendo de una promesa resuelta con 6, duplica el valor y muéstralo en el siguiente paso.
+
+<details><summary>Mostrar solución</summary>
+
+`Promise.resolve(6).then(n => n * 2).then(console.log);` imprime 12.
+
+</details>
+
+---
+
+### Ejercicio 8. Recupera un rechazo
+
+Una lectura falla con `Error("sin datos")`. Convierte el fallo en una lista vacía disponible para el llamante.
+
+<details><summary>Mostrar solución</summary>
+
+`Promise.reject(new Error("sin datos")).catch(() => [])` devuelve una promesa que se resuelve con `[]`.
+
+</details>
+
+---
+
+### Ejercicio 9. Comprueba el orden de Promise.all
+
+Combina una promesa lenta que da «A» y otra inmediata que da «B», en ese orden. Predice el array final.
+
+<details><summary>Mostrar solución</summary>
+
+`await Promise.all([lenta, Promise.resolve("B")])` entrega `["A", "B"]` al resolverse ambas, respetando el orden de entrada.
+
+</details>
+
+---
+
+### Ejercicio 10. Cierra un estado de carga
+
+Haz que `cargando` vuelva a falso tanto después de una lectura correcta como después de un error.
+
+<details><summary>Mostrar solución</summary>
+
+En una función `async` usa `try { return await leer(); } finally { cargando = false; }` tras activar `cargando`. El llamante puede manejar el rechazo.
 
 </details>

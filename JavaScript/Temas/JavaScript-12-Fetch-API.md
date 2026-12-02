@@ -10,13 +10,16 @@ JavaScript permite realizar peticiones HTTP a servidores y APIs externas utiliza
 
 `fetch()` es una función integrada en JavaScript que permite hacer peticiones HTTP de manera sencilla y devuelve una **promesa** que se resuelve con la respuesta del servidor.
 
-Para poder obtener los datos que necesitamos de esta respuesta debemos transformarla a su vez con la función `.json()` que devolverá otra promesa, así que típicamente una petición a una API usando `fetch()` se verá así:
+Cuando la API devuelve JSON, comprueba primero `response.ok`. Un 404 también resuelve la promesa de `fetch`. Después, `response.json()` lee el cuerpo y devuelve una promesa con los datos interpretados.
 
 ### **Sintaxis básica**
 
 ```js
 fetch(url)
-  .then((response) => response.json())
+  .then((response) => {
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return response.json();
+  })
   .then((data) => console.log(data))
   .catch((error) => console.error("Error en la petición", error));
 ```
@@ -25,7 +28,10 @@ fetch(url)
 
 ```js
 fetch("https://jsonplaceholder.typicode.com/users/1")
-  .then((response) => response.json())
+  .then((response) => {
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return response.json();
+  })
   .then((data) => console.log(data))
   .catch((error) => console.error("Error al obtener datos", error));
 ```
@@ -46,6 +52,7 @@ async function fetchPost() {
     const response = await fetch(
       "https://jsonplaceholder.typicode.com/users/1",
     );
+    if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
     console.log(data);
   } catch (error) {
@@ -75,6 +82,7 @@ async function createUser() {
         email: "Nuevo Email",
       }),
     });
+    if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
     console.log("Usuario creado:", data);
   } catch (error) {
@@ -109,6 +117,7 @@ async function updateUser() {
         }),
       },
     );
+    if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
     console.log("Usuario actualizado:", data);
   } catch (error) {
@@ -138,6 +147,7 @@ async function patchUser() {
         }),
       },
     );
+    if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
     console.log("Usuario modificado:", data);
   } catch (error) {
@@ -159,9 +169,8 @@ async function deleteUser() {
         method: "DELETE",
       },
     );
-    if (response.ok) {
-      console.log("Usuario eliminado correctamente");
-    }
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    console.log("Usuario eliminado correctamente");
   } catch (error) {
     console.error("Error al eliminar el usuario", error);
   }
@@ -205,3 +214,9 @@ fetchWithErrorHandling();
 - Es importante manejar errores correctamente para evitar fallos inesperados.
 
 En el próximo tema, exploraremos cómo seleccionar, manipular y crear elementos en el DOM para tener páginas web dinámicas.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-Fetch.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-12-Fetch-API)

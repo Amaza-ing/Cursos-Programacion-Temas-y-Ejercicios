@@ -19,7 +19,7 @@ El comando `git restore` permite deshacer modificaciones en los archivos sin alt
 git restore archivo.txt
 ```
 
-Esto revierte `archivo.txt` a su última versión confirmada en Git.
+Git copia al archivo de trabajo la versión que está en el índice. Si preparaste una edición con `git add` y luego seguiste escribiendo, recuperarás la edición preparada.
 
 ### **Descartar cambios en todos los archivos modificados**
 
@@ -27,7 +27,7 @@ Esto revierte `archivo.txt` a su última versión confirmada en Git.
 git restore .
 ```
 
-Esto elimina cualquier cambio no confirmado en el área de trabajo.
+Desde la carpeta actual, esta orden descarta las ediciones sin preparar de los archivos seguidos. Los cambios preparados siguen en el índice y los archivos nuevos sin seguimiento permanecen en el directorio.
 
 ### **Restaurar un archivo del área de staging**
 
@@ -87,7 +87,7 @@ Esto revierte los dos últimos commits.
 | ------------- | ------------------------------------------------------------------------------------ |
 | `git restore` | Deshace cambios en el área de trabajo sin afectar commits.                           |
 | `git revert`  | Crea un nuevo commit que revierte un commit previo.                                  |
-| `git reset`   | Mueve la referencia de la rama a un commit anterior, eliminando commits posteriores. |
+| `git reset`   | Puede mover la punta de la rama y cambiar el índice o el árbol de trabajo según el modo elegido. |
 
 > **Nota:** `git reset` es más agresivo y puede reescribir el historial, por lo que se recomienda usar `git revert` en entornos colaborativos.
 
@@ -103,3 +103,9 @@ Esto revierte los dos últimos commits.
 ---
 
 En el próximo tema, veremos **cuál es la diferencia entre repositorios públicos y privados y cómo borrar ramas y repositorios en local y en remoto**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-09-Restore-Revert.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-09-Restore-Revert)

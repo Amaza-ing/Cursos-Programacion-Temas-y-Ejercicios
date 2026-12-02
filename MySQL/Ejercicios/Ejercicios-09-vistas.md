@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 9: Crear y Gestionar Vistas (VIEW)**
 
-A continuación, encontrarás 5 ejercicios prácticos para trabajar con vistas en MySQL. Estos ejercicios te ayudarán a simplificar consultas complejas y reutilizarlas de forma eficiente.
+A continuación, encontrarás 10 ejercicios prácticos para trabajar con vistas en MySQL. Estos ejercicios te ayudarán a simplificar consultas complejas y reutilizarlas de forma eficiente.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -81,5 +81,67 @@ Elimina la vista `resumen_pedidos` de la base de datos.
 ```sql
 DROP VIEW resumen_pedidos;
 ```
+
+</details>
+
+---
+
+Usa una base de práctica. Crea `CREATE TABLE ejemplares_demo (id INT PRIMARY KEY, sala VARCHAR(20), libre BOOLEAN);` y carga `INSERT INTO ejemplares_demo VALUES (1,'Norte',1),(2,'Sur',0),(3,'Norte',1);`.
+
+### Ejercicio 6. Nombra las columnas expuestas
+
+Prepara una vista que exponga el id como `codigo` y solo la sala de los ejemplares libres.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE VIEW libres_demo AS SELECT id AS codigo,sala FROM ejemplares_demo WHERE libre=1;`. `SELECT codigo FROM libres_demo ORDER BY codigo;` devuelve 1 y 3.
+
+</details>
+
+---
+
+### Ejercicio 7. Sigue los datos de la tabla
+
+Marca el ejemplar 3 como ocupado y comprueba la vista anterior sin volver a crearla.
+
+<details><summary>Mostrar solución</summary>
+
+`UPDATE ejemplares_demo SET libre=0 WHERE id=3;`. La consulta de `libres_demo` ahora devuelve solo el código 1.
+
+</details>
+
+---
+
+### Ejercicio 8. Revisa la definición guardada
+
+Recupera el SQL que define `libres_demo` e identifica la condición que elimina los ocupados.
+
+<details><summary>Mostrar solución</summary>
+
+`SHOW CREATE VIEW libres_demo;` muestra la consulta registrada, incluida la comparación de `libre` con 1.
+
+</details>
+
+---
+
+### Ejercicio 9. Cuenta por sala desde una vista
+
+Resume la cantidad total de ejemplares por sala y ordena usando la consulta que consume la vista.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE VIEW totales_demo AS SELECT sala,COUNT(*) AS total FROM ejemplares_demo GROUP BY sala;`. `SELECT * FROM totales_demo ORDER BY sala;` devuelve Norte con 2 y Sur con 1.
+
+</details>
+
+---
+
+### Ejercicio 10. Protege el filtro al escribir
+
+Crea una vista actualizable sobre los libres que impida escribir a través de ella una fila ya ocupada.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE VIEW altas_libres AS SELECT id,sala,libre FROM ejemplares_demo WHERE libre=1 WITH CHECK OPTION;`. Insertar `(9,'Sur',0)` a través de esa vista se rechaza.
 
 </details>

@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 6: Estilos y Clases Dinámicas en Vue.js**
 
-A continuación, encontrarás 6 ejercicios prácticos sobre estilos y clases dinámicas en Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre estilos y clases dinámicas en Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -204,5 +204,53 @@ const backgroundColor = ref("lightblue");
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 7. Conserva una clase fija
+
+Una fila siempre necesita `fila` y debe tener `agotada` solo si quedan cero plazas.
+
+<details><summary>Mostrar solución</summary>
+
+`<li class="fila" :class="{ agotada: plazas === 0 }">Turno</li>` conserva siempre la primera clase.
+
+</details>
+
+---
+
+## Ejercicio 8. Activa una clase con guion
+
+Pon la clase `fuera-de-plazo` cuando `tarde` sea verdadera.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `:class="{ 'fuera-de-plazo': tarde }"`. Comprueba el atributo de clase con los dos valores.
+
+</details>
+
+---
+
+## Ejercicio 9. Aplica un ancho calculado
+
+Una barra debe ocupar el 35 % al recibir el número 35. Construye el estilo y cambia el valor a 80.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `:style="{ width: porcentaje + '%' }"`. El ancho calculado pasa del 35 % al 80 % del contenedor.
+
+</details>
+
+---
+
+## Ejercicio 10. Elige una sola apariencia
+
+Un asiento puede ser `reservado` o `disponible`. Escribe una vinculación que solo aplique una de esas clases.
+
+<details><summary>Mostrar solución</summary>
+
+`:class="ocupado ? 'reservado' : 'disponible'"` escoge una clase según el booleano.
 
 </details>

@@ -98,7 +98,8 @@ Cada tema se encuentra en un archivo **Markdown (`.md`)** dentro de la carpeta d
 │   ├── Copilot-10-Microsoft.md
 │   ├── Copilot-11-Microsoft-365.md
 │   ├── Copilot-12-Copilot-Studio.md
-│   └── Copilot-13-Buenas-Prácticas.md
+│   ├── Copilot-13-Buenas-Prácticas.md
+│   └── Complemento-Frameworks-para-Prompting.md
 │
 ├── Ejercicios/
 │   ├── Ejercicios-01-Introducción.md
@@ -113,7 +114,8 @@ Cada tema se encuentra en un archivo **Markdown (`.md`)** dentro de la carpeta d
 │   ├── Ejercicios-10-Microsoft.md
 │   ├── Ejercicios-11-Microsoft-365.md
 │   ├── Ejercicios-12-Copilot-Studio.md
-│   └── Ejercicios-13-Buenas-Prácticas.md
+│   ├── Ejercicios-13-Buenas-Prácticas.md
+│   └── Ejercicios-Complemento-Frameworks-para-Prompting.md
 │
 └── README.md
 ```
@@ -201,6 +203,11 @@ Cada tema se encuentra en un archivo **Markdown (`.md`)** dentro de la carpeta d
       <td><a href="Temas/Copilot-13-Buenas-Prácticas.md">Copilot-13-Buenas-Prácticas</a></td>
       <td>Estrategias profesionales para adoptar Copilot de forma segura, útil y sostenible.</td>
     </tr>
+    <tr>
+      <td>Anexo</td>
+      <td><a href="Temas/Complemento-Frameworks-para-Prompting.md">Frameworks de prompting</a></td>
+      <td>Diez estructuras para formular y comprobar peticiones.</td>
+    </tr>
   </tbody>
 </table>
 
@@ -225,6 +232,7 @@ Cada tema cuenta con su propio fichero de ejercicios. Las soluciones están incl
 | 11   | [Ejercicios-11-Microsoft-365](Ejercicios/Ejercicios-11-Microsoft-365.md)                       |
 | 12   | [Ejercicios-12-Copilot-Studio](Ejercicios/Ejercicios-12-Copilot-Studio.md)                     |
 | 13   | [Ejercicios-13-Buenas-Prácticas](Ejercicios/Ejercicios-13-Buenas-Prácticas.md)                 |
+| Anexo | [Ejercicios de frameworks de prompting](Ejercicios/Ejercicios-Complemento-Frameworks-para-Prompting.md) |
 
 ---
 

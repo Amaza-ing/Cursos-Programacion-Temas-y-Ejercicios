@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 8: Propiedades Computadas, watch y watchEffect en Vue.js**
 
-A continuación, encontrarás 6 ejercicios prácticos sobre propiedades computadas, watch y watchEffect en Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre propiedades computadas, watch y watchEffect en Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -206,5 +206,53 @@ input {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 7. Compara el valor anterior
+
+Un ref `turno` cambia de «A» a «B». Registra ambos valores sin guardar una copia manual.
+
+<details><summary>Mostrar solución</summary>
+
+`watch(turno, (nuevo, anterior) => console.log(anterior, nuevo))` permite leer A y B en el cambio.
+
+</details>
+
+---
+
+## Ejercicio 8. Observa una propiedad concreta
+
+Tienes `const sala = reactive({ aforo: 8, nombre: 'Sur' })`. Ejecuta una acción solo cuando cambie el aforo.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `watch(() => sala.aforo, nuevo => console.log(nuevo))`. Cambiar únicamente el nombre no dispara el observador.
+
+</details>
+
+---
+
+## Ejercicio 9. Ejecuta una consulta inicial
+
+Un observador de `id` debe cargar tanto el valor inicial como los cambios posteriores.
+
+<details><summary>Mostrar solución</summary>
+
+`watch(id, cargar, { immediate: true })` llama a `cargar` inmediatamente y al cambiar el valor observado.
+
+</details>
+
+---
+
+## Ejercicio 10. Separa cálculo y efecto
+
+Un listado necesita el número de fichas visibles y escribir ese total en un registro al cambiar. Reparte esas dos tareas.
+
+<details><summary>Mostrar solución</summary>
+
+Obtén `total` con `computed(() => visibles.value.length)`. Usa `watch(total, n => console.log(n))` para registrar las actualizaciones.
 
 </details>

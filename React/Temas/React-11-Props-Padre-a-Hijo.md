@@ -296,3 +296,9 @@ Si necesitas cambiar algo, eso suele indicar que debe ser **estado** (useState) 
 ---
 
 En el próximo tema veremos **`className` y `htmlFor`**, dos atributos clave en React cuando trabajas con CSS y formularios.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-11-Props-Padre-a-Hijo)

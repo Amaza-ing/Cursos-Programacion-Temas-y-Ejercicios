@@ -2,9 +2,9 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre la comunicación entre componentes en Angular.
+A continuación, encontrarás 10 ejercicios prácticos sobre la comunicación entre componentes en Angular.
 
-Intenta resolverlos antes de consultar la solución.
+En los ejemplos que usan padre e hijo, guarda ambos componentes en la misma carpeta. El padre importa `ChildComponent` para poder usar `<app-child>` en su plantilla.
 
 ---
 
@@ -18,9 +18,11 @@ Crea un componente hijo que reciba un mensaje desde el padre y lo muestre en pan
 
 ```ts
 import { Component } from "@angular/core";
+import { ChildComponent } from "./child.component";
 
 @Component({
   selector: "app-parent",
+  imports: [ChildComponent],
   templateUrl: "./parent.component.html",
 })
 export class ParentComponent {
@@ -92,9 +94,11 @@ export class ChildComponent {
 
 ```ts
 import { Component } from "@angular/core";
+import { ChildComponent } from "./child.component";
 
 @Component({
   selector: "app-parent",
+  imports: [ChildComponent],
   templateUrl: "./parent.component.html",
 })
 export class ParentComponent {
@@ -119,7 +123,7 @@ export class ParentComponent {
 
 ### **Ejercicio 3: Uso de `input()` con Signals**
 
-Crea un componente hijo que reciba una Signal de un padre y la muestre en pantalla.
+Pasa un texto del padre al hijo. En el hijo, usa `input()` para leerlo como señal y mostrarlo en la plantilla.
 
 <details><summary>Mostrar solución</summary>
 
@@ -153,7 +157,7 @@ export class ChildComponent {
 
 ---
 
-### **Ejercicio 4: Uso de `output()` con Signals**
+### **Ejercicio 4: Enviar un evento con `output()`**
 
 Crea un componente hijo que emita un evento al padre utilizando `output()`.
 
@@ -172,24 +176,33 @@ export class ChildComponent {
   emittedMsg = output<string>();
 
   sendMsg() {
-    this.emittedMsg.emit("Mensaje desde el hijo con Signals");
+    this.emittedMsg.emit("Mensaje desde el hijo");
   }
 }
+```
+
+#### **Archivo: `child.component.html`**
+
+```html
+<button (click)="sendMsg()">Enviar mensaje</button>
 ```
 
 #### **Archivo: `parent.component.html`**
 
 ```html
 <app-child (emittedMsg)="updateMsg($event)"></app-child>
+<p>{{ receivedMsg }}</p>
 ```
 
 #### **Archivo: `parent.component.ts`**
 
 ```ts
 import { Component } from "@angular/core";
+import { ChildComponent } from "./child.component";
 
 @Component({
   selector: "app-parent",
+  imports: [ChildComponent],
   templateUrl: "./parent.component.html",
 })
 export class ParentComponent {
@@ -224,8 +237,8 @@ export class ChildComponent {
   message = input("");
   emittedMsg = output<string>();
 
-  updateMsg() {
-    this.emittedMsg.emit(this.message());
+  updateMsg(texto: string) {
+    this.emittedMsg.emit(texto);
   }
 }
 ```
@@ -233,29 +246,91 @@ export class ChildComponent {
 #### **Archivo: `child.component.html`**
 
 ```html
-<input [(ngModel)]="message" placeholder="Escribe un mensaje" />
-<button (click)="updateMsg()">Actualizar mensaje en el padre</button>
+<label>Mensaje <input #editor [value]="message()" /></label>
+<button (click)="updateMsg(editor.value)">Actualizar mensaje en el padre</button>
 ```
 
 #### **Archivo: `parent.component.html`**
 
 ```html
-<app-child [message]="parentMsg" (emittedMsg)="parentMsg = $event"></app-child>
-<p>Mensaje en el padre: {{ parentMsg }}</p>
+<app-child [message]="parentMsg()" (emittedMsg)="parentMsg.set($event)"></app-child>
+<p>Mensaje en el padre: {{ parentMsg() }}</p>
 ```
 
 #### **Archivo: `parent.component.ts`**
 
 ```ts
 import { Component, signal } from "@angular/core";
+import { ChildComponent } from "./child.component";
 
 @Component({
   selector: "app-parent",
+  imports: [ChildComponent],
   templateUrl: "./parent.component.html",
 })
 export class ParentComponent {
   parentMsg = signal("");
 }
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Exige un identificador
+
+Un hijo necesita siempre un identificador numérico. Haz que Angular detecte que el padre olvidó proporcionarlo.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `id = input.required<number>()` con `input` importado de `@angular/core`. Usa `[id]="7"` en el padre y comprueba el diagnóstico si lo quitas.
+
+</details>
+
+---
+
+### Ejercicio 7. Ofrece una entrada predeterminada
+
+La tarjeta muestra «Libre» cuando el padre omite su etiqueta. Permite sobrescribirla con «Reservada».
+
+<details><summary>Mostrar solución</summary>
+
+Declara `estado = input('Libre')`. En el hijo usa `{{ estado() }}` y en una instancia del padre pasa `estado="Reservada"`.
+
+</details>
+
+---
+
+### Ejercicio 8. Envía cuál se eligió
+
+Dos fichas emiten una selección. Haz que el padre reciba el código numérico de la pulsada.
+
+<details><summary>Mostrar solución</summary>
+
+En la ficha declara `elegida = output<number>()` y emite `elegida.emit(7)` para el código 7. El padre usa `(elegida)="seleccion = $event"`.
+
+</details>
+
+---
+
+### Ejercicio 9. Distingue literal y expresión
+
+Una entrada `cantidad` requiere un número. Envía el valor tres desde la plantilla del padre.
+
+<details><summary>Mostrar solución</summary>
+
+Escribe `[cantidad]="3"`. Los corchetes evalúan la expresión numérica. Con `cantidad="3"` se entrega texto si la entrada no transforma el atributo.
+
+</details>
+
+---
+
+### Ejercicio 10. Deriva un valor en el hijo
+
+Una ficha recibe `precio = input.required<number>()`. Muestra el doble sin cambiar el precio del padre.
+
+<details><summary>Mostrar solución</summary>
+
+En el template usa `{{ precio() * 2 }}`. Si el padre pasa 6, la ficha muestra 12 y el valor del padre sigue siendo 6.
 
 </details>

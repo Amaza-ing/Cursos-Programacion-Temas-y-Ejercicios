@@ -72,7 +72,7 @@ describe("MensajeComponent", () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [MensajeComponent],
+      imports: [MensajeComponent],
     });
 
     fixture = TestBed.createComponent(MensajeComponent);
@@ -188,19 +188,19 @@ describe("UsuarioComponent", () => {
     const spy = jasmine.createSpyObj("UsuarioService", ["obtenerNombre"]);
 
     TestBed.configureTestingModule({
-      declarations: [UsuarioComponent],
+      imports: [UsuarioComponent],
       providers: [{ provide: UsuarioService, useValue: spy }],
     });
 
-    fixture = TestBed.createComponent(UsuarioComponent);
-    component = fixture.componentInstance;
     usuarioServiceSpy = TestBed.inject(
       UsuarioService,
     ) as jasmine.SpyObj<UsuarioService>;
+    usuarioServiceSpy.obtenerNombre.and.returnValue("María");
+    fixture = TestBed.createComponent(UsuarioComponent);
+    component = fixture.componentInstance;
   });
 
   it("debería mostrar el nombre del usuario", () => {
-    usuarioServiceSpy.obtenerNombre.and.returnValue("María");
     fixture.detectChanges();
     expect(component.nombre).toBe("María");
   });
@@ -221,12 +221,12 @@ Escribe un test para un método que devuelve un observable.
 
 ```ts
 import { Injectable } from "@angular/core";
-import { of, Observable } from "rxjs";
+import { delay, of, Observable } from "rxjs";
 
 @Injectable({ providedIn: "root" })
 export class DatosService {
   obtenerDatos(): Observable<string[]> {
-    return of(["dato1", "dato2", "dato3"]);
+    return of(["dato1", "dato2", "dato3"]).pipe(delay(0));
   }
 }
 ```
@@ -254,5 +254,65 @@ describe("DatosService", () => {
   });
 });
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Comprueba un límite
+
+El método `quedan(total, ocupadas)` devuelve la diferencia. Escribe una prueba para una sala llena.
+
+<details><summary>Mostrar solución</summary>
+
+Dentro de una prueba Jasmine usa `expect(quedan(12, 12)).toBe(0)`. Una implementación que siempre devolviera uno fallaría.
+
+</details>
+
+---
+
+### Ejercicio 7. Verifica el texto renderizado
+
+Un componente muestra su propiedad `sala` en un `h2`. Comprueba que cambiar a «Patio» llega al DOM.
+
+<details><summary>Mostrar solución</summary>
+
+Asigna `fixture.componentInstance.sala = 'Patio'`, llama a `fixture.detectChanges()` y verifica `expect(fixture.nativeElement.querySelector('h2').textContent.trim()).toBe('Patio')`.
+
+</details>
+
+---
+
+### Ejercicio 8. Cuenta llamadas al guardar
+
+El botón de una ficha llama a `servicio.guardar`. Verifica que un clic produce una sola llamada.
+
+<details><summary>Mostrar solución</summary>
+
+Tras sustituir el servicio por un espía, pulsa `fixture.nativeElement.querySelector('button').click()` y usa `expect(servicio.guardar).toHaveBeenCalledTimes(1)`.
+
+</details>
+
+---
+
+### Ejercicio 9. Simula una lista vacía
+
+Una vista muestra «Sin turnos» si el método observable `listar` devuelve una lista vacía. Prepara esa respuesta.
+
+<details><summary>Mostrar solución</summary>
+
+Configura `servicio.listar.and.returnValue(of([]))`, importa `of` de RxJS y ejecuta la detección de cambios. Comprueba que el texto está en la vista.
+
+</details>
+
+---
+
+### Ejercicio 10. Evita contaminación entre casos
+
+Una prueba cambia el contador de un componente y la siguiente debe empezar en cero. ¿Dónde crearías la instancia?
+
+<details><summary>Mostrar solución</summary>
+
+Crea el `fixture` dentro de `beforeEach` y recupera su `componentInstance` para cada prueba. Un caso ya no hereda las mutaciones del anterior.
 
 </details>

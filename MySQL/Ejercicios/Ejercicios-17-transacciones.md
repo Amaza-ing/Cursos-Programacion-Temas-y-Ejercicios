@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 17: Transacciones en MySQL**
 
-A continuación, encontrarás 5 ejercicios prácticos para trabajar con **transacciones** en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos para trabajar con **transacciones** en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -8,17 +8,34 @@ Intenta resolverlos antes de consultar la solución.
 
 ### **Ejercicio 1: Transferencia entre cuentas con control de errores**
 
-En la tabla `accounts(id, balance)`, realiza una transacción para transferir 250 de la cuenta `id = 3` a la cuenta `id = 4`. Si alguna actualización falla, revierte todos los cambios.
+En una tabla InnoDB `accounts(id, balance)`, con `id` como clave primaria, transfiere 250 de la cuenta 3 a la cuenta 4. Revierte todos los cambios si falta una cuenta, si el saldo es insuficiente o si falla alguna actualización.
 
 <details><summary>Mostrar Solución</summary>
 
 ```sql
-START TRANSACTION;
-UPDATE accounts SET balance = balance - 250 WHERE id = 3;
-UPDATE accounts SET balance = balance + 250 WHERE id = 4;
-COMMIT;
--- Si algo falla:
--- ROLLBACK;
+DELIMITER //
+CREATE PROCEDURE transferir_250()
+BEGIN
+  DECLARE EXIT HANDLER FOR SQLEXCEPTION
+  BEGIN
+    ROLLBACK;
+    RESIGNAL;
+  END;
+
+  START TRANSACTION;
+  UPDATE accounts SET balance = balance - 250 WHERE id = 3 AND balance >= 250;
+  IF ROW_COUNT() <> 1 THEN
+    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Origen inexistente o saldo insuficiente';
+  END IF;
+  UPDATE accounts SET balance = balance + 250 WHERE id = 4;
+  IF ROW_COUNT() <> 1 THEN
+    SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Destino inexistente';
+  END IF;
+  COMMIT;
+END//
+DELIMITER ;
+
+CALL transferir_250();
 ```
 
 </details>
@@ -56,13 +73,10 @@ UPDATE inventory
 SET quantity = quantity - 5
 WHERE product_id = 7 AND quantity >= 5;
 
--- Validar si se actualizó alguna fila
-IF ROW_COUNT() = 0 THEN
-  ROLLBACK;
-ELSE
-  COMMIT;
-END IF;
+SELECT ROW_COUNT() AS filas_actualizadas;
 ```
+
+Ejecuta estas sentencias en la misma conexión. Si el resultado es `1`, ejecuta `COMMIT;`. Si es `0`, el producto no existe o quedan menos de cinco unidades. Ejecuta `ROLLBACK;` y comunica que no se ha podido reservar el lote.
 
 </details>
 
@@ -96,9 +110,70 @@ En `products(id, price)` y `suppliers(id, city)`, actualiza el precio del produc
 START TRANSACTION;
 UPDATE products SET price = 19.99 WHERE id = 5;
 UPDATE suppliers SET city = 'Barcelona' WHERE id = 2;
-COMMIT;
--- Si alguna falla:
--- ROLLBACK;
 ```
+
+Ejecuta las sentencias una a una en la misma conexión. Verifica que ambos registros existen y tienen los valores pedidos antes de ejecutar `COMMIT;`. Si falta alguno o la sesión devuelve un error durante las actualizaciones, ejecuta `ROLLBACK;`.
+
+</details>
+
+---
+
+Usa `CREATE TABLE cupos_demo (id INT PRIMARY KEY, libres INT) ENGINE=InnoDB;` y `INSERT INTO cupos_demo VALUES (1,5);` en una base de práctica. Empieza con la inserción confirmada.
+
+### Ejercicio 6. Cancela un descuento
+
+Resta una plaza y consulta el saldo dentro de la transacción. Después recupera el saldo inicial.
+
+<details><summary>Mostrar solución</summary>
+
+`START TRANSACTION; UPDATE cupos_demo SET libres=libres-1 WHERE id=1; SELECT libres FROM cupos_demo; ROLLBACK;`. Dentro verás 4 y al repetir el SELECT verás 5.
+
+</details>
+
+---
+
+### Ejercicio 7. Compara dos conexiones
+
+Con aislamiento READ COMMITTED, deja un cambio de 5 a 3 pendiente en A. ¿Qué lee B antes y después de confirmar A?
+
+<details><summary>Mostrar solución</summary>
+
+A ejecuta `START TRANSACTION; UPDATE cupos_demo SET libres=3 WHERE id=1;`. En B, con autocommit, un SELECT lee 5. Tras `COMMIT` en A, una nueva consulta en B lee 3.
+
+</details>
+
+---
+
+### Ejercicio 8. Verifica la actualización condicional
+
+Partiendo de 3 plazas, intenta reservar 4 mediante un único UPDATE condicionado y consulta las filas afectadas.
+
+<details><summary>Mostrar solución</summary>
+
+`UPDATE cupos_demo SET libres=libres-4 WHERE id=1 AND libres>=4; SELECT ROW_COUNT();` devuelve 0 y el saldo queda en 3.
+
+</details>
+
+---
+
+### Ejercicio 9. Libera un punto de guardado
+
+Dentro de una transacción crea y libera un punto llamado `revision`. ¿Sigue disponible para un retroceso parcial?
+
+<details><summary>Mostrar solución</summary>
+
+`START TRANSACTION; SAVEPOINT revision; RELEASE SAVEPOINT revision;`. Un posterior `ROLLBACK TO SAVEPOINT revision` falla porque ya se liberó. Termina con `ROLLBACK`.
+
+</details>
+
+---
+
+### Ejercicio 10. Separa definición y transacción
+
+Quieres ensayar una baja reversible. Explica por qué prepararías la tabla antes de iniciar la transacción de datos.
+
+<details><summary>Mostrar solución</summary>
+
+Un `CREATE TABLE` ordinario produce una confirmación implícita. Prepara la estructura y después usa `START TRANSACTION`, `DELETE` y `ROLLBACK` sobre filas de InnoDB.
 
 </details>

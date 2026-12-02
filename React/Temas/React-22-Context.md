@@ -129,8 +129,12 @@ Un patrón muy común es:
 - El estado vive en el componente que provee el contexto.
 - El contexto expone **estado + funciones**.
 
-```js
-value={{ user, login, logout }}
+En un contexto de sesión, pasa el usuario y las dos funciones en la propiedad `value` del proveedor. Dentro de `children`, los componentes podrán leer la sesión y llamar a esas funciones.
+
+```jsx
+<AuthContext.Provider value={{ user, login, logout }}>
+  {children}
+</AuthContext.Provider>
 ```
 
 Esto se usa mucho para:
@@ -206,3 +210,9 @@ Context debe ser claro y predecible.
 ---
 
 En el siguiente tema aprenderás a combinar **Context con usuarios** para gestionar autenticación global.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-22.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-22-Context)

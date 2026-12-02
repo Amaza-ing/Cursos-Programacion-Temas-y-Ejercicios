@@ -173,3 +173,9 @@ Uso en el componente padre:
 ---
 
 En el próximo tema exploraremos **Las Propiedades Computadas, watch y watchEffect**, para tener un proyecto completamente reactivo.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-Props-Events-Slots.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-07-Props-Events-Slots)

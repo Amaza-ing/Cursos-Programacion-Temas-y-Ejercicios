@@ -33,7 +33,7 @@ Un formulario en HTML se define con la etiqueta `<form>` y contiene diferentes e
 Los formularios pueden enviar datos mediante dos métodos:
 
 - **GET**: Envía los datos en la URL. Se usa para formularios de búsqueda o datos no sensibles.
-- **POST**: Envía los datos de forma oculta en el cuerpo de la solicitud. Se usa para datos sensibles o formularios grandes.
+- **POST** envía los datos en el cuerpo de la petición. El navegador y el servidor pueden leerlos. En un formulario de registro, usa HTTPS para cifrar la comunicación durante el envío.
 
 ### **Ejemplo de un formulario con GET:**
 
@@ -204,3 +204,9 @@ HTML ofrece validaciones automáticas mediante atributos como `required`, `patte
 - Aplicar validaciones HTML antes de depender de validaciones en JavaScript.
 - Utilizar `placeholder` solo como complemento, no como reemplazo de etiquetas `<label>`.
 - Emplear `fieldset` para agrupar campos relacionados.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-10-Formularios.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-10-Formularios)

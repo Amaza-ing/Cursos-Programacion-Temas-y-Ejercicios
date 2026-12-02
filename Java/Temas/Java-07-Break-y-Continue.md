@@ -417,3 +417,9 @@ public class Main {
 ---
 
 En el próximo tema veremos **métodos**: qué son, cómo se definen y cómo se usan para organizar mejor tu código cuando empieza a crecer.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-Break-y-Continue.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-07-Break-y-Continue)

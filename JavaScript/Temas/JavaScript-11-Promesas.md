@@ -202,3 +202,9 @@ executeAllSettled();
 Manejar la asincronía correctamente en JavaScript es clave para mejorar el rendimiento y evitar bloqueos en la ejecución del código.
 
 En el próximo tema veremos cómo podemos hacer peticiones a una API utilizando el método fetch y promesas.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11-Promesas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-11-Promesas)

@@ -16,16 +16,7 @@ En este tema aprenderás:
 
 Para usar formularios reactivos en Angular 19, es necesario importar `ReactiveFormsModule` en el Componente en el que lo vayamos a utilizar.
 
-```ts
-import { ReactiveFormsModule } from '@angular/forms';
-
-@Component({
-  imports: [ReactiveFormsModule]
-})
-export class ReactiveFormComponent {
-  ...
-}
-```
+La configuración completa aparece en `FormComponent`, junto al archivo HTML que usará la directiva `[formGroup]`.
 
 ---
 
@@ -37,10 +28,12 @@ La clave de los formularios reactivos en Angular está en `FormGroup` y `FormCon
 
 ```ts
 import { Component } from "@angular/core";
-import { FormGroup, FormControl } from "@angular/forms";
+import { ReactiveFormsModule, FormGroup, FormControl } from "@angular/forms";
 
 @Component({
   selector: "app-form",
+  imports: [ReactiveFormsModule],
+  templateUrl: "./form.component.html",
 })
 export class FormComponent {
   userForm = new FormGroup({
@@ -70,7 +63,7 @@ export class FormComponent {
 
 ### **3.1. Limpiar los campos al enviar el formulario**
 
-Para reestablecer los campos podemos usar el método `reset()` de los formularios reactivos. De este modo, cuando se envíe el formulario desaparecerá lo que el usuario haya escrito.
+Sustituye el método `submitForm()` del componente por el siguiente. Primero lee el valor del formulario. Después llama a `reset()` para vaciar los campos tras el envío.
 
 > Nota: Si reseteas el formulario hazlo en último lugar, después de aplicar el resto de la lógica o perderás los datos.
 
@@ -94,6 +87,8 @@ En los formularios reactivos, las validaciones se agregan en el constructor del 
 
 #### **Archivo: `form.component.ts`**
 
+Conserva el decorador, la plantilla y el método de envío del ejemplo anterior. Añade `Validators` a la importación de formularios y sustituye la inicialización de `userForm`.
+
 ```ts
 import { Validators } from "@angular/forms";
 
@@ -109,14 +104,14 @@ export class FormComponent {
 
 ```html
 <form [formGroup]="userForm" (ngSubmit)="submitForm()">
-  <label>Nombre:</label>
-  <input type="text" formControlName="name" />
+  <label for="nombre">Nombre:</label>
+  <input id="nombre" type="text" formControlName="name" />
   @if (userForm.controls['name'].invalid && userForm.controls['name'].touched) {
   <p class="field-error">El nombre debe tener al menos 3 caracteres.</p>
   }
 
-  <label>Email:</label>
-  <input type="email" formControlName="email" />
+  <label for="correo">Email:</label>
+  <input id="correo" type="email" formControlName="email" />
   @if (userForm.controls['email'].invalid && userForm.controls['email'].touched)
   {
   <p class="field-error">Ingresa un email válido.</p>
@@ -172,3 +167,9 @@ export class FormComponent {
 ---
 
 En el próximo tema, exploraremos **qué son los servicios y cómo podemos utilizarlos para gestionar el estado global de nuestra aplicación**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-Formularios-Reactivos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-12-Formularios-Reactivos)

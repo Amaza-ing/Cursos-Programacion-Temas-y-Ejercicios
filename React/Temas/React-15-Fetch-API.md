@@ -30,9 +30,13 @@ En este tema aprenderás:
 Ejemplo básico:
 
 ```js
-fetch("https://api.example.com/users")
-  .then((response) => response.json())
-  .then((data) => console.log(data));
+fetch("https://jsonplaceholder.typicode.com/users")
+  .then((response) => {
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return response.json();
+  })
+  .then((data) => console.log(data))
+  .catch((error) => console.error(error.message));
 ```
 
 En React, solemos usar `async/await` porque es más legible.
@@ -146,6 +150,7 @@ function Posts() {
       const response = await fetch(
         "https://jsonplaceholder.typicode.com/posts"
       );
+      if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
 
       if (!shouldIgnore) {
@@ -153,7 +158,9 @@ function Posts() {
       }
     };
 
-    loadPosts();
+    loadPosts().catch((error) => {
+      if (!shouldIgnore) console.error(error.message);
+    });
 
     return () => {
       shouldIgnore = true;
@@ -178,7 +185,7 @@ export default Posts;
 
 ## **6. POST básico con Fetch**
 
-Para enviar datos:
+Para probar el envío usaremos JSONPlaceholder. El servicio simula el alta y devuelve una respuesta, pero una consulta posterior seguirá mostrando los datos de ejemplo.
 
 - Método `POST`
 - Cabecera `Content-Type: application/json`
@@ -188,7 +195,7 @@ Para enviar datos:
 const createUser = async () => {
   const newUser = { name: "Alex", email: "alex@mail.com" };
 
-  const response = await fetch("https://api.example.com/users", {
+  const response = await fetch("https://jsonplaceholder.typicode.com/users", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -231,3 +238,9 @@ const createUser = async () => {
 ---
 
 En el próximo tema veremos **Axios**, una alternativa a Fetch con una API más cómoda para muchos casos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-15.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-15-Fetch-API)

@@ -119,11 +119,9 @@ El nombre "Cascading Style Sheets" proviene del concepto de **cascada**, que det
 
 ### **Orden de aplicación de estilos:**
 
-1. Estilos del navegador (por defecto).
-2. Estilos externos (`.css`).
-3. Estilos internos (`<style>` en HTML).
-4. Estilos en línea (`style=""` en la etiqueta HTML).
-5. Reglas con `!important` (tienen la mayor prioridad).
+Un `<link>` y un bloque `<style>` pueden definir reglas del mismo origen y prioridad. Entre reglas normales del autor, en la misma capa, gana el selector más específico. Si empatan, gana la declaración que aparece después. Puedes comprobarlo intercambiando en el HTML un `<link>` y un `<style>` que asignen colores distintos a `p`.
+
+Los estilos en línea prevalecen frente a esas reglas normales. La declaración `!important` cambia el nivel de prioridad y se evalúa antes que la especificidad.
 
 ### **Ejemplo de prioridad:**
 
@@ -137,7 +135,7 @@ p {
 }
 ```
 
-📌 **Las reglas con `!important`** sobrescriben cualquier otro estilo, incluso si proviene de un archivo externo. El uso de `!important` está completamente desaconsejado.
+El párrafo queda azul porque esa declaración es importante y la roja es normal. Entre declaraciones importantes también cuentan el origen y la capa. Por ejemplo, una declaración importante del usuario tiene prioridad sobre una importante del autor.
 
 ---
 
@@ -156,3 +154,9 @@ p {
 ---
 
 En el próximo tema, exploraremos **selectores y especificidad en CSS**, fundamentales para aplicar estilos de manera efectiva en una página web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-Introducción.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-01-Introduccion)

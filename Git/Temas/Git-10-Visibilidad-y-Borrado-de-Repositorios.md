@@ -100,3 +100,9 @@ rm -rf nombre-del-repositorio
 ---
 
 En el próximo tema, exploraremos **Qué es el README.md y cómo trabajar con markdown**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-10-Visibilidad-y-Borrado-de-Repositorios.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-10-Visibilidad-y-Borrado-de-Repositorios)

@@ -223,3 +223,9 @@ Aquí:
 ---
 
 En el próximo tema veremos **Atributos Reactivos**, para conectar estado con atributos HTML (por ejemplo `disabled`, `value`, `checked`).
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-07-useState)

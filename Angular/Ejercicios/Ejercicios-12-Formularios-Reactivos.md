@@ -120,3 +120,87 @@ export class FormComponent {
 ```
 
 </details>
+
+---
+
+### Ejercicio 4. Crea un valor no nulo
+
+Declara un campo reactivo de texto que vuelva a «Norte» al reiniciarlo.
+
+<details><summary>Mostrar solución</summary>
+
+`const sala = new FormControl('Norte', { nonNullable: true });`. Tras `sala.setValue('Sur'); sala.reset();` el valor vuelve a «Norte».
+
+</details>
+
+---
+
+### Ejercicio 5. Añade un mínimo numérico
+
+Un formulario reactivo de reserva admite una cantidad mínima de una plaza. Comprueba cero y uno.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `new FormControl(1, { validators: [Validators.required, Validators.min(1)] })`. Con 0 falla `min` y con 1 el control es válido.
+
+</details>
+
+---
+
+### Ejercicio 6. Actualiza un solo campo
+
+El grupo `ficha` contiene `alias` y `sala`. Cambia la sala sin volver a indicar el alias.
+
+<details><summary>Mostrar solución</summary>
+
+`ficha.patchValue({ sala: 'Norte' });` modifica solo esa propiedad. Consulta `ficha.value`.
+
+</details>
+
+---
+
+### Ejercicio 7. Examina un error concreto
+
+Un campo tiene errores por vacío o por correo incorrecto. Distingue ambos mensajes.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `correo.hasError('required')` para el vacío y `correo.hasError('email')` para un valor mal formado, con ambos validadores registrados.
+
+</details>
+
+---
+
+### Ejercicio 8. Desactiva un campo
+
+Desactiva `codigo` en un grupo habilitado y comprueba si el valor se incluye al obtener todos los datos.
+
+<details><summary>Mostrar solución</summary>
+
+`ficha.controls.codigo.disable();`. `ficha.value` omite el campo y `ficha.getRawValue()` lo incluye.
+
+</details>
+
+---
+
+### Ejercicio 9. Marca los campos pendientes
+
+Al intentar enviar un formulario inválido deben mostrarse errores incluso en campos que aún no se visitaron.
+
+<details><summary>Mostrar solución</summary>
+
+Comprueba `formulario.invalid` y llama a `formulario.markAllAsTouched()` antes de salir del manejador. Usa el estado `touched` en los avisos.
+
+</details>
+
+---
+
+### Ejercicio 10. Conecta el nombre correcto
+
+El grupo declara `telefono` y la plantilla usa `formControlName="tel"`. Corrige el enlace y prueba a escribir.
+
+<details><summary>Mostrar solución</summary>
+
+En el formulario enlazado con `[formGroup]` usa `formControlName="telefono"`. Verifica los cambios con `formulario.controls.telefono.value`.
+
+</details>

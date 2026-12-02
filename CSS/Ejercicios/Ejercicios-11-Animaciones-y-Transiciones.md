@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre animaciones y transiciones en CSS.
+A continuación, encontrarás 10 ejercicios prácticos sobre animaciones y transiciones en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -155,5 +155,65 @@ Crea un círculo que gire continuamente simulando un spinner de carga.
 ```html
 <div class="spinner"></div>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Limita una transición
+
+Un panel cambia fondo y anchura. Haz que solo el fondo tarde 200 ms en cambiar.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `transition: background-color 200ms ease`. La anchura se aplica de inmediato y el fondo pasa por valores intermedios.
+
+</details>
+
+---
+
+### Ejercicio 7. Pausa un movimiento
+
+Un indicador se anima de forma continua. Páralo mientras alguien sitúa el puntero encima.
+
+<details><summary>Mostrar solución</summary>
+
+`.indicador:hover { animation-play-state: paused; }`. Al retirar el puntero continuará desde la posición donde se detuvo.
+
+</details>
+
+---
+
+### Ejercicio 8. Conserva el estado final
+
+Una animación termina con `opacity: 1` sobre una etiqueta inicialmente transparente. Evita que vuelva a desaparecer.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `animation-fill-mode: forwards` a la animación finita. Al terminar conserva los valores del último fotograma.
+
+</details>
+
+---
+
+### Ejercicio 9. Alterna el sentido
+
+Una luz debe pasar dos veces entre dos intensidades y regresar en el segundo recorrido.
+
+<details><summary>Mostrar solución</summary>
+
+Define fotogramas de `opacity: .3` a `opacity: 1` y aplica `animation: brillo 1s linear 2 alternate`.
+
+</details>
+
+---
+
+### Ejercicio 10. Respeta la preferencia de movimiento
+
+Ofrece un indicador estático cuando la persona prefiera movimiento reducido.
+
+<details><summary>Mostrar solución</summary>
+
+`@media (prefers-reduced-motion: reduce) { .indicador { animation: none; } }`. Conserva el texto que explica el estado.
 
 </details>

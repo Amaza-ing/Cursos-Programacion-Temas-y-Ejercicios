@@ -547,3 +547,9 @@ Qué aporta este enfoque:
 ---
 
 En el próximo tema aprenderemos sobre los **métodos de los String**, y veremos cómo sacarle el máximo partido a este tipo de dato.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Métodos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-08-M%C3%A9todos)

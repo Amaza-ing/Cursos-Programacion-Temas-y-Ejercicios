@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 4: Funciones en JavaScript**
 
-A continuación, encontrarás 6 ejercicios prácticos sobre el uso de funciones en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre el uso de funciones en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -150,5 +150,53 @@ function subtract(a, b) {
 applyOperation(5, 3, add); // Salida: 8
 applyOperation(5, 3, subtract); // Salida: 2
 ```
+
+</details>
+
+---
+
+### Ejercicio 7. Corta una etiqueta
+
+Define una función que reciba un texto y devuelva sus tres primeras letras. Comprueba el caso «Sol» y el caso «Marina».
+
+<details><summary>Mostrar solución</summary>
+
+`function etiqueta(texto) { return texto.slice(0, 3); }` devuelve «Sol» y «Mar».
+
+</details>
+
+---
+
+### Ejercicio 8. Distingue retorno y salida
+
+Otra función necesita sumar uno al resultado de duplicar 6. Define `doble` para que la cuenta dé 13.
+
+<details><summary>Mostrar solución</summary>
+
+`const doble = n => n * 2; console.log(doble(6) + 1);`. El retorno numérico se puede usar en la suma.
+
+</details>
+
+---
+
+### Ejercicio 9. Devuelve pronto
+
+Calcula un precio por persona. Si el grupo es cero devuelve `null` para evitar la división.
+
+<details><summary>Mostrar solución</summary>
+
+`function cuota(total, grupo) { if (grupo === 0) return null; return total / grupo; }`. Con 12 y 3 devuelve 4.
+
+</details>
+
+---
+
+### Ejercicio 10. Pasa una función sin ejecutarla
+
+Escribe `aplicar` para transformar «sur» en «SUR» con una función recibida como argumento.
+
+<details><summary>Mostrar solución</summary>
+
+`const aplicar = (texto, transformar) => transformar(texto); aplicar("sur", s => s.toUpperCase());` devuelve «SUR».
 
 </details>

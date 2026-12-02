@@ -132,3 +132,9 @@ python main.py
 ---
 
 En el próximo tema, exploraremos **cómo clonar todas las ramas de un repositorio remoto a la vez y cómo actualizar el README.md o cualquier otro fichero en todas las ramas a la vez**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11-Readme.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-11-Readme)

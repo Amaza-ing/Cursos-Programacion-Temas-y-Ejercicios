@@ -426,3 +426,9 @@ items.removeIf(item -> item.equals("A"));
 ---
 
 En el siguiente tema aprenderemos qué son las **clases y objetos**, y nos adentraremos en el mundo de la programación orientada a objetos (**POO**).
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-ArrayList.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-13-ArrayList)

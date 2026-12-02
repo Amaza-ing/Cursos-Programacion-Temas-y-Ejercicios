@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre enlaces en HTML. Realiza cada uno en un editor de código y visualiza los resultados en tu navegador.
+A continuación, encontrarás 10 ejercicios prácticos sobre enlaces en HTML. Realiza cada uno en un editor de código y visualiza los resultados en tu navegador.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -79,5 +79,65 @@ Crea enlaces que permitan enviar un correo electrónico y realizar una llamada t
 <a href="mailto:correo@ejemplo.com">Enviar un correo</a>
 <a href="tel:+123456789">Llamar al 123456789</a>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Sube un nivel
+
+Desde `agenda/junio.html` enlaza con `contacto.html`, situado en la carpeta superior.
+
+<details><summary>Mostrar solución</summary>
+
+`<a href="../contacto.html">Contacto del centro</a>` resuelve la ruta desde el documento actual.
+
+</details>
+
+---
+
+### Ejercicio 7. Ve a una sección de otro archivo
+
+Desde la portada abre la sección `tarifas` de `visitas.html`.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<a href="visitas.html#tarifas">Tarifas de visita</a>` y comprueba que el destino tiene `id="tarifas"`.
+
+</details>
+
+---
+
+### Ejercicio 8. Describe el destino
+
+Dos enlaces dicen «aquí» y llevan a la agenda y a las tarifas. Reescribe sus textos para distinguirlos fuera del párrafo.
+
+<details><summary>Mostrar solución</summary>
+
+Usa «Consultar la agenda» y «Ver las tarifas». Cada enlace anuncia su destino por sí mismo.
+
+</details>
+
+---
+
+### Ejercicio 9. Ofrece una descarga
+
+Enlaza un archivo local `planos/sala.pdf` y propón el nombre `plano-sala.pdf` para la descarga.
+
+<details><summary>Mostrar solución</summary>
+
+`<a href="planos/sala.pdf" download="plano-sala.pdf">Descargar plano (PDF)</a>`.
+
+</details>
+
+---
+
+### Ejercicio 10. Corrige una ruta en otro sistema
+
+El archivo se llama `Sala.html` y el enlace `sala.html` falla tras publicar. ¿Qué debes hacer?
+
+<details><summary>Mostrar solución</summary>
+
+Haz coincidir exactamente el atributo `href` con `Sala.html` o renombra de forma coherente archivo y enlaces. Prueba en un servidor que distinga mayúsculas.
 
 </details>

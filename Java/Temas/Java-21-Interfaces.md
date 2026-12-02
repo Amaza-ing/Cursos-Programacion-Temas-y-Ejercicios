@@ -782,3 +782,9 @@ Este estilo hace el código más mantenible y extensible.
 ---
 
 En el siguiente tema seguiremos avanzando en Java con nuevas herramientas del lenguaje y veremos cómo comparar objetos correctamente con `equals`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-21-Interfaces.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-21-Interfaces)

@@ -743,3 +743,9 @@ Antes de pasar al siguiente tema, asegúrate de que puedes responder a estas pre
 - GitHub Privacy Statement: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
 - GitHub Copilot model hosting: https://docs.github.com/en/copilot/reference/ai-models/model-hosting
 - Microsoft Copilot Studio documentation: https://learn.microsoft.com/en-us/microsoft-copilot-studio/
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-Privacidad.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-03-Privacidad)

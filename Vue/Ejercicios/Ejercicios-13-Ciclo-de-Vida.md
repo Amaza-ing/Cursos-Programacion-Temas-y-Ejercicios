@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 13: El Ciclo de Vida de los Componentes en Vue.js**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre el ciclo de vida de los componentes en Vue.js.
+A continuación, encontrarás 10 ejercicios prácticos sobre el ciclo de vida de los componentes en Vue.js.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -186,5 +186,65 @@ p {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Lee una referencia DOM
+
+Un campo con `ref="entrada"` debe recibir el foco al aparecer su componente. ¿En qué hook lo harías?
+
+<details><summary>Mostrar solución</summary>
+
+Declara `const entrada = ref(null)` y usa `onMounted(() => entrada.value?.focus())`.
+
+</details>
+
+---
+
+## Ejercicio 7. Retira un listener global
+
+Una vista escucha el evento `resize` de la ventana. Evita que acumule escuchas tras abrirla varias veces.
+
+<details><summary>Mostrar solución</summary>
+
+Registra la misma función `medir` con `window.addEventListener('resize', medir)` en `onMounted` y retírala con `removeEventListener` en `onUnmounted`.
+
+</details>
+
+---
+
+## Ejercicio 8. Cuenta montajes con v-if
+
+Un padre oculta y muestra un hijo mediante `v-if`. ¿Cuántas veces se monta si empiezas visible, ocultas y vuelves a mostrarlo?
+
+<details><summary>Mostrar solución</summary>
+
+Dos. El primer ocultamiento desmonta la instancia y el siguiente cambio crea otra.
+
+</details>
+
+---
+
+## Ejercicio 9. Compara con v-show
+
+Repite el caso anterior usando `v-show` y predice qué sucede con el estado local del hijo.
+
+<details><summary>Mostrar solución</summary>
+
+Se conserva la instancia. `v-show` cambia la visualización con CSS y el estado local permanece al volver a mostrar el hijo.
+
+</details>
+
+---
+
+## Ejercicio 10. Espera al DOM actualizado
+
+Cambia un mensaje reactivo y lee inmediatamente el texto del elemento. ¿Cómo esperarías antes de medirlo?
+
+<details><summary>Mostrar solución</summary>
+
+Tras actualizar el ref, usa `await nextTick()` dentro de una función `async`. El DOM ya reflejará el nuevo mensaje.
 
 </details>

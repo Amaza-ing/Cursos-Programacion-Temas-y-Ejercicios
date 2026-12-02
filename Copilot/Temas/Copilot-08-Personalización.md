@@ -848,3 +848,9 @@ Copilot es más potente cuando se le dirige con claridad.
 - GitHub Docs — Copilot cloud agent.
 - GitHub Docs — Pull request summaries.
 - GitHub Docs — Copilot code review.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Personalización.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-08-Personalizaci%C3%B3n)

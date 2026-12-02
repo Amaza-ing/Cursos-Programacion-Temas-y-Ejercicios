@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 3: Variables Reactivas, Eventos y Binding en Vue.js**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre variables reactivas, eventos y binding en Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre variables reactivas, eventos y binding en Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -185,5 +185,65 @@ input {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Incrementa un ref desde JavaScript
+
+Un botón añade tres plazas al valor inicial 2. Usa una función en `script setup`.
+
+<details><summary>Mostrar solución</summary>
+
+Con `const plazas = ref(2)` define `function ampliar() { plazas.value += 3 }` y enlaza `@click="ampliar"`. Tras un clic se verá 5.
+
+</details>
+
+---
+
+## Ejercicio 7. Desactiva con un booleano
+
+Un botón para continuar debe estar desactivado mientras `listo` valga falso.
+
+<details><summary>Mostrar solución</summary>
+
+En la plantilla usa `<button :disabled="!listo">Continuar</button>`. Cambia el ref a verdadero y el botón se habilita.
+
+</details>
+
+---
+
+## Ejercicio 8. Escucha una tecla
+
+Confirma una búsqueda con Intro y evita lanzar la acción al escribir otras teclas.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<input @keyup.enter="buscar">`. Pon un contador en `buscar` para verificar que solo aumenta al pulsar Intro.
+
+</details>
+
+---
+
+## Ejercicio 9. Pasa la fila elegida
+
+Dos botones representan las salas «Norte» y «Sur». Entrega el nombre correcto a un único manejador.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `@click="elegir('Norte')"` y `@click="elegir('Sur')"`. En `elegir(nombre)` asigna `seleccion.value = nombre`.
+
+</details>
+
+---
+
+## Ejercicio 10. Copia un atributo dinámico
+
+Una referencia `enlace` contiene `/agenda`. Haz que la URL de un vínculo cambie cuando el ref pase a `/archivo`.
+
+<details><summary>Mostrar solución</summary>
+
+`<a :href="enlace">Abrir</a>` enlaza el atributo con el dato. Comprueba el destino antes y después del cambio.
 
 </details>

@@ -102,3 +102,9 @@ Esto descarga los cambios remotos y los aplica antes de los commits locales.
 ---
 
 En el próximo tema, exploraremos **cómo trabajar con `git cherry-pick` para seleccionar commits específicos y aplicarlos en otras ramas**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-Rebase.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-07-Rebase)

@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre CSS Grid.
+A continuación, encontrarás 10 ejercicios prácticos sobre CSS Grid.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -215,5 +215,65 @@ Usa `auto-fit` para crear una cuadrícula flexible que se ajuste al tamaño de l
   <div class="item">6</div>
 </div>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Calcula dos columnas
+
+En una cuadrícula de 310 px con 10 px de separación, reparte el resto con `1fr 2fr` y contenidos pequeños.
+
+<details><summary>Mostrar solución</summary>
+
+Quedan 300 px para las pistas. Las columnas medirán 100 y 200 px.
+
+</details>
+
+---
+
+### Ejercicio 7. Destaca una noticia
+
+Haz que la primera noticia ocupe todo el ancho de una cuadrícula aunque cambie su número de columnas.
+
+<details><summary>Mostrar solución</summary>
+
+`.destacada { grid-column: 1 / -1; }` abarca desde la primera hasta la última línea de la cuadrícula explícita.
+
+</details>
+
+---
+
+### Ejercicio 8. Configura las filas nuevas
+
+Cuando se añadan fichas a una cuadrícula de dos columnas, cada fila implícita debe medir al menos 6 rem y poder crecer.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `grid-auto-rows: minmax(6rem, auto)`. Añade una ficha con varias líneas y observa su fila.
+
+</details>
+
+---
+
+### Ejercicio 9. Centra una celda concreta
+
+Centra una insignia en los dos ejes de su celda sin cambiar las demás fichas.
+
+<details><summary>Mostrar solución</summary>
+
+`.insignia { place-self: center; }` centra ese elemento en su área.
+
+</details>
+
+---
+
+### Ejercicio 10. Detecta un área inválida
+
+Una plantilla dibuja el área `menu` en dos esquinas diagonales separadas. ¿Por qué se ignora y cómo la repararías?
+
+<details><summary>Mostrar solución</summary>
+
+Cada área nombrada debe ser rectangular. Por ejemplo, declara `grid-template-areas: "menu cabecera" "menu cuerpo";` para formar una columna continua.
 
 </details>

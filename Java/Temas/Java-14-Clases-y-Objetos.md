@@ -564,3 +564,9 @@ Por eso los constructores son importantes.
 ---
 
 En el siguiente tema profundizaremos en conceptos fundamentales de POO como **encapsulación**, **modificadores de acceso**, `this` en más detalle y cómo organizar mejor las clases para proyectos reales.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-14-Clases-y-Objetos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-14-Clases-y-Objetos)

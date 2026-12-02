@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 2: Condicionales en JavaScript**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre el uso de condicionales en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre el uso de condicionales en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -131,5 +131,65 @@ const age = parseInt(prompt("Introduce tu edad:"));
 const message = age >= 18 ? "Eres mayor de edad" : "Eres menor de edad";
 console.log(message);
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Incluye la hora de cierre
+
+Una ventanilla abre a las 9 y cierra a las 17. Decide qué mostrar a las 9, a las 16 y a las 17.
+
+<details><summary>Mostrar solución</summary>
+
+`hora >= 9 && hora < 17 ? "Abierta" : "Cerrada"` da «Abierta», «Abierta» y «Cerrada».
+
+</details>
+
+---
+
+### Ejercicio 7. Distingue cero de ausencia
+
+Una valoración puede ser 0 o `null`. Muestra «Pendiente» solo en el segundo caso.
+
+<details><summary>Mostrar solución</summary>
+
+`valoracion === null ? "Pendiente" : valoracion` conserva el cero. Prueba ambas entradas.
+
+</details>
+
+---
+
+### Ejercicio 8. Exige dos condiciones
+
+Una persona puede retirar una reserva si tiene el código correcto y el plazo sigue abierto. Comprueba las cuatro combinaciones booleanas.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `codigoValido && enPlazo`. Solo la pareja `true, true` permite la entrega.
+
+</details>
+
+---
+
+### Ejercicio 9. Agrupa casos de un menú
+
+Tanto `"s"` como `"S"` deben activar «Guardar». Cualquier otra letra muestra «Desconocida».
+
+<details><summary>Mostrar solución</summary>
+
+`switch (tecla) { case "s": case "S": console.log("Guardar"); break; default: console.log("Desconocida"); }`.
+
+</details>
+
+---
+
+### Ejercicio 10. Comprueba una comparación estricta
+
+Una máquina admite el número 4 y recibe a veces la cadena `"4"`. Haz que acepte solo el número.
+
+<details><summary>Mostrar solución</summary>
+
+`valor === 4` es verdadero para `4` y falso para `"4"`.
 
 </details>

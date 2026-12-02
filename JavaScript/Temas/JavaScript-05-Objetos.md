@@ -236,3 +236,9 @@ console.log(years); // Salida: 30
 Los objetos en JavaScript son una herramienta poderosa para estructurar y manipular datos complejos. Con la capacidad de agregar métodos, heredar propiedades y utilizar clases, los objetos forman la base de muchas aplicaciones modernas.
 
 En el próximo tema, profundizaremos en los **arrays** y cómo trabajar eficientemente con colecciones de datos en JavaScript.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-Objetos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-05-Objetos)

@@ -63,3 +63,5 @@ Lee `Ajuste` de izquierda a derecha. Entre paréntesis va el precio numérico qu
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-05-Funciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-05-Funciones)

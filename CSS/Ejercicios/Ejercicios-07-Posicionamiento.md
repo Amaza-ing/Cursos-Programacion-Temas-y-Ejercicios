@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre el posicionamiento en CSS.
+A continuación, encontrarás 10 ejercicios prácticos sobre el posicionamiento en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -140,5 +140,65 @@ Crea un `div` de 100x100px con fondo naranja y posiciónalo en el centro exacto 
 ```html
 <div class="center-box"></div>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Fija una insignia a la foto
+
+Coloca una etiqueta a 8 px del borde superior derecho de una foto dentro de `figure`.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `figure { position: relative; }` y `.etiqueta { position: absolute; top: 8px; right: 8px; }`.
+
+</details>
+
+---
+
+### Ejercicio 7. Conserva el hueco
+
+Desplaza un aviso 10 px hacia abajo sin desplazar a sus hermanos.
+
+<details><summary>Mostrar solución</summary>
+
+`.aviso { position: relative; top: 10px; }` conserva el espacio original del aviso en el flujo.
+
+</details>
+
+---
+
+### Ejercicio 8. Explica un sticky inmóvil
+
+Un título tiene `position: sticky` y nunca se pega al borde superior al desplazar su contenedor. Falta el umbral.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `top: 0` y prueba dentro de un contenedor con recorrido vertical suficiente.
+
+</details>
+
+---
+
+### Ejercicio 9. Superpone dos tarjetas
+
+Dos tarjetas posicionadas se solapan dentro del mismo contexto de apilamiento. Sitúa delante la tarjeta seleccionada.
+
+<details><summary>Mostrar solución</summary>
+
+Con `position: relative` en las dos, usa `.seleccionada { z-index: 1; }` y deja la otra en `auto`.
+
+</details>
+
+---
+
+### Ejercicio 10. Sitúa una ayuda en la ventana
+
+Añade un enlace que permanezca a 1 rem de la esquina inferior izquierda al desplazarte por una página larga.
+
+<details><summary>Mostrar solución</summary>
+
+`.ayuda { position: fixed; bottom: 1rem; left: 1rem; }`. Colócalo directamente en el cuerpo de la página para usar la ventana como referencia.
 
 </details>

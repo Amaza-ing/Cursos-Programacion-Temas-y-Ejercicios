@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 3: Claves Primarias y Foráneas**
 
-A continuación, encontrarás 6 ejercicios prácticos para crear relaciones entre tablas y aplicar restricciones de integridad con claves primarias y foráneas en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos para crear relaciones entre tablas y aplicar restricciones de integridad con claves primarias y foráneas en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -117,5 +117,55 @@ Consulta las claves y restricciones definidas en la tabla `products`.
 ```sql
 SHOW CREATE TABLE products;
 ```
+
+</details>
+
+---
+
+Usa una base de práctica con InnoDB. Las cuatro actividades pueden hacerse en orden.
+
+### Ejercicio 7. Separa clave y etiqueta
+
+Crea salas con una clave primaria numérica y un nombre obligatorio único.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE TABLE recintos (id INT PRIMARY KEY, nombre VARCHAR(40) NOT NULL UNIQUE) ENGINE=InnoDB;`. Dos ids distintos no podrán reutilizar el mismo nombre.
+
+</details>
+
+---
+
+### Ejercicio 8. Evita dobles reservas
+
+En una sala solo cabe una reserva por día. Haz que el par sala y fecha identifique una reserva, manteniendo la relación con `recintos`.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE TABLE reservas_dia (sala INT, dia DATE, PRIMARY KEY (sala,dia), FOREIGN KEY (sala) REFERENCES recintos(id)) ENGINE=InnoDB;`.
+
+</details>
+
+---
+
+### Ejercicio 9. Comprueba la referencia
+
+Inserta la sala 7 y reserva esa sala. Intenta reservar otra sala que todavía no existe.
+
+<details><summary>Mostrar solución</summary>
+
+`INSERT INTO recintos VALUES (7,'Patio'); INSERT INTO reservas_dia VALUES (7,'2026-06-08');`. La misma inserción con sala 99 falla por la clave foránea.
+
+</details>
+
+---
+
+### Ejercicio 10. Interpreta una baja rechazada
+
+Intenta retirar la sala 7 mientras siga existiendo la reserva. Explica qué requisito evita dejar datos huérfanos.
+
+<details><summary>Mostrar solución</summary>
+
+`DELETE FROM recintos WHERE id=7;` falla con la referencia activa. Para darla de baja en esta práctica, retira primero la reserva correspondiente.
 
 </details>

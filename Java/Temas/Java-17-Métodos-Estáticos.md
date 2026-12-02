@@ -522,3 +522,9 @@ int value = (int) Math.pow(2, 3); // 8
 ---
 
 En el siguiente tema continuaremos con los importantes conceptos de Programación Orientada a Objetos **Herencia y Polimorfismo**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-17-Métodos-Estáticos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-17-M%C3%A9todos-Est%C3%A1ticos)

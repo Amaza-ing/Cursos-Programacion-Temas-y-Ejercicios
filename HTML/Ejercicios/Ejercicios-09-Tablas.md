@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre tablas en HTML.
+A continuación, encontrarás 10 ejercicios prácticos sobre tablas en HTML.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -167,5 +167,65 @@ Diseña una tabla que tenga al menos 3 filas y 4 columnas con información ficti
   </tr>
 </table>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Da nombre al horario
+
+Añade a una tabla el título «Salidas del sábado» para que quede asociado a los datos.
+
+<details><summary>Mostrar solución</summary>
+
+Escribe `<caption>Salidas del sábado</caption>` como primer elemento dentro de `table`.
+
+</details>
+
+---
+
+### Ejercicio 7. Marca encabezados de fila
+
+La primera celda de cada fila identifica una ruta. Indica esa relación para «Ruta Norte».
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<th scope="row">Ruta Norte</th>` y deja las horas de esa ruta en celdas `td`.
+
+</details>
+
+---
+
+### Ejercicio 8. Relaciona columnas
+
+La primera fila contiene «Sala» y «Aforo». Declara ambos encabezados de columna.
+
+<details><summary>Mostrar solución</summary>
+
+`<thead><tr><th scope="col">Sala</th><th scope="col">Aforo</th></tr></thead>`. Coloca los datos en `tbody`.
+
+</details>
+
+---
+
+### Ejercicio 9. Coloca un total
+
+Dos filas registran 12 y 8 plazas. Añade al final una fila de total con la cifra comprobable.
+
+<details><summary>Mostrar solución</summary>
+
+Dentro de `tfoot` escribe `<tr><th scope="row">Total</th><td>20</td></tr>`.
+
+</details>
+
+---
+
+### Ejercicio 10. Detecta una cuadrícula irregular
+
+En una tabla de tres columnas, una celda de la segunda fila ocupa dos. ¿Cuántas celdas normales faltan para completar la fila?
+
+<details><summary>Mostrar solución</summary>
+
+Falta una. Por ejemplo, `<tr><td colspan="2">Taller conjunto</td><td>18:00</td></tr>` ocupa las tres columnas.
 
 </details>

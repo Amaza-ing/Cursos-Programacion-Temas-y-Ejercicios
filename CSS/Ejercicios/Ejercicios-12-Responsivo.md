@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre media queries y diseño responsivo en CSS.
+A continuación, encontrarás 10 ejercicios prácticos sobre media queries y diseño responsivo en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -130,5 +130,65 @@ Usa media queries para que el texto de un párrafo esté alineado al centro en o
   }
 }
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Prueba un umbral exacto
+
+Una barra cambia de una a dos columnas al llegar a 48 rem. Comprueba qué ocurre justo en el límite.
+
+<details><summary>Mostrar solución</summary>
+
+Define una columna por defecto y usa `@media (min-width: 48rem) { .barra { grid-template-columns: 1fr 1fr; } }` con `display: grid`. En el límite ya hay dos columnas.
+
+</details>
+
+---
+
+### Ejercicio 7. Adapta la impresión
+
+Oculta el menú al imprimir pero conserva las instrucciones del artículo.
+
+<details><summary>Mostrar solución</summary>
+
+`@media print { nav { display: none; } }`. Comprueba la vista previa de impresión.
+
+</details>
+
+---
+
+### Ejercicio 8. Distingue contenedor y ventana
+
+Una ficha aparece en un lateral estrecho incluso en escritorio. Cambia su distribución cuando su contenedor alcance 30 rem.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `container-type: inline-size` en el envoltorio y `@container (min-width: 30rem) { .ficha { display: flex; } }`. Estrecha solo el lateral.
+
+</details>
+
+---
+
+### Ejercicio 9. Haz que la foto quepa
+
+Una foto de 1000 px desborda una tarjeta de 280 px. Evita el desbordamiento conservando su proporción.
+
+<details><summary>Mostrar solución</summary>
+
+`.tarjeta img { max-width: 100%; height: auto; }` limita el ancho a la tarjeta.
+
+</details>
+
+---
+
+### Ejercicio 10. Ajusta los controles táctiles
+
+Aumenta el relleno de un botón cuando el dispositivo indique un puntero principal de poca precisión.
+
+<details><summary>Mostrar solución</summary>
+
+`@media (pointer: coarse) { button { padding: .8rem 1rem; } }`. Comprueba el cambio con la emulación de entrada táctil.
 
 </details>

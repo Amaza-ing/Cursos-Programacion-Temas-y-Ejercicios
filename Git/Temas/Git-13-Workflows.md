@@ -117,3 +117,7 @@ La estrategia ideal depende del equipo y el tipo de proyecto:
 [![Git Workflows](https://img.youtube.com/vi/67fWC193sBc/0.jpg)](https://www.youtube.com/watch?v=67fWC193sBc&list=PLzA2VyZwsq_8nVw1G6L9PehvqSoGjTjsX)
 
 ---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-Workflows.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-13-Workflows)

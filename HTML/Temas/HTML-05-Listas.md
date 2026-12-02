@@ -136,3 +136,9 @@ Las listas de descripción se utilizan para definir términos y sus respectivas 
 ---
 
 En el próximo tema, aprenderemos sobre **Elementos, etiquetas y atributos en HTML**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-y-05-Texto-y-Listas.md#tema-05)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-05-Listas)

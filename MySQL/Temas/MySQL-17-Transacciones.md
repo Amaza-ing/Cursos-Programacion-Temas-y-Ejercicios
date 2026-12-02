@@ -21,7 +21,7 @@ Las transacciones se rigen por cuatro propiedades conocidas como **ACID**:
 
 - **Atomicidad**: Todas las operaciones se completan o ninguna se aplica.
 - **Consistencia**: La base de datos pasa de un estado válido a otro.
-- **Aislamiento**: Las transacciones concurrentes no interfieren entre sí.
+- **Aislamiento** controla qué cambios de otras transacciones puede observar cada sesión. El resultado depende del nivel configurado.
 - **Durabilidad**: Los cambios confirmados persisten incluso ante fallos.
 
 ---
@@ -34,7 +34,7 @@ START TRANSACTION;
 COMMIT; -- confirma los cambios
 ```
 
-Si algo falla, puedes deshacer los cambios:
+Mientras la transacción siga abierta puedes elegir `ROLLBACK` en lugar de `COMMIT`. Una vez confirmado el trabajo, un `ROLLBACK` posterior ya no lo deshace.
 
 ```sql
 ROLLBACK; -- revierte la transacción
@@ -44,20 +44,27 @@ ROLLBACK; -- revierte la transacción
 
 ## **4. Ejemplo básico**
 
-Supongamos que queremos transferir dinero de una cuenta a otra:
+Prepara dos cuentas ficticias en la misma conexión. La tabla temporal usa InnoDB. Partirás de saldos de 300 y 40 para poder comprobar ambos movimientos.
+
+```sql
+CREATE TEMPORARY TABLE cuentas_practica (
+  id INT PRIMARY KEY,
+  saldo DECIMAL(10,2) NOT NULL
+) ENGINE=InnoDB;
+INSERT INTO cuentas_practica VALUES (1,300.00),(2,40.00);
+```
+
+Inicia la transferencia y comprueba enseguida cuántas filas cambió cada orden. Si alguna falla o devuelve cero filas, ejecuta `ROLLBACK` y da por terminado ese intento. Ejecuta las órdenes una a una.
 
 ```sql
 START TRANSACTION;
-UPDATE accounts SET balance = balance - 100 WHERE id = 1;
-UPDATE accounts SET balance = balance + 100 WHERE id = 2;
-COMMIT;
+UPDATE cuentas_practica SET saldo = saldo - 100 WHERE id = 1 AND saldo >= 100;
+SELECT ROW_COUNT() AS cuentas_cargadas;
+UPDATE cuentas_practica SET saldo = saldo + 100 WHERE id = 2;
+SELECT ROW_COUNT() AS cuentas_abonadas;
 ```
 
-Si alguna de las dos actualizaciones falla, podemos hacer:
-
-```sql
-ROLLBACK;
-```
+Si ambos recuentos valen uno, `COMMIT` confirma el traspaso. Los saldos pasan a 200 y 140 y conservan la suma inicial de 340. Con `ROLLBACK` antes de confirmar recuperarías 300 y 40.
 
 ---
 
@@ -67,10 +74,10 @@ Un **savepoint** es un punto de guardado intermedio dentro de una transacción:
 
 ```sql
 START TRANSACTION;
-UPDATE accounts SET balance = balance - 50 WHERE id = 1;
-SAVEPOINT sp1;
-UPDATE accounts SET balance = balance + 50 WHERE id = 2;
-ROLLBACK TO sp1; -- vuelve al estado después del primer UPDATE
+SAVEPOINT antes_del_traspaso;
+UPDATE cuentas_practica SET saldo = saldo - 50 WHERE id = 1;
+UPDATE cuentas_practica SET saldo = saldo + 50 WHERE id = 2;
+ROLLBACK TO SAVEPOINT antes_del_traspaso; -- deshace ambos movimientos
 COMMIT;
 ```
 
@@ -114,3 +121,9 @@ SET TRANSACTION ISOLATION LEVEL READ COMMITTED;
 ---
 
 En el siguiente tema aprenderemos a **usar el IF en consultas y en procedimientos almacenados**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-17-transacciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-17-Transacciones)

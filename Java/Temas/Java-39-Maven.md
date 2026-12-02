@@ -1733,3 +1733,9 @@ Aprender Maven te prepara para trabajar con proyectos Java reales, librerías ex
 ---
 
 En el siguiente tema terminaremos el curso con un **Proyecto Final**, donde podrás unir muchos de los conceptos aprendidos en una aplicación práctica.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-39-Maven.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-39-Maven)

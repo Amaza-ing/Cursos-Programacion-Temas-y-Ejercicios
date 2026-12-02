@@ -158,3 +158,9 @@ Esto confirma que el programa se ha ejecutado correctamente.
 ---
 
 En el próximo tema comenzaremos a trabajar con **variables y tipos de datos**, la base para empezar a escribir programas útiles en Java.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-Cómo-Empezar.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-01-Empezar-con-Java)

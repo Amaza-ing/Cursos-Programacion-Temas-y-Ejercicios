@@ -122,7 +122,7 @@ Se aplicará a todos los elementos. Tiene la especificidad más baja.
 
 ## **3. Especificidad en CSS**
 
-La especificidad determina qué regla CSS se aplica cuando hay múltiples reglas en conflicto.
+La especificidad compara los selectores que compiten con el mismo origen, importancia y capa.
 
 ### **Prioridad de los selectores:**
 
@@ -130,7 +130,7 @@ La especificidad determina qué regla CSS se aplica cuando hay múltiples reglas
 2. Selectores de ID (`#id`).
 3. Selectores de clase (`.clase`), atributos y pseudo-clases (`:hover`).
 4. Selectores de etiqueta (`elemento`).
-5. Estilos heredados y de navegador → **Menos prioridad**.
+La herencia actúa cuando la cascada no proporciona un valor propio para una propiedad heredable. No suma especificidad al selector.
 
 ### **Ejemplo de especificidad:**
 
@@ -152,7 +152,7 @@ Si un `<p>` tiene la clase `highlighted` y el ID `some-id`, se aplicará el colo
 
 ### **Prioridad de la cascada:**
 
-Si existen selectores con la misma especificidad se aplicarán los estilos del que se encuentre en último lugar en el código.
+En este ejemplo las reglas tienen el mismo origen, importancia, capa y especificidad. Por eso se aplica la última declaración.
 
 ```css
 .some-class {
@@ -178,7 +178,7 @@ Aquí se aplicará el color azul.
 
 ## **4. Uso de `!important`**
 
-La regla `!important` sobrescribe todas las reglas anteriores, incluso si tienen mayor especificidad.
+Una declaración de autor marcada `!important` prevalece sobre las declaraciones normales de autor para esa propiedad. Si dos declaraciones son importantes, la cascada todavía debe resolver cuál gana.
 
 ```css
 p {
@@ -210,3 +210,9 @@ p {
 ---
 
 En el próximo tema, aprenderemos sobre **el modelo de caja en CSS**, un concepto esencial para comprender el diseño y el espaciado de los elementos en una página web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Selectores.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-02-Selectores)

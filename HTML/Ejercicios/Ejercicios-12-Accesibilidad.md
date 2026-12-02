@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre accesibilidad en HTML.
+A continuación, encontrarás 10 ejercicios prácticos sobre accesibilidad en HTML.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -59,9 +59,9 @@ Corrige el siguiente código para que la imagen tenga un texto alternativo adecu
 
 ---
 
-### **Ejercicio 4: Hacer una lista navegable con teclado usando `tabindex`**
+### **Ejercicio 4: Comprobar el orden del foco con teclado**
 
-Agrega `tabindex` a los enlaces de la siguiente lista para definir el orden de navegación.
+Haz que Tab recorra Inicio, Servicios y Contacto en el orden de lectura, sin asignar posiciones numéricas.
 
 ```html
 <ul>
@@ -75,9 +75,9 @@ Agrega `tabindex` a los enlaces de la siguiente lista para definir el orden de n
 
 ```html
 <ul>
-  <li><a href="#" tabindex="1">Inicio</a></li>
-  <li><a href="#" tabindex="2">Servicios</a></li>
-  <li><a href="#" tabindex="3">Contacto</a></li>
+  <li><a href="index.html">Inicio</a></li>
+  <li><a href="servicios.html">Servicios</a></li>
+  <li><a href="contacto.html">Contacto</a></li>
 </ul>
 ```
 
@@ -108,5 +108,65 @@ Añade el atributo `role` al siguiente código para indicar que la navegación e
   </ul>
 </nav>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Salta el menú con teclado
+
+Añade el primer enlace de una página para que permita ir directamente a las noticias.
+
+<details><summary>Mostrar solución</summary>
+
+`<a href="#noticias">Saltar a las noticias</a>` apunta a `<main id="noticias">`. Pruébalo con Tab e Intro.
+
+</details>
+
+---
+
+### Ejercicio 7. Asocia una ayuda de formato
+
+Un campo de socio necesita una etiqueta y la indicación «Seis cifras». Relaciona ambos textos con el campo.
+
+<details><summary>Mostrar solución</summary>
+
+`<label for="socio">Número de socio</label><input id="socio" aria-describedby="ayuda"><p id="ayuda">Seis cifras</p>`.
+
+</details>
+
+---
+
+### Ejercicio 8. Elige un control de acción
+
+Un texto pulsable abre un panel. Sustituye el `span` que imitaba un botón por un control con teclado.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<button type="button">Abrir panel</button>` y conecta el manejador al botón. Prueba con Tab, Intro y Espacio.
+
+</details>
+
+---
+
+### Ejercicio 9. Conserva el orden de tabulación
+
+Tres enlaces aparecen en orden visual A, B y C, pero tienen `tabindex` positivos en orden inverso. Recupera el orden del documento.
+
+<details><summary>Mostrar solución</summary>
+
+Quita los `tabindex` positivos. Los enlaces con `href` ya se recorren con Tab en su orden natural.
+
+</details>
+
+---
+
+### Ejercicio 10. Describe un grupo de opciones
+
+Tres radios eligen mañana, tarde o noche. Añade un nombre para el grupo que los lectores de pantalla puedan anunciar.
+
+<details><summary>Mostrar solución</summary>
+
+Agrúpalos en `<fieldset><legend>Turno de visita</legend>…</fieldset>`. Cada radio conserva su propia etiqueta y comparte el atributo `name`.
 
 </details>

@@ -549,3 +549,9 @@ public class Main {
 ---
 
 En el próximo tema aprenderemos sobre los **Wrappers de tipos primitivos**, y verás qué ventajas tienen frente a usar los tipos básicos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-09-Métodos-de-los-String.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-09-M%C3%A9todos-de-los-String)

@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 13: Funciones en MySQL**
 
-A continuación, encontrarás 5 ejercicios prácticos para crear y usar **funciones** en MySQL, aplicando también la comparación con procedimientos almacenados.
+A continuación, encontrarás 10 ejercicios prácticos para crear y usar **funciones** en MySQL, aplicando también la comparación con procedimientos almacenados.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -127,5 +127,65 @@ DELIMITER ;
 SELECT first_name, edad_en_meses(age) AS meses
 FROM customers;
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Convierte minutos restantes
+
+Define una función que devuelva los minutos que sobran después de contar horas completas. Pruébala con 75.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE FUNCTION resto_hora(m INT) RETURNS INT DETERMINISTIC RETURN MOD(m,60);`. `SELECT resto_hora(75);` devuelve 15.
+
+</details>
+
+---
+
+### Ejercicio 7. Devuelve una etiqueta de sala
+
+Una función recibe un número y devuelve una cadena como «Sala 7».
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE FUNCTION etiqueta_sala(n INT) RETURNS VARCHAR(30) DETERMINISTIC RETURN CONCAT('Sala ',n);`. Prueba `SELECT etiqueta_sala(7);`.
+
+</details>
+
+---
+
+### Ejercicio 8. Examina una entrada nula
+
+Predice el resultado de `etiqueta_sala(NULL)` con la definición del ejercicio anterior.
+
+<details><summary>Mostrar solución</summary>
+
+`CONCAT` devuelve `NULL` si recibe un argumento nulo. `SELECT etiqueta_sala(NULL) IS NULL;` devuelve 1.
+
+</details>
+
+---
+
+### Ejercicio 9. Calcula una media exacta
+
+Crea una función para la media de dos enteros, con dos decimales de salida. Comprueba 2 y 3.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE FUNCTION media_dos(a INT,b INT) RETURNS DECIMAL(12,2) DETERMINISTIC RETURN (a+b)/2;`. `SELECT media_dos(2,3);` devuelve 2.50.
+
+</details>
+
+---
+
+### Ejercicio 10. Revisa el contrato de retorno
+
+Recupera la definición de `media_dos` y verifica qué tipo ofrece a las consultas que la utilizan.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `SHOW CREATE FUNCTION media_dos;` y localiza `RETURNS decimal(12,2)`.
 
 </details>

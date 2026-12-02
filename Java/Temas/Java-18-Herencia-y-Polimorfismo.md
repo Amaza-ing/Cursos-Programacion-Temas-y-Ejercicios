@@ -447,3 +447,9 @@ public class Main {
 ---
 
 En el siguiente tema aprenderemos a organizar el proyecto en **Packages** o paquetes, que te ayudan a diseñar jerarquías más robustas y a organizar el código.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-18-Herencia-y-Polimorfismo.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-18-Herencia-y-Polimorfismo)

@@ -43,3 +43,5 @@ Abre la pestaña **JS**. A la izquierda están tus anotaciones y a la derecha es
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-00-Presentacion.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-00-Presentacion)

@@ -20,7 +20,7 @@ Para almacenar los cambios actuales en la pila de `stash`:
 git stash
 ```
 
-Esto guarda los archivos modificados y los restaura al último commit limpio.
+Por defecto se guardan las modificaciones preparadas y sin preparar de los archivos que Git ya sigue. Usa `git stash push -u` si también necesitas apartar archivos nuevos sin seguimiento.
 
 Si se quiere añadir una descripción para recordar los cambios guardados:
 
@@ -56,7 +56,7 @@ Esto recupera los cambios del último `stash`, pero no los elimina de la lista.
 Para aplicar un `stash` específico:
 
 ```bash
-git stash apply stash@{1}
+git stash apply 'stash@{1}'
 ```
 
 ### **Aplicar y eliminar un stash**
@@ -67,7 +67,7 @@ Si se desea recuperar los cambios y eliminarlos de la lista automáticamente:
 git stash pop
 ```
 
-Esto es equivalente a `apply` seguido de `drop`.
+Si el parche se aplica bien, `pop` retira la entrada. Si hay un conflicto, conserva el guardado para que puedas resolverlo.
 
 ---
 
@@ -80,7 +80,7 @@ Esto es equivalente a `apply` seguido de `drop`.
 Si un `stash` ya no es necesario, se puede eliminar con:
 
 ```bash
-git stash drop stash@{0}
+git stash drop 'stash@{0}'
 ```
 
 Para eliminar todos los stashes almacenados:
@@ -115,3 +115,9 @@ Esto crea `nueva-rama` con los cambios almacenados en `stash@{0}` y cambia autom
 ---
 
 En el próximo tema, exploraremos **cómo usar `git rebase` para mantener un historial de commits limpio y organizado**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Stash.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-06-Stash)

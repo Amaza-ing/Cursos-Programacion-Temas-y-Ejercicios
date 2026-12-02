@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 3: Bucles en JavaScript**
 
-A continuación, encontrarás 6 ejercicios prácticos sobre el uso de bucles en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre el uso de bucles en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -168,3 +168,49 @@ for (let i = 1; i <= 10; i++) {
 </details>
 
 ---
+
+### Ejercicio 7. Encuentra la primera plaza libre
+
+Recorre `["llena", "libre", "libre"]` y registra el índice de la primera libre. Detén el recorrido al encontrarla.
+
+<details><summary>Mostrar solución</summary>
+
+`let indice = -1; for (let i = 0; i < plazas.length; i++) { if (plazas[i] === "libre") { indice = i; break; } }` deja `indice` en 1.
+
+</details>
+
+---
+
+### Ejercicio 8. Omite lecturas faltantes
+
+Suma los números de `[6, null, 3]` saltando la lectura ausente.
+
+<details><summary>Mostrar solución</summary>
+
+`let total = 0; for (const n of lecturas) { if (n === null) continue; total += n; }` da 9.
+
+</details>
+
+---
+
+### Ejercicio 9. Cuenta reducciones
+
+Un depósito contiene 18 litros. Resta tres mientras queden más de nueve y cuenta las vueltas.
+
+<details><summary>Mostrar solución</summary>
+
+`let litros = 18, vueltas = 0; while (litros > 9) { litros -= 3; vueltas++; }` termina con 9 litros y 3 vueltas.
+
+</details>
+
+---
+
+### Ejercicio 10. Comprueba la primera vuelta
+
+Compara un `while` y un `do...while` cuando la condición inicial es falsa. Haz que cada cuerpo imprima «visita».
+
+<details><summary>Mostrar solución</summary>
+
+`while (false) { console.log("visita"); }` no imprime. `do { console.log("visita"); } while (false);` imprime una vez.
+
+</details>

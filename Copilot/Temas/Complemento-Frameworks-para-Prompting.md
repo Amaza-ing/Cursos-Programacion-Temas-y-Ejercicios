@@ -673,3 +673,9 @@ Crea este procedimiento y después añade una sección final con posibles riesgo
 ## Cierre
 
 La mejor forma de aprender prompting es practicar. Empieza con prompts sencillos, revisa la respuesta de Copilot y mejora poco a poco tus instrucciones. Si la respuesta no es útil, no significa necesariamente que Copilot no pueda ayudarte: muchas veces significa que el prompt necesita más contexto, más límites o un formato más claro.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-Complemento-Frameworks-para-Prompting.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Complemento-Frameworks-para-Prompting)

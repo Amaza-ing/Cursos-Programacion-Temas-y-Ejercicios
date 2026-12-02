@@ -214,3 +214,9 @@ import Header from "./components/Header";
 ---
 
 En el próximo tema veremos cómo aplicar **estilos en React** (CSS global, CSS por componente y buenas prácticas iniciales).
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-03-Componentes)

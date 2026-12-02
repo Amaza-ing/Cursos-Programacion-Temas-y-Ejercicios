@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 18: Uso de IF en Consultas y Procedimientos Almacenados en MySQL**
 
-A continuación, encontrarás 6 ejercicios prácticos para trabajar con **IF** en MySQL, tanto como función en consultas como estructura de control en procedimientos.
+A continuación, encontrarás 10 ejercicios prácticos para trabajar con **IF** en MySQL, tanto como función en consultas como estructura de control en procedimientos.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -131,5 +131,53 @@ SELECT id,
        IF(TIMESTAMPDIFF(YEAR, hire_date, CURDATE()) > 5, 'Antiguo', 'Reciente') AS antiguedad_categoria
 FROM employees;
 ```
+
+</details>
+
+---
+
+### Ejercicio 7. Etiqueta el umbral exacto
+
+Una sala está llena a partir de 12 asistentes. Comprueba 11 y 12 en la misma consulta.
+
+<details><summary>Mostrar solución</summary>
+
+`SELECT IF(11>=12,'llena','libre'), IF(12>=12,'llena','libre');` devuelve «libre» y «llena».
+
+</details>
+
+---
+
+### Ejercicio 8. Distingue ausencia de cero
+
+Un valor nulo indica «pendiente» y cero es una medición válida. Convierte ambos casos en texto.
+
+<details><summary>Mostrar solución</summary>
+
+`SELECT IF(NULL IS NULL,'pendiente','medido'), IF(0 IS NULL,'pendiente','medido');` devuelve las dos etiquetas.
+
+</details>
+
+---
+
+### Ejercicio 9. Ordena tres condiciones
+
+Con 95 puntos hay distinción, a partir de 50 hay aprobado y por debajo hay revisión. Escribe una expresión para el valor 97.
+
+<details><summary>Mostrar solución</summary>
+
+`SELECT CASE WHEN 97>=95 THEN 'distinción' WHEN 97>=50 THEN 'aprobado' ELSE 'revisión' END;`. Comprueba primero el umbral más alto.
+
+</details>
+
+---
+
+### Ejercicio 10. Evita una división sin datos
+
+Calcula el coste medio de un grupo solo cuando haya personas. Prueba 30 euros y cero personas.
+
+<details><summary>Mostrar solución</summary>
+
+`SET @coste=30,@personas=0; SELECT IF(@personas>0,@coste/@personas,NULL);` devuelve NULL. Con tres personas devuelve 10.
 
 </details>

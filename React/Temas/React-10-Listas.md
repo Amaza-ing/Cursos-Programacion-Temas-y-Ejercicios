@@ -222,3 +222,9 @@ Observa que:
 - En listas de objetos, usa `id` como `key`.
 
 En el próximo tema veremos **Props Padre a Hijo** para compartir información dinámica entre componentes.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-10.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-10-Listas)

@@ -224,3 +224,9 @@ export default Status;
 ---
 
 En el próximo tema veremos **renderizado condicional**, para mostrar u ocultar elementos en la UI dependiendo del estado.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-08-Atributos-Reactivos)

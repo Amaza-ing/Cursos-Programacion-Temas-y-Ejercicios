@@ -1237,3 +1237,9 @@ Dominar esta parte te ayudará muchísimo a entender mejor:
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos las **expresiones lambda** y las **interfaces funcionales**, que están muy relacionadas con generics y se usan constantemente junto a `Stream API`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-28-Genéricos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-28-Gen%C3%A9ricos)

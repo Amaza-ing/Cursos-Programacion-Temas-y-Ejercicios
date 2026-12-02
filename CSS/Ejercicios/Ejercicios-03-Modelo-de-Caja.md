@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre el modelo de caja en CSS.
+A continuación, encontrarás 10 ejercicios prácticos sobre el modelo de caja en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -109,5 +109,65 @@ Crea un `div` con un fondo azul y una sombra de 5 píxeles de desplazamiento en 
 ```html
 <div class="shadow-box">Este es un contenedor con sombra.</div>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Calcula el ancho exterior
+
+Una caja `content-box` mide 180 px de ancho, con 12 px de relleno y 2 px de borde por lado. Calcula su anchura hasta el borde.
+
+<details><summary>Mostrar solución</summary>
+
+Suma `180 + 2 × 12 + 2 × 2`. El inspector debe indicar 208 px de borde a borde.
+
+</details>
+
+---
+
+### Ejercicio 7. Ajusta el contenido a un hueco
+
+Una etiqueta de 160 px en `border-box` tiene 10 px de relleno y 2 px de borde por lado. Averigua qué ancho queda para el texto.
+
+<details><summary>Mostrar solución</summary>
+
+Quedan `160 − 20 − 4 = 136` px. Compruébalo en la representación de la caja del inspector.
+
+</details>
+
+---
+
+### Ejercicio 8. Centra una ficha
+
+Centra un bloque de 16 rem dentro de una columna más ancha sin mover su texto al centro.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `.ficha { width: 16rem; margin-inline: auto; }`. El espacio libre se reparte entre los dos márgenes.
+
+</details>
+
+---
+
+### Ejercicio 9. Compara dos márgenes verticales
+
+Coloca dos bloques en el flujo normal con márgenes contiguos de 18 y 26 px. Predice la separación si los márgenes colapsan.
+
+<details><summary>Mostrar solución</summary>
+
+Sin bordes u otros factores que impidan el colapso, el espacio entre bloques es 26 px. Mídelo entre los bordes de sus cajas.
+
+</details>
+
+---
+
+### Ejercicio 10. Amplía un botón
+
+Aumenta en 8 px por lado la superficie pulsable de un botón sin alejarlo mediante márgenes.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `padding: 8px;`. El relleno forma parte del botón y responde al clic. Un margen sería espacio exterior.
 
 </details>

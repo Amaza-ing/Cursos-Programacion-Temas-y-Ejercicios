@@ -252,17 +252,21 @@ Copilot puede cambiar el comportamiento del código sin que sea evidente.
 Por ejemplo, podría transformar esto:
 
 ```js
-if (product.active === true)
+if (product.active === true) {
+  total += product.price;
+}
 ```
 
 en esto:
 
 ```js
-if (product.active)
+if (product.active) {
+  total += product.price;
+}
 ```
 
 En muchos casos será equivalente, pero no siempre.  
-Si `active` pudiera tener valores como `"yes"`, `1`, `null` o `undefined`, el comportamiento podría cambiar.
+Con `"yes"` o `1`, la segunda condición entra y la comparación estricta con `true` no. Con `null` o `undefined`, ambas descartan el producto.
 
 Por eso, después de una refactorización, siempre hay que comprobar:
 
@@ -944,3 +948,9 @@ Pero la decisión final debe seguir siendo humana.
 - GitHub Docs — Copilot Chat.
 - GitHub Docs — Responsible use of GitHub Copilot.
 - Documentación del framework de testing que se use en clase: Jest, Vitest, Pytest, JUnit, etc.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-Tareas-del-Desarrollador.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-07-Tareas-del-Desarrollador)

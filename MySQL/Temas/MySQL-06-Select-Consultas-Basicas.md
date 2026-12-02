@@ -147,3 +147,9 @@ Esta consulta muestra los 3 pedidos más recientes con total mayor a 50.
 ---
 
 En el siguiente tema aprenderemos a trabajar con **funciones de agregación (SUM, COUNT, AVG, MAX, MIN) y agrupaciones con `GROUP BY`.**
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-select.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-06-Select-Consultas-Basicas)

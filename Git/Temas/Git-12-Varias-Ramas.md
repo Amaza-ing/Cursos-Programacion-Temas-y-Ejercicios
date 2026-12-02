@@ -8,15 +8,15 @@ Cuando trabajamos con múltiples ramas en un repositorio, es posible que necesit
 
 ## **2. Clonar todas las ramas de un repositorio remoto**
 
-Por defecto, cuando se clona un repositorio con `git clone`, solo se obtiene la rama predeterminada (`master`). Para clonar todas las ramas podemos clonar normalmente y después ejecutar este script:
+Un `git clone` normal trae las referencias de las ramas del remoto y deja una rama local activa, la predeterminada de ese repositorio. Usa las dos primeras órdenes para ver la diferencia. Si quieres trabajar en otra rama, crea su rama local de seguimiento. Sustituye `ediciones/otono` por un nombre que aparezca en la lista.
 
 ```bash
-for branch in $(git branch --all | grep '^\s*remotes' | egrep --invert-match '(:?HEAD|master)$'); do
-    git branch --track "${branch##*/}" "$branch"
-done
+git branch
+git branch --remotes
+git switch --track origin/ediciones/otono
 ```
 
-Esto crea un clon exacto del repositorio, incluyendo todas las ramas.
+La última orden conserva el nombre completo `ediciones/otono`, incluida la carpeta en el nombre. Si ya existe la rama local, basta con `git switch ediciones/otono`. La opción `--single-branch` al clonar sí restringe las ramas que se traen.
 
 ---
 
@@ -26,47 +26,24 @@ Esto crea un clon exacto del repositorio, incluyendo todas las ramas.
 
 ## **3. Actualizar el `README.md` (o cualquier otro archivo) en todas las ramas**
 
-Si queremos realizar una actualización en todas las ramas, podemos automatizar el proceso con un script de Git.
-
-### **Actualizar manualmente en una rama y aplicar a todas**
-
-Supongamos que queremos actualizar el README.md en todas las ramas, primero tendremos que abrir el fichero y modificarlo.
-
-Despues guardar los cambios y hacer commit:
+Si cada edición tiene su propio README, puedes compartir una corrección sin reemplazar el archivo entero. Haz que el commit de origen contenga solo esa corrección. En este ejemplo las ramas de destino ya existen localmente y el árbol de trabajo está limpio.
 
 ```bash
+git switch main
 git add README.md
-git commit -m "Actualización del README.md"
+git commit -m "Corrige el horario de consulta"
+git log -1 --oneline
 ```
 
-Luego, para aplicar el cambio en todas las ramas podemos ejecutar este script:
+Anota el identificador de ese commit. Cambia a la primera edición, aplícalo y revisa cómo queda su README. En la orden siguiente, sustituye `abc1234` por el identificador que acabas de anotar.
 
 ```bash
-# Asegúrate de estar en la rama master con el README.md actualizado
-git checkout master
-git pull origin master  # Si estás trabajando con un repositorio remoto
-
-# Itera sobre cada rama, excluyendo master
-for branch in $(git branch --format='%(refname:short)' | grep -v 'master'); do
-    # Cambia a la rama
-    git checkout $branch
-
-    # Copia el archivo README.md desde master a la rama actual
-    git checkout master -- README.md
-
-    # Añade y confirma el cambio en la rama actual
-    git add README.md
-    git commit -m "Update README.md from master"
-
-    # Opcional: Sube los cambios al remoto
-    git push origin $branch
-done
-
-# Vuelve a la rama master al final
-git checkout master
+git switch ediciones/otono
+git cherry-pick abc1234
+git show --stat HEAD
 ```
 
-Esto recorre todas las ramas y aplica el cambio de `master` en ellas.
+Si dos ediciones modificaron la misma línea, revisa el conflicto en esa rama antes de continuar. `git cherry-pick --continue` termina la incorporación después de resolver el conflicto y preparar el archivo con `git add README.md`. Para abandonar el intento, usa `git cherry-pick --abort`. Repite la operación en las demás ramas que necesiten la corrección. Puedes publicar cada rama revisada con `git push` si ya tiene un remoto de seguimiento.
 
 ---
 
@@ -78,8 +55,14 @@ Esto recorre todas las ramas y aplica el cambio de `master` en ellas.
 
 - Antes de aplicar cambios en todas las ramas, asegurarse de que no hay conflictos importantes.
 - Probar los cambios primero en una rama de prueba antes de aplicarlos globalmente.
-- Mantener el `README.md` actualizado en `master` y propagarlo regularmente.
+- Consulta el nombre real de la rama principal con `git remote show origin`. En el ejemplo se llama `main`.
 
 ---
 
 En el próximo tema, exploraremos **cómo trabajar con diferentes workflows y estrategias de ramas en Git**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-Varias-Ramas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-12-Varias-Ramas)

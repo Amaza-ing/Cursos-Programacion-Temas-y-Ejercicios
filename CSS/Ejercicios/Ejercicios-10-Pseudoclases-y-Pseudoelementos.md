@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás **6 ejercicios prácticos** sobre pseudoclases y pseudoelementos en CSS.
+A continuación, encontrarás **10 ejercicios prácticos** sobre pseudoclases y pseudoelementos en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -135,5 +135,53 @@ Cambia el color de fondo a negro y el color del texto a blanco cuando el usuario
 ```html
 <p>Selecciona este texto para ver el efecto.</p>
 ```
+
+</details>
+
+---
+
+### Ejercicio 7. Indica una casilla marcada
+
+Destaca el texto de la etiqueta al marcar un checkbox inmediatamente seguido por un `span`.
+
+<details><summary>Mostrar solución</summary>
+
+Con ambos dentro de `label`, usa `input:checked + span { font-weight: bold; }`. Al desmarcarlo recupera su peso.
+
+</details>
+
+---
+
+### Ejercicio 8. Distingue un botón desactivado
+
+Dale un borde discontinuo a los botones desactivados sin tocar los botones disponibles.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `button:disabled { border-style: dashed; }` y prueba a añadir y quitar el atributo `disabled`.
+
+</details>
+
+---
+
+### Ejercicio 9. Decora la primera letra
+
+Aumenta solo la inicial del primer párrafo de un relato, identificado por la clase `inicio`.
+
+<details><summary>Mostrar solución</summary>
+
+`p.inicio::first-letter { font-size: 2em; }` deja el resto con su tamaño habitual.
+
+</details>
+
+---
+
+### Ejercicio 10. Invierte una selección
+
+Una lista contiene fichas `.agotada`. Aplica fondo verde claro a todas las demás.
+
+<details><summary>Mostrar solución</summary>
+
+`.ficha:not(.agotada) { background: honeydew; }` excluye las agotadas.
 
 </details>

@@ -14,7 +14,7 @@ En este tema aprenderás:
 
 ## **2. Configuración Inicial**
 
-Para utilizar `ngModel`, es necesario importar el módulo `FormsModule` en los imports de la aplicación.
+Para utilizar `ngModel`, es necesario importar el módulo `FormsModule` en `imports` del componente que contiene el formulario.
 
 ---
 
@@ -36,6 +36,7 @@ import { FormsModule } from "@angular/forms";
 @Component({
   selector: "app-form",
   imports: [FormsModule],
+  templateUrl: "./form.component.html",
 })
 export class FormComponent {
   user = { name: "", email: "" };
@@ -112,3 +113,9 @@ export class FormComponent {
 ---
 
 En el próximo tema, exploraremos **cómo gestionar formularios reactivos con `FormGroup` y `FormControl` en Angular**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11-Formularios.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-11-Formularios-ngModel)

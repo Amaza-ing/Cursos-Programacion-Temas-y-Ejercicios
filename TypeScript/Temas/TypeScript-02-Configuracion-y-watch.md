@@ -67,3 +67,5 @@ Prueba a pasar texto donde se espera un número. `strict` activa las comprobacio
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-02-Configuracion-y-watch.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-02-Configuracion-y-watch)

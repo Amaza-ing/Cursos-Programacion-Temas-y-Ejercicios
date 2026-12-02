@@ -35,7 +35,7 @@ Cada tema se encuentra en un archivo **Markdown (`.md`)** dentro de este reposit
 | ⏪ [Tema 9: Deshacer cambios](Temas/Git-09-Restore-Revert.md)                                         | Uso de `git restore` y `git revert`.                    |
 | 🔐 [Tema 10: Repositorios públicos y privados](Temas/Git-10-Visibilidad-y-Borrado-de-Repositorios.md) | Cómo administrar repositorios y borrar ramas.           |
 | 📜 [Tema 11: Creación de README.md](Temas/Git-11-Readme.md)                                           | Uso de Markdown para documentar proyectos.              |
-| 🌳 [Tema 12: Trabajar en varias ramas a lavez](Temas/Git-12-Varias-Ramas.md)                          | Cómo trabajar con varias ramas a la vez.                |
+| 🌳 [Tema 12: Trabajar en varias ramas a la vez](Temas/Git-12-Varias-Ramas.md)                          | Cómo trabajar con varias ramas a la vez.                |
 | 💠 [Tema 13: Workflows en Git](Temas/Git-13-Workflows.md)                                             | Estrategias de ramas y flujos de trabajo.               |
 
 📌 **Para ver todos los temas disponibles, revisa este repositorio.**

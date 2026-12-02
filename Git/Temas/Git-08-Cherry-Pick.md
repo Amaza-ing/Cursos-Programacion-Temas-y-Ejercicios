@@ -107,3 +107,9 @@ Esto aplica los cambios al área de trabajo sin confirmarlos, permitiendo hacer 
 ---
 
 En el próximo tema, exploraremos **cómo dar marcha atrás a los cambios con git restore y git revert**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Cherry-Pick.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Git/Temas/Git-08-Cherry-Pick)

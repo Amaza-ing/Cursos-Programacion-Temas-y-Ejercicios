@@ -297,3 +297,9 @@ Con estas novedades y sintaxis moderna, puedes crear diseños responsivos más i
 - Utilizar la sintaxis simplificada para rangos para un código más limpio.
 - Implementar `prefers-color-scheme` y `prefers-reduced-motion` para mejorar la experiencia de usuario.
 - Aprovechar las Container Queries para componentes más flexibles.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-Responsivo.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-12-Responsivo)

@@ -1066,3 +1066,9 @@ Dominar `HashMap` te ayudará muchísimo en proyectos reales, porque los mapas a
 ---
 
 En el siguiente tema continuaremos con otras colecciones muy habituales de Java, como `Set`, `LinkedHashMap`, `TreeMap` o iteradores, para ampliar tu dominio de la librería de colecciones.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-25-Maps.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-25-Maps)

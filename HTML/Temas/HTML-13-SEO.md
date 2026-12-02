@@ -94,5 +94,11 @@ Open Graph (OG) es un estándar de metadatos usado por Facebook, Twitter y otras
 - Usa **meta descripciones únicas y atractivas** para cada página.
 - Asegúrate de que el título incluya **palabras clave relevantes**.
 - Configura correctamente **Open Graph** para mejorar la apariencia en redes sociales.
-- Utiliza **meta etiquetas de indexación** para controlar qué páginas pueden ser rastreadas por los motores de búsqueda.
+- Para pedir que una página quede fuera del índice, usa `noindex` y permite que el buscador la rastree para que pueda leer esa instrucción. `robots.txt` regula el rastreo.
 - Aprovecha **Google Search Console** para monitorear la indexación y optimización de tu sitio.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-SEO.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-13-SEO)

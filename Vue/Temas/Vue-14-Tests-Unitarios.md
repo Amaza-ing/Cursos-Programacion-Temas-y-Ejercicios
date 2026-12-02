@@ -25,8 +25,10 @@ El archivo `package.json` debe incluir Vitest como dependencia y añadir un scri
 **package.json:**
 
 ```json
-"scripts": {
+{
+  "scripts": {
     "test": "vitest"
+  }
 }
 ```
 
@@ -35,7 +37,7 @@ En el archivo `vite.config.js`, se debe configurar Vitest para que utilice el en
 **vite.config.js:**
 
 ```javascript
-import { defineConfig } from "vite";
+import { defineConfig } from "vitest/config";
 import vue from "@vitejs/plugin-vue";
 
 export default defineConfig({
@@ -51,7 +53,22 @@ export default defineConfig({
 
 ## **3. Creación de un test básico**
 
-Los tests unitarios suelen colocarse en archivos junto al componente o en carpetas específicas (`tests` o `__tests__`). Un test básico con `@vue/test-utils` y Vitest luce así:
+Guarda estos dos archivos en la misma carpeta. El componente empieza con el contador a 1 y lo incrementa cuando se pulsa el botón. La primera prueba comprueba el título y la siguiente se ocupa del botón.
+
+**Home.vue**
+
+```vue
+<script setup>
+import { ref } from "vue";
+const counter = ref(1);
+</script>
+
+<template>
+  <h1>Welcome to the Home Page</h1>
+  <p id="counter">Counter: {{ counter }}</p>
+  <button id="counter-btn" @click="counter++">Incrementar</button>
+</template>
+```
 
 **Home.test.js:**
 
@@ -72,7 +89,7 @@ describe("Home", () => {
 
 ## **4. Simular interacciones**
 
-También es posible simular eventos del usuario, como clics o inputs, y verificar que el componente responde correctamente.
+Añade esta prueba al mismo `Home.test.js`. `trigger` simula el clic y `await` espera a que Vue actualice el DOM antes de comprobar el valor.
 
 ```javascript
 it("incrementa el contador al hacer clic", async () => {
@@ -131,3 +148,7 @@ Vitest mostrará un resumen de tests ejecutados, fallos y resultados.
 [![Test unitarios en Vue.js con Vitest](https://img.youtube.com/vi/JtMYK2gKtMU/0.jpg)](https://www.youtube.com/watch?v=JtMYK2gKtMU&list=PLzA2VyZwsq_92Fnb4JEUnXUhSYfNHtcKx)
 
 ---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-14-Tests-Unitarios.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-14-Tests-Unitarios)

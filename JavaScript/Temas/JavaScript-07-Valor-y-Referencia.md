@@ -1,19 +1,14 @@
-# **Tema 7: Paso por Valor y Paso por Referencia en JavaScript**
+# **Tema 7: Paso por valor y referencias a objetos en JavaScript**
 
 ## **1. Introducción**
 
-Cuando se asignan valores a variables o se pasan como argumentos a funciones en JavaScript, pueden manejarse de dos maneras:
-
-- **Paso por Valor** (Primtivos)
-- **Paso por Referencia** (Objetos y Arrays)
-
-Comprender esta diferencia es clave para evitar efectos inesperados en el código.
+JavaScript pasa los argumentos por valor. Con un número se copia el número. Con un objeto se copia una referencia al mismo objeto. Para ver la diferencia, fíjate en dos acciones distintas, modificar un dato del objeto y asignar otro objeto al parámetro.
 
 ---
 
 ## **2. Paso por Valor**
 
-El **paso por valor** ocurre cuando se asigna o se pasa una variable que contiene un tipo de dato primitivo:
+Estos son los tipos primitivos cuyos valores puedes asignar o pasar a una función:
 
 - Números (`Number`)
 - Cadenas (`String`)
@@ -40,17 +35,11 @@ console.log(b); // Salida: 20
 
 ---
 
-## **3. Paso por Referencia**
+## **3. Compartir la referencia a un objeto**
 
-El **paso por referencia** ocurre cuando se asigna o se pasa una variable que contiene un tipo de dato no primitivo:
+Al asignar o pasar un objeto, un array o una función, el valor que se copia es la referencia. Dos variables pueden así acceder al mismo objeto.
 
-- Objetos (`Object`)
-- Arrays (`Array`)
-- Funciones (`Function`)
-
-En estos casos, en lugar de copiar el valor, **se copia la referencia** en memoria. Es decir, ambas variables apuntan al mismo objeto.
-
-### **Ejemplo de Paso por Referencia**
+### **Modificar una propiedad compartida**
 
 ```js
 let person1 = { name: "Ana", age: 25 };
@@ -62,7 +51,7 @@ console.log(person1.age); // Salida: 30
 console.log(person2.age); // Salida: 30
 ```
 
-> **Nota:** Cambios en `person2` afectan a `person1` porque ambas variables hacen referencia al mismo objeto en memoria.
+Si haces `person2 = { name: "Luis", age: 18 }` después de este ejemplo, `person1.age` sigue valiendo 30. Ocurre lo mismo con el parámetro de una función. Reasignar el parámetro solo cambia su referencia local.
 
 ---
 
@@ -188,15 +177,19 @@ console.log(deepCopyArray[0][0]); // 99 (copia independiente)
 
 ## **6. Buenas Prácticas**
 
-- **Usar paso por valor** para tipos primitivos cuando no se necesita compartir referencia.
-- **Evitar modificar objetos compartidos** al usar paso por referencia.
-- **Hacer copias independientes** con `Object.assign()`, `spread (...)`, `JSON.parse(JSON.stringify())` o `structuredClone()`.
-- **Cuidado con copias superficiales**: No copian objetos anidados.
+- Para cambiar una propiedad de la copia sin alterar el original, copia también el nivel anidado en el que vas a escribir.
+- `structuredClone()` crea copias profundas de valores compatibles. La conversión a JSON sirve para datos representables en ese formato. Por ejemplo, al serializar una fecha pasa a ser texto.
 
 ---
 
 ## **7. Conclusión**
 
-Comprender la diferencia entre **paso por valor** y **paso por referencia** ayuda a escribir código más predecible y a evitar errores inesperados al modificar objetos y arrays en JavaScript.
+Dos objetos con las mismas propiedades pueden tener referencias distintas. Si una operación debe conservar el original, comprueba tanto su contenido como el de la copia después del cambio.
 
 En el siguiente tema veremos algunos operadores menos conocidos, como spread operator, optional chaining y otros.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-Valor-y-Referencia.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-07-Valor-y-Referencia)

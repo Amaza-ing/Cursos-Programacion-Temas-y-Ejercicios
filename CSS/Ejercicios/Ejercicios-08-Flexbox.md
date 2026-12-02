@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 7 ejercicios prácticos sobre Flexbox en CSS.
+A continuación, encontrarás 10 ejercicios prácticos sobre Flexbox en CSS.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -192,5 +192,41 @@ Haz que el tercer elemento aparezca primero utilizando `order`.
   <div class="item">3</div>
 </div>
 ```
+
+</details>
+
+---
+
+### Ejercicio 8. Permite una nueva fila
+
+Una barra de etiquetas se desborda cuando se estrecha. Haz que las etiquetas pasen a otra fila con separación de 8 px.
+
+<details><summary>Mostrar solución</summary>
+
+`.etiquetas { display: flex; flex-wrap: wrap; gap: 8px; }`.
+
+</details>
+
+---
+
+### Ejercicio 9. Alinea solo una acción
+
+En una barra horizontal empuja a la derecha el último botón y conserva juntos los demás.
+
+<details><summary>Mostrar solución</summary>
+
+Aplica `margin-inline-start: auto` al último botón. El margen absorbe el espacio sobrante del eje principal.
+
+</details>
+
+---
+
+### Ejercicio 10. Reserva ancho para un icono
+
+Un icono debe medir 32 px y el texto vecino puede ocupar el resto. Impide que el icono se encoja.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `.icono { flex: 0 0 32px; }` y `.texto { flex: 1; min-width: 0; }` dentro del contenedor flexible.
 
 </details>

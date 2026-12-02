@@ -1533,3 +1533,9 @@ Dominar las anotaciones te ayudará a entender mejor muchas librerías y framewo
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos **Módulos y Java Moderno**, donde aprenderás cómo organizar proyectos con el sistema de módulos y conocerás algunas ideas actuales del ecosistema Java.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-37-Anotaciones.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-37-Anotaciones)

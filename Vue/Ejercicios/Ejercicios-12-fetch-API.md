@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 12: Fetch a una API usando async/await**
 
-A continuación, encontrarás 4 ejercicios prácticos sobre cómo hacer peticiones a una API externa usando `fetch` y `async/await` en Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre cómo hacer peticiones a una API externa usando `fetch` y `async/await` en Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -180,5 +180,77 @@ button {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 5. Reconoce una respuesta HTTP fallida
+
+La API devuelve 404 con un cuerpo JSON. Evita tratar ese cuerpo como una sala válida.
+
+<details><summary>Mostrar solución</summary>
+
+Después de `const r = await fetch(url)`, comprueba `if (!r.ok) throw new Error('HTTP ' + r.status)` antes de asignar `await r.json()`.
+
+</details>
+
+---
+
+## Ejercicio 6. Distingue una lista vacía
+
+Una petición correcta devuelve `[]`. Muestra «Sin salas» cuando haya terminado de cargar.
+
+<details><summary>Mostrar solución</summary>
+
+Renderiza primero los estados de carga y error. Después usa `v-if="salas.length === 0"` para el mensaje de vacío y `v-else` para la lista.
+
+</details>
+
+---
+
+## Ejercicio 7. Cancela al desmontar
+
+Una vista inicia una consulta que ya no se necesita al abandonarla. Cancela la petición pendiente.
+
+<details><summary>Mostrar solución</summary>
+
+Crea `const ctrl = new AbortController()` y pasa `{ signal: ctrl.signal }` a `fetch`. Registra `onUnmounted(() => ctrl.abort())` y trata el rechazo por cancelación.
+
+</details>
+
+---
+
+## Ejercicio 8. Recupera el botón tras un fallo
+
+El botón de refresco se desactiva al cargar y queda bloqueado si falla la red. Corrige el ciclo de carga.
+
+<details><summary>Mostrar solución</summary>
+
+Pon `cargando.value = true` antes de la petición y `cargando.value = false` en `finally`. Muestra el fallo desde `catch`.
+
+</details>
+
+---
+
+## Ejercicio 9. Distingue dos selecciones rápidas
+
+Una consulta de la sala A termina después de la de B. La pantalla debe conservar B.
+
+<details><summary>Mostrar solución</summary>
+
+Guarda un id de solicitud por carga y publica el resultado solo si sigue siendo el actual. Otra solución es cancelar A cuando se selecciona B.
+
+</details>
+
+---
+
+## Ejercicio 10. Separa transporte y presentación
+
+Dos vistas consultan las mismas salas. Evita duplicar la petición y describe cómo comprobar que comparten los datos.
+
+<details><summary>Mostrar solución</summary>
+
+Guarda la lista y una acción `cargarSalas` en Pinia. Ambas vistas leen el mismo store. Tras llamar a la acción desde una, ambas deben reflejar la lista recibida.
 
 </details>

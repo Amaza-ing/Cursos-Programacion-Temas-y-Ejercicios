@@ -147,3 +147,9 @@ body {
 ---
 
 En el próximo tema, exploraremos **el posicionamiento con CSS**, incluyendo las diferencias entre posicionamiento relativo y absoluto así como otras utilidades.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Tipografía.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-06-Tipografia)

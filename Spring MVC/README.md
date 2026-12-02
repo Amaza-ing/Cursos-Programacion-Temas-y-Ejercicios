@@ -42,10 +42,12 @@ Cada tema está en un archivo **Markdown (`.md`)** dentro de este repositorio. P
 | 🗄️ [Tema 4: MySQL](Temas/Tema-04-MySQL.md)                                                           | Persistencia de datos usando MySQL, DBeaver, `DataSource`, `JdbcTemplate`, DAO, consultas SQL y recuperación de claves generadas.                       |
 | 🌍 [Tema 5: Excepciones e Internacionalización](Temas/Tema-05-Excepciones-y-Internacionalización.md) | Gestión global de errores, excepciones personalizadas, páginas 404/500, internacionalización, cambio de idioma y temas visuales.                        |
 | 🛠️ [Tema 6: Mejoras](Temas/Tema-06-Mejoras.md)                                                       | Mejoras sencillas para limpiar el proyecto: Lombok, `database.properties`, fragmentos JSP reutilizables y atributos globales.                           |
+| [Tema 7. CRUD completo](Temas/Tema-07-Crud.md) | Alta, consulta, edición y baja de registros. |
+| [Tema 8. Legibilidad](Temas/Tema-08-Legibilidad.md) | Revisión de nombres y responsabilidades en el proyecto. |
 
 📌 **Para ver todos los temas disponibles, revisa la carpeta [`Temas`](Temas).**
 
-También puedes encontrar ejercicios resueltos en la carpeta de [`Ejercicios`](Ejercicios), si el repositorio incluye materiales prácticos.
+Cada tema termina con un enlace a su hoja. También puedes abrir la carpeta de [ejercicios resueltos](Ejercicios).
 
 ---
 
@@ -73,6 +75,12 @@ Se recomienda seguir los temas en este orden:
 
 7. **Tema 6: Mejoras**  
    Para limpiar el código y aplicar buenas prácticas sencillas de mantenimiento.
+
+8. **Tema 7. CRUD completo**
+   Conecta el formulario de edición y las bajas con la base de datos.
+
+9. **Tema 8. Legibilidad**
+   Revisa el código del proyecto y simplifica los métodos difíciles de seguir.
 
 ---
 

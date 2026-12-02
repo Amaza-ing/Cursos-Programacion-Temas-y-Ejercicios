@@ -1221,3 +1221,9 @@ Dominar `Optional` te ayudará a escribir código más claro, especialmente cuan
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos la **Date/Time API**, que permite trabajar correctamente con fechas, horas, duraciones y zonas horarias.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-31-Optional.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-31-Optional)

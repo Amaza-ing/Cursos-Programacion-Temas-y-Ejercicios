@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre HTML semántico.
+A continuación, encontrarás 10 ejercicios prácticos sobre HTML semántico.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -142,5 +142,65 @@ Diseña un pie de página que contenga enlaces a una política de privacidad, t�
   </nav>
 </footer>
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Distingue dos navegaciones
+
+Una página tiene un menú general y otro con secciones del artículo. Dales nombres accesibles diferentes.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<nav aria-label="Principal">` y `<nav aria-label="En este artículo">` con sus enlaces respectivos.
+
+</details>
+
+---
+
+### Ejercicio 7. Marca una fecha
+
+La agenda muestra «4 de junio de 2026». Añade su forma legible por máquina.
+
+<details><summary>Mostrar solución</summary>
+
+`<time datetime="2026-06-04">4 de junio de 2026</time>`.
+
+</details>
+
+---
+
+### Ejercicio 8. Sitúa una nota lateral
+
+Un reportaje contiene una breve biografía complementaria del autor. Elige un elemento para agruparla.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<aside><h2>Sobre la autora</h2>…</aside>` junto al contenido relacionado.
+
+</details>
+
+---
+
+### Ejercicio 9. Localiza el contenido principal
+
+Una plantilla repite un `main` visible por cada noticia. Reorganiza tres noticias dentro de la página.
+
+<details><summary>Mostrar solución</summary>
+
+Deja un solo `main` visible. Dentro, usa tres `article` con sus propios encabezados.
+
+</details>
+
+---
+
+### Ejercicio 10. Explica un dato de contacto
+
+Un artículo debe ofrecer el correo de su responsable. Usa el elemento que identifica la información de contacto.
+
+<details><summary>Mostrar solución</summary>
+
+Dentro del artículo añade `<address><a href="mailto:redaccion@example.org">Redacción</a></address>`.
 
 </details>

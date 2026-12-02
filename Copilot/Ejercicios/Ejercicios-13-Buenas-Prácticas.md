@@ -216,3 +216,27 @@ Explica este comando paso a paso. Indica qué modifica, qué riesgos tiene, si p
 ```
 
 </details>
+
+---
+
+## Ejercicio 9. Detecta una conclusión sin evidencia
+
+Un informe atribuye un aumento de visitas a una campaña. Solo se aportaron dos recuentos, 40 y 55. ¿Qué conservarías?
+
+<details><summary>Mostrar solución</summary>
+
+Sí puede afirmarse que hubo 15 visitas más. Solicita evidencia adicional antes de adjudicarle la causa a la campaña.
+
+</details>
+
+---
+
+## Ejercicio 10. Registra una corrección reutilizable
+
+En tres respuestas se confunden importes con y sin impuestos. Redacta un criterio de aceptación para el equipo.
+
+<details><summary>Mostrar solución</summary>
+
+«Cada importe debe indicar si incluye impuestos. Si el documento fuente no lo dice, señalarlo como pendiente». Pruébalo con un ejemplo de cada clase.
+
+</details>

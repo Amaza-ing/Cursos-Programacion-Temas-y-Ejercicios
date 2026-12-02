@@ -24,10 +24,10 @@ Angular permite definir rutas en el archivo `app.routes.ts` sin necesidad de un 
 ```ts
 import { Routes } from "@angular/router";
 
-import { HomeComponent } from "./app/home/home.component";
-import { AboutComponent } from "./app/about/about.component";
+import { HomeComponent } from "./pages/home/home.component";
+import { AboutComponent } from "./pages/about/about.component";
 
-export const routes = [
+export const routes: Routes = [
   { path: "", component: HomeComponent },
   { path: "about", component: AboutComponent },
 ];
@@ -37,7 +37,7 @@ Aquí:
 
 - Se definen rutas para `/` (Home) y `/about` (About).
 - Para que esto funcione los componentes Home y About deben existir.
-- Una manera de organizar estos componentes es crearlos en la carpeta `app/pages` en lugar de en `app/components`.
+- Estas rutas parten de `src/app/app.routes.ts` y buscan las vistas en `src/app/pages`. Registra `provideRouter(routes)` en los proveedores de `app.config.ts`.
 
 ---
 
@@ -52,6 +52,7 @@ import { Component } from "@angular/core";
 
 @Component({
   selector: "app-home",
+  template: "<h1>Inicio</h1>",
 })
 export class HomeComponent {}
 ```
@@ -63,6 +64,7 @@ import { Component } from "@angular/core";
 
 @Component({
   selector: "app-about",
+  template: "<h1>Acerca de</h1>",
 })
 export class AboutComponent {}
 ```
@@ -76,10 +78,15 @@ Este se encontrará habitualmente en el componente raíz `app.component.html`. Y
 #### **Archivo: `app.component.ts`**
 
 ```ts
+import { Component } from "@angular/core";
+import { RouterOutlet } from "@angular/router";
+
 @Component({
-  selector: 'app-root',
+  selector: "app-root",
   imports: [RouterOutlet],
+  templateUrl: "./app.component.html",
 })
+export class AppComponent {}
 ```
 
 #### **Archivo: `app.component.html`**
@@ -107,14 +114,15 @@ Para usar `RouterLink` tenemos que importarlo en el componente donde queramos us
 #### **Archivo: `header.component.ts`**
 
 ```ts
-import { RouterLink } from '@angular/router';
+import { Component } from "@angular/core";
+import { RouterLink } from "@angular/router";
 
 @Component({
+  selector: "app-header",
   imports: [RouterLink],
+  templateUrl: "./header.component.html",
 })
-export class HeaderComponent {
-  ...
-}
+export class HeaderComponent {}
 ```
 
 #### **Archivo: `header.component.html`**
@@ -149,32 +157,42 @@ Para definir una ruta paramétrica debemos hacer lo mismo que antes, añadir una
 #### **Archivo: `app.routes.ts` (Añadir una Ruta con Parámetro)**
 
 ```ts
-const routes = [{ path: "profile/:id", component: ProfileComponent }];
+import { Routes } from "@angular/router";
+import { HomeComponent } from "./pages/home/home.component";
+import { AboutComponent } from "./pages/about/about.component";
+import { ProfileComponent } from "./pages/profile/profile.component";
+
+export const routes: Routes = [
+  { path: "", component: HomeComponent },
+  { path: "about", component: AboutComponent },
+  { path: "profile/:id", component: ProfileComponent },
+];
 ```
 
-Aquí `:id` representa a una variable `id` que puede obtener cualquier valor en la ruta. Se deben poner los dos puntos (:) para especificar el parámetro de ruta.
+Al visitar `/profile/42`, Angular reconoce `profile/:id` y entrega el texto `"42"` al componente en el parámetro `id`.
 
 ### **6.2. Capturar Parámetros en un Componente**
 
 Una vez tenemos una ruta paramétrica podemos obtener el parámetro de ruta para después utilizarlo para buscar la información que queremos (por ejemplo obtener la información de un usuario a partir de su nombre de usuario haciendo una consulta en una base de datos o una API).
 
-Para eso tenemos que importar `ActivatedRoute` y utilizar `this.route.snapshot.paramMap.get("id")` donde `id` puede ser cualquier nombre que hayamos puesto al parámetro y `route` el nombre de la variable que contiene toda la información de la ruta. Esta variable hay que inyectarla en el constructor.
+`ActivatedRoute.paramMap` emite los parámetros de la ruta. Al leerlos con `AsyncPipe`, la plantilla muestra el nuevo id incluso si pasas del perfil 1 al 2 sin que Angular vuelva a crear el componente.
 
 #### **Archivo: `profile.component.ts`**
 
 ```ts
+import { Component, inject } from "@angular/core";
+import { AsyncPipe } from "@angular/common";
 import { ActivatedRoute } from "@angular/router";
+import { map } from "rxjs";
 
 @Component({
   selector: "app-profile",
-  template: "<h1>Perfil de usuario: {{ userId }}</h1>",
+  imports: [AsyncPipe],
+  template: "<h1>Perfil de usuario: {{ userId$ | async }}</h1>",
 })
 export class ProfileComponent {
-  userId;
-
-  constructor(private route: ActivatedRoute) {
-    this.userId = this.route.snapshot.paramMap.get("id");
-  }
+  private route = inject(ActivatedRoute);
+  userId$ = this.route.paramMap.pipe(map(params => params.get("id")));
 }
 ```
 
@@ -205,7 +223,7 @@ Si añadimos un enlace desde un componente que se está renderizando en una ruta
 Por ejemplo, desde un componente que se renderiza en la ruta `/profile`.
 
 ```html
-<a [routerLink]="user.id">Ver Perfil de Usuario 1</a>
+<a [routerLink]="[user.id]">Ver Perfil de Usuario 1</a>
 ```
 
 Si `user.id` es igual a 1, esto nos llevaría a `/profile/1`.
@@ -219,14 +237,15 @@ Si `user.id` es igual a 1, esto nos llevaría a `/profile/1`.
 
 ## **7. Redirecciones y Rutas 404**
 
-Podemos definir rutas por defecto y manejar rutas inexistentes.
+Añade el comodín como última entrada de las rutas existentes para conservar también los perfiles.
 
-#### **Archivo: `main.ts`**
+#### **Archivo: `app.routes.ts`**
 
 ```ts
-const routes = [
+export const routes: Routes = [
   { path: "", component: HomeComponent },
   { path: "about", component: AboutComponent },
+  { path: "profile/:id", component: ProfileComponent },
   { path: "**", redirectTo: "" },
 ];
 ```
@@ -258,3 +277,9 @@ Si mezclamos las rutas con los servicios podemos compartir información entre p�
 ---
 
 En el próximo tema, exploraremos **cómo realizar peticiones a una API utilizando HttpClient**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-14-Router.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-14-Router)

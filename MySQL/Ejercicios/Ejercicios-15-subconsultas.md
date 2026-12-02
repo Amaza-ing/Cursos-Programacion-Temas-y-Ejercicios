@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 15: Subconsultas y Consultas con WITH**
 
-A continuación, encontrarás 7 ejercicios prácticos para trabajar con subconsultas y consultas con `WITH` en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos para trabajar con subconsultas y consultas con `WITH` en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -144,5 +144,41 @@ SELECT c.first_name,
         LIMIT 1) AS ultimo_importe
 FROM customers c;
 ```
+
+</details>
+
+---
+
+### Ejercicio 8. Encuentra filas sobre la media
+
+Con tiempos de 4, 8 y 12, consulta solo los que superen la media sin escribir el valor 8 en el filtro.
+
+<details><summary>Mostrar solución</summary>
+
+`WITH t AS (SELECT 4 AS n UNION ALL SELECT 8 UNION ALL SELECT 12) SELECT n FROM t WHERE n>(SELECT AVG(n) FROM t);` devuelve 12.
+
+</details>
+
+---
+
+### Ejercicio 9. Comprende un conjunto vacío
+
+Escribe una consulta con `EXISTS` que devuelva 1 solo si existe al menos una lectura negativa. Prueba con 2 y 5.
+
+<details><summary>Mostrar solución</summary>
+
+`WITH t AS (SELECT 2 AS n UNION ALL SELECT 5) SELECT EXISTS(SELECT 1 FROM t WHERE n<0);` devuelve 0.
+
+</details>
+
+---
+
+### Ejercicio 10. Evita la trampa de NULL en NOT IN
+
+De los ids 1 y 2 excluye el 2 usando una lista que también contiene `NULL`. Usa una comparación correlacionada.
+
+<details><summary>Mostrar solución</summary>
+
+`WITH ids AS (SELECT 1 id UNION ALL SELECT 2), bajas AS (SELECT 2 id UNION ALL SELECT NULL) SELECT i.id FROM ids i WHERE NOT EXISTS (SELECT 1 FROM bajas b WHERE b.id=i.id);` devuelve 1.
 
 </details>

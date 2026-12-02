@@ -65,3 +65,5 @@ Ya viste un genérico en el tema anterior. En `querySelector<HTMLInputElement>` 
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-07-Genericos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-07-Genericos)

@@ -476,3 +476,9 @@ Patrón recomendado: el constructor puede llamar a los setters para reutilizar v
 ---
 
 En el siguiente tema avanzaremos con constructores más completos, sobrecarga de constructores y patrones típicos de creación de objetos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-15-Encapsulación.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-15-Encapsulaci%C3%B3n)

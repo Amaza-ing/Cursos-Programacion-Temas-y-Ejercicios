@@ -52,7 +52,7 @@ const names = ["Ana", "Luis", "Carlos"];
 
 <template>
   <ul>
-    <li v-for="(name, index) in names" :key="index">{{ name }}</li>
+    <li v-for="name in names" :key="name">{{ name }}</li>
   </ul>
 </template>
 
@@ -63,7 +63,7 @@ li {
 </style>
 ```
 
-Cuando usamos `v-for` es importante dar un valor adecuado a la propiedad `key`, ya que esta propiedad es la que lleva el control de cada elemento de la lista. El valor de key debe ser único para cada elemento.
+Cuando usamos `v-for` es importante dar un valor adecuado a la propiedad `key`, ya que esta propiedad es la que lleva el control de cada elemento de la lista. La clave debe ser única entre hermanos y mantenerse si se reordena la lista. En este ejemplo los nombres son distintos. Para datos que admitan nombres repetidos usa un identificador estable.
 
 ---
 
@@ -169,3 +169,9 @@ li {
 ---
 
 En el próximo tema exploraremos **Estilo y Clases Dinámicas en Vue.js**, para aprender a aplicar clases y estilos de forma condicional y reactiva.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-05-v-if-v-for.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-05-v-if-v-for)

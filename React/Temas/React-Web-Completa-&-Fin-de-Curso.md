@@ -33,3 +33,9 @@ En los siguientes videos crearemos una página web completa para una App de nota
 ---
 
 [![Fin de Curso](https://img.youtube.com/vi/8ZxeySKICro/0.jpg)](https://www.youtube.com/watch?v=8ZxeySKICro&list=PLzA2VyZwsq_-dE3Jvunglxq8a6UcH6gnF)
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-Web-Completa.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-Web-Completa-%26-Fin-de-Curso)

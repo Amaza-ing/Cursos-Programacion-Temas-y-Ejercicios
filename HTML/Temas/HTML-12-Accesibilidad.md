@@ -10,7 +10,7 @@ La accesibilidad en HTML es fundamental para garantizar que todas las personas, 
 
 - Permite que las personas con discapacidades utilicen tecnologías asistivas como lectores de pantalla.
 - Mejora la experiencia de usuario para todos los visitantes.
-- Cumple con normativas y estándares de accesibilidad web como WCAG.
+- Permite cubrir criterios de accesibilidad, por ejemplo, que cada control tenga un nombre y se pueda usar con teclado.
 - Beneficia el posicionamiento SEO y la estructura del código.
 
 ---
@@ -19,7 +19,7 @@ La accesibilidad en HTML es fundamental para garantizar que todas las personas, 
 
 ### **3.1. Uso de `aria-label`**
 
-El atributo `aria-label` proporciona una descripción accesible de un elemento cuando no hay un texto visible adecuado.
+El atributo `aria-label` proporciona un nombre accesible de un elemento cuando no hay un texto visible adecuado.
 
 **Ejemplo:**
 
@@ -51,7 +51,8 @@ Proporciona información adicional sobre un elemento enlazándolo con una descri
 **Ejemplo:**
 
 ```html
-<input type="text" id="user" aria-describedby="user-help" />
+<label for="user">Nombre de usuario</label>
+<input type="text" id="user" minlength="6" aria-describedby="user-help" />
 <p id="user-help">Debe contener al menos 6 caracteres.</p>
 ```
 
@@ -75,24 +76,24 @@ El atributo `alt` es esencial para describir el contenido de las imágenes.
 
 ### **4.3. Navegación accesible con `tabindex`**
 
-Permite definir el orden de navegación con el teclado.
+Los enlaces con `href` ya reciben el foco al pulsar Tab. Colócalos en el orden de lectura que necesita la página. Los valores positivos de `tabindex` se recorren antes que los controles normales y pueden separar el foco de su posición visual.
 
 **Ejemplo:**
 
 ```html
-<a href="#" tabindex="1">Inicio</a>
-<a href="#" tabindex="2">Servicios</a>
-<a href="#" tabindex="3">Contacto</a>
+<a href="index.html">Inicio</a>
+<a href="servicios.html">Servicios</a>
+<a href="contacto.html">Contacto</a>
 ```
 
 ### **4.4. Uso de `role` para definir elementos**
 
-El atributo `role` proporciona información adicional sobre el propósito de un elemento.
+Usa una etiqueta nativa cuando ya represente el propósito del elemento. `nav` proporciona el rol de navegación por sí misma. Un nombre permite distinguir esta navegación de otra en la misma página.
 
 **Ejemplo:**
 
 ```html
-<nav role="navigation">
+<nav aria-label="Principal">
   <ul>
     <li><a href="#">Inicio</a></li>
     <li><a href="#">Blog</a></li>
@@ -115,3 +116,9 @@ El atributo `role` proporciona información adicional sobre el propósito de un 
 ---
 
 En el próximo tema, exploraremos **cómo optimizar el seo y uso correcto de los metadatos**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-12-Accesibilidad.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-12-Accesibilidad)

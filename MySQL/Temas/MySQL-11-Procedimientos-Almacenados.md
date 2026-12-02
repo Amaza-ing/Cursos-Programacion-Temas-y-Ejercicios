@@ -110,20 +110,14 @@ DROP PROCEDURE obtener_clientes;
 
 ## **6. Modificar un procedimiento**
 
-En MySQL no existe `ALTER PROCEDURE` para cambiar la lógica directamente. Se debe eliminar y volver a crear:
+Para cambiar el cuerpo de una rutina en MySQL 8, recupera su definición con `SHOW CREATE PROCEDURE obtener_clientes`. En tu base de práctica, elimina la rutina anterior y créala con la consulta nueva. `ALTER PROCEDURE` sí existe y permite modificar algunas características de la rutina.
 
 ```sql
 DROP PROCEDURE IF EXISTS obtener_clientes;
-CREATE PROCEDURE obtener_clientes() ...
+CREATE PROCEDURE obtener_clientes() SELECT * FROM customers ORDER BY id;
 ```
 
-MySQL "puro" (hasta la versión 8.0 incluida) no soporta
-
-```sql
-CREATE OR REPLACE PROCEDURE obtener_clientes;
-```
-
-Esa sintaxis sí existe en otros motores como PostgreSQL y Oracle.
+El cuerpo de este ejemplo consta de un solo `SELECT`, de modo que puedes usar el delimitador habitual.
 
 ---
 
@@ -148,3 +142,9 @@ SHOW PROCEDURE STATUS WHERE Db = 'nombre_base_datos';
 ---
 
 En el próximo tema aprenderemos a **crear y usar triggers (disparadores) para automatizar acciones en la base de datos.**
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-11-procedimientos-almacenados.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-11-Procedimientos-Almacenados)

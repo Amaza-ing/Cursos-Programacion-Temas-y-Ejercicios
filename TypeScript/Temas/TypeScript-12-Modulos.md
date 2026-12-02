@@ -74,3 +74,5 @@ Si el HTML abre pero falta el resultado, revisa la petición que falla en **Red*
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-12-Modulos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-12-Modulos)

@@ -1321,3 +1321,9 @@ Dominar esta parte es muy importante porque muchísimas aplicaciones necesitan g
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos **Records**, una forma compacta de crear clases pensadas principalmente para almacenar datos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-33-Files-&-Path.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-33-Files-%26-Path)

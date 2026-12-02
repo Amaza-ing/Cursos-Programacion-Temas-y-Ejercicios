@@ -177,12 +177,13 @@ console.log(singleQuoteString); // Salida: Hola, mundo
 - Si el texto contiene apóstrofes, es necesario escaparlos con `\`.
 
 ```js
-const escapedString = 'No es posible' hacerlo así';
+const escapedString = 'Hoy toca leer \'Mar abierto\'.';
+console.log(escapedString); // Hoy toca leer 'Mar abierto'.
 ```
 
 ```js
-const escapedString = "Hay que hacerlo' así";
-console.log(escapedString); // Salida: Hay que hacerlo' así
+const otraCadena = "Hoy toca leer 'Mar abierto'.";
+console.log(otraCadena); // Hoy toca leer 'Mar abierto'.
 ```
 
 ---
@@ -460,3 +461,9 @@ En las herramientas del desarrollador del navegador, puedes establecer **breakpo
 En este tema, exploramos los fundamentos de JavaScript, su historia, configuración básica y conceptos esenciales. Con este conocimiento, ya puedes comenzar a escribir tus propios programas sencillos.
 
 En el próximo tema, profundizaremos en los **condicionales** en JavaScript.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-Introduccion.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-01-Introduccion)

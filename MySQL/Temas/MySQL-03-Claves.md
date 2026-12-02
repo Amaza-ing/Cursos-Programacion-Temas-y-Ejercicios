@@ -126,3 +126,9 @@ SHOW CREATE TABLE orders;
 ---
 
 En el siguiente tema aprenderemos a **Normalizar tablas antes de trabajar con ellas**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-claves.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-03-Claves)

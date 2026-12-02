@@ -63,3 +63,5 @@ La elección entre los dos operadores depende de la pregunta. Para decidir qué 
 ---
 
 [Resolver los ejercicios](../Ejercicios/Ejercicios-04-Tipos-avanzados.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/TypeScript/Temas/TypeScript-04-Tipos-avanzados)

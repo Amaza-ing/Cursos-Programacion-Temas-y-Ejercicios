@@ -230,3 +230,9 @@ Aplica estilos al texto seleccionado por el usuario.
 ---
 
 En el próximo tema, exploraremos **animaciones y transiciones en CSS**, para dotar a nuestras interfaces de dinamismo y fluidez.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-10-Pseudoclases-y-Pseudoelementos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-10-Pseudoclases-y-Pseudoelementos)

@@ -116,3 +116,9 @@ Las tablas pueden personalizarse con CSS para mejorar su apariencia.
 ---
 
 En el próximo tema, exploraremos **los formularios en HTML**, su estructura y cómo capturar datos del usuario de manera efectiva.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-09-Tablas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-09-Tablas)

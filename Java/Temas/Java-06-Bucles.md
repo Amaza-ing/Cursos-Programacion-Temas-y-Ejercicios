@@ -535,3 +535,9 @@ Esto suma solo los pares del 1 al 10.
 ---
 
 En el próximo tema veremos **control del flujo en bucles** (`break` y `continue`), para detener una repetición o saltar una iteración cuando lo necesites.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Bucles.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-06-Bucles)

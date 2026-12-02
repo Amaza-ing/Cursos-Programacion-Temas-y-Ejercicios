@@ -168,3 +168,39 @@ Resume la reunión en cuatro apartados: temas tratados, decisiones tomadas, tare
 Este prompt es más útil que pedir simplemente “resume la reunión”, porque organiza la información en elementos accionables.
 
 </details>
+
+---
+
+## Ejercicio 8. Contrasta una cifra de Excel
+
+Una tabla contiene 8, 12 y 20 asistentes. Copilot afirma que la media es 20. Comprueba y corrige el dato.
+
+<details><summary>Mostrar solución</summary>
+
+Calcula `(8 + 12 + 20) / 3`. La media es aproximadamente 13,33. Contrasta también con la función de promedio de la hoja.
+
+</details>
+
+---
+
+## Ejercicio 9. Evita inventar acuerdos
+
+Una transcripción dice «podríamos abrir en junio». Pide un resumen de acuerdos para compartir en Teams.
+
+<details><summary>Mostrar solución</summary>
+
+Solicita separar decisiones de propuestas y conservar la atribución. Junio debe quedar como posibilidad, sin responsable ni fecha confirmada.
+
+</details>
+
+---
+
+## Ejercicio 10. Pasa del acta a una diapositiva
+
+El acta registra 18 asistentes y dos sesiones. Prepara una diapositiva de PowerPoint sin añadir indicadores externos.
+
+<details><summary>Mostrar solución</summary>
+
+Pide un título y dos cifras con sus unidades, basados en el acta. Comprueba «18 asistentes» y «2 sesiones» en la diapositiva antes de compartirla.
+
+</details>

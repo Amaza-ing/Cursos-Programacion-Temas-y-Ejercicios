@@ -110,3 +110,63 @@ Un posible flujo sería:
 Este flujo combina desarrollo, documentación y comunicación.
 
 </details>
+
+---
+
+## Ejercicio 6. Elige dónde trabajar con código
+
+Mientras editas una función local quieres sugerencias en el propio editor. Identifica la herramienta y el contexto mínimo que necesita.
+
+<details><summary>Mostrar solución</summary>
+
+GitHub Copilot en el editor es apropiado. Abre la función y aporta el comportamiento esperado para poder revisar la sugerencia.
+
+</details>
+
+---
+
+## Ejercicio 7. Distingue dos documentos
+
+Tienes que resumir un archivo de Word de tu organización y otro documento público en la web. Explica qué comprobarías antes de elegir la herramienta.
+
+<details><summary>Mostrar solución</summary>
+
+Para Word, comprueba el acceso del usuario y las funciones de Microsoft 365 Copilot disponibles. Para la página pública, un asistente capaz de leerla puede servir si verificas la respuesta con el original.
+
+</details>
+
+---
+
+## Ejercicio 8. Diseña una consulta recurrente
+
+Un centro quiere que diferentes personas consulten el mismo manual de admisión con un agente mantenido por el centro. ¿Dónde lo diseñarías?
+
+<details><summary>Mostrar solución</summary>
+
+Copilot Studio permite diseñar el agente, definir sus fuentes y probarlo antes de publicarlo por un canal autorizado.
+
+</details>
+
+---
+
+## Ejercicio 9. Separa permisos y capacidades
+
+Dos colegas abren el mismo asistente y solo uno puede consultar el acta de una reunión. ¿Qué revisarías primero?
+
+<details><summary>Mostrar solución</summary>
+
+Comprueba qué cuenta usa cada persona, si tiene la función habilitada y si puede abrir el acta original. La presencia del asistente no concede acceso al archivo.
+
+</details>
+
+---
+
+## Ejercicio 10. Relaciona producto y entrega
+
+El resultado solicitado es una revisión de un cambio de código, no una presentación. Propón una herramienta y una comprobación final.
+
+<details><summary>Mostrar solución</summary>
+
+Usa GitHub Copilot con el cambio y sus pruebas como contexto. Revisa el diff y ejecuta el caso que justifica la modificación.
+
+</details>

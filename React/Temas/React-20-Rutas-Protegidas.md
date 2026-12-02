@@ -27,7 +27,7 @@ Una ruta protegida:
 - Si se cumple → muestra la página.
 - Si no se cumple → redirige a otra ruta (login, home, etc.).
 
-La protección **no va en la ruta**, sino en un **componente intermedio**.
+En este ejemplo, un componente intermedio decide qué vista se muestra en el navegador. Si la página solicita información privada, la API también debe comprobar la sesión y los permisos en cada petición.
 
 ---
 
@@ -199,3 +199,9 @@ Para rutas protegidas, `Navigate` es la opción correcta.
 ---
 
 En el siguiente tema aprenderás a trabajar con **gestión de estado**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-20.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-20-Rutas-Protegidas)

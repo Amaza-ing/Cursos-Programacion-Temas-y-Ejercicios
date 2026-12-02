@@ -591,3 +591,9 @@ Antes de pasar al siguiente tema, asegúrate de que puedes responder a estas pre
 - Microsoft 365 Copilot documentation: https://learn.microsoft.com/en-us/microsoft-365-copilot/
 - Microsoft Copilot Studio documentation: https://learn.microsoft.com/en-us/microsoft-copilot-studio/
 - What is Copilot Studio: https://learn.microsoft.com/en-us/microsoft-copilot-studio/fundamentals-what-is-copilot-studio
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Ecosistema.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-02-Ecosistema)

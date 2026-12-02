@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 11: Procedimientos Almacenados**
 
-A continuación, encontrarás 8 ejercicios prácticos para crear, ejecutar y gestionar **procedimientos almacenados** en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos para crear, ejecutar y gestionar **procedimientos almacenados** en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -242,5 +242,29 @@ CALL get_last_orders(3);
 -- 3) Eliminar
 DROP PROCEDURE get_last_orders;
 ```
+
+</details>
+
+---
+
+### Ejercicio 9. Convierte minutos mediante OUT
+
+Crea un procedimiento `a_horas` que devuelva por parámetro de salida las horas completas de 135 minutos.
+
+<details><summary>Mostrar solución</summary>
+
+`CREATE PROCEDURE a_horas(IN minutos INT, OUT horas INT) SET horas=minutos DIV 60;`. Ejecuta `CALL a_horas(135,@h); SELECT @h;` y verás 2.
+
+</details>
+
+---
+
+### Ejercicio 10. Inspecciona un procedimiento
+
+Antes de cambiarlo, comprueba los parámetros y el cuerpo que MySQL conserva para `a_horas`.
+
+<details><summary>Mostrar solución</summary>
+
+`SHOW CREATE PROCEDURE a_horas;` permite localizar `IN minutos`, `OUT horas` y la división entera.
 
 </details>

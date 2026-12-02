@@ -143,3 +143,75 @@ export class ExampleComponent implements OnInit {
 ```
 
 </details>
+
+---
+
+### Ejercicio 5. Lee la entrada inicial
+
+El padre pasa `nombre="Mar"`. Prepara un saludo una sola vez cuando el valor de entrada ya esté disponible.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `@Input() nombre = ''; saludo = '';` y en `ngOnInit()` asigna `this.saludo = 'Hola, ' + this.nombre`. Se verá «Hola, Mar».
+
+</details>
+
+---
+
+### Ejercicio 6. Distingue creación y cambio
+
+El padre cambia el nombre anterior a «Luz» después de crear el hijo. Predice si vuelve a ejecutarse `ngOnInit`.
+
+<details><summary>Mostrar solución</summary>
+
+Se ejecuta una sola vez por instancia. Una interpolación directa de `nombre` recogerá «Luz». El saludo guardado en la inicialización seguiría con «Mar».
+
+</details>
+
+---
+
+### Ejercicio 7. Cuenta instancias
+
+Coloca dos instancias de una ficha y registra un mensaje en cada `ngOnInit`. ¿Cuántos mensajes habrá tras la primera carga?
+
+<details><summary>Mostrar solución</summary>
+
+Uno por instancia, dos en total. Si eliminas y vuelves a crear una ficha con `@if` aparecerá otro mensaje.
+
+</details>
+
+---
+
+### Ejercicio 8. Inyecta antes de usar
+
+Un componente necesita un servicio `Agenda` y debe consultar el día inicial al crearse. Reparte las dos responsabilidades.
+
+<details><summary>Mostrar solución</summary>
+
+Inyecta `Agenda` en el constructor, por ejemplo `constructor(private agenda: Agenda) {}`. En `ngOnInit` llama a `this.agenda.diaInicial()` y guarda el resultado.
+
+</details>
+
+---
+
+### Ejercicio 9. Interpreta el orden
+
+Añade una marca «crear» en el constructor y «iniciar» en `ngOnInit`. Anota el orden para una instancia.
+
+<details><summary>Mostrar solución</summary>
+
+`console.log('crear')` precede a `console.log('iniciar')`. La segunda marca ocurre después de asignar las entradas iniciales.
+
+</details>
+
+---
+
+### Ejercicio 10. Declara el contrato del hook
+
+Un compañero escribió `ngOninit`. Haz visible la errata al comprobar los tipos.
+
+<details><summary>Mostrar solución</summary>
+
+Importa `OnInit`, declara `implements OnInit` y escribe `ngOnInit(): void`. La interfaz permite detectar el nombre mal escrito.
+
+</details>

@@ -11,10 +11,13 @@ En este momento este repositorio contiene los siguientes cursos:
 - [**JavaScript**](./JavaScript/): Introducción a la programación con JavaScript para crear interactividad en sitios web.
 - [**Git y GitHub**](./Git/): Control de versiones y trabajo colaborativo en proyectos de desarrollo.
 - [**TypeScript**](./TypeScript/): Superset de JavaScript centrado en el tipado y que añade funcionalidades para la programación orientada a objetos.
-- [**React**](./React/): Desarrollo de aplicaciones web con uno de los framworks JS más utilizados.
+- [**React**](./React/) reúne componentes, estado, navegación y pruebas de interfaces.
 - [**Angular**](./Angular/): Desarrollo de aplicaciones web con el framework Angular y TypeScript.
 - [**Vue**](./Vue/): Desarrollo de aplicaciones web con el framework Vue y JavaScript.
 - [**MySQL**](./MySQL/): Creación y gestión de bases de datos desde 0 con MySQL y DBeaver.
+- [**Java**](./Java/) recorre el lenguaje desde el primer programa hasta un gestor de tareas por consola.
+- [**Spring MVC**](./Spring%20MVC/) enseña a construir una aplicación web con controladores, vistas y persistencia.
+- [**Copilot**](./Copilot/) explica cómo formular peticiones, trabajar con código y comprobar las respuestas.
 
 📌 _En el futuro se agregarán más cursos._
 

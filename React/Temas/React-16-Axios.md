@@ -214,3 +214,9 @@ Ambos son válidos, pero Axios suele ser preferido en proyectos reales.
 ---
 
 En el siguiente tema aprenderás a trabajar con **formularios en React**, combinándolos con estado y peticiones HTTP.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-16.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-16-Axios)

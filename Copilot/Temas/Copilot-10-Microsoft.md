@@ -583,3 +583,9 @@ Las ideas principales son:
 - Microsoft Learn — Microsoft Copilot documentation: https://learn.microsoft.com/en-us/copilot/
 - Microsoft Learn — FAQ sobre Copilot Chat: https://learn.microsoft.com/en-us/copilot/faq
 - Soporte de Microsoft — Microsoft 365 Copilot: https://support.microsoft.com/en-us/microsoft-365-copilot
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-10-Microsoft.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-10-Microsoft)

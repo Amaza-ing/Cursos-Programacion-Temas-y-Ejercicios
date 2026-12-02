@@ -188,3 +188,9 @@ CREATE TABLE orders (
 ---
 
 En el siguiente tema, aprenderemos a **crear y modificar tablas en MySQL** en profundidad, y a trabajar con los diferentes tipos de datos disponibles.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-introduccion.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-01-Introduccion)

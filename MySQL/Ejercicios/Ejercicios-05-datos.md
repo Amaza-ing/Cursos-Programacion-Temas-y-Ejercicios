@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 5: Insertar, Actualizar y Eliminar Datos en MySQL**
 
-A continuación, encontrarás 7 ejercicios prácticos para practicar la inserción, actualización y eliminación de datos con SQL.
+A continuación, encontrarás 10 ejercicios prácticos para practicar la inserción, actualización y eliminación de datos con SQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -124,5 +124,43 @@ Elimina todos los registros de la tabla `feedback` si existe.
 ```sql
 DELETE FROM feedback;
 ```
+
+</details>
+
+---
+
+Prepara en una base de práctica `CREATE TEMPORARY TABLE cajas (id INT PRIMARY KEY, unidades INT NOT NULL);` y dos filas con `INSERT INTO cajas VALUES (1,8),(2,0);`. Trabaja en la misma conexión.
+
+### Ejercicio 8. Incrementa sin sustituir el saldo
+
+Añade tres unidades a la caja 1 conservando el saldo anterior.
+
+<details><summary>Mostrar solución</summary>
+
+`UPDATE cajas SET unidades=unidades+3 WHERE id=1;`. `SELECT unidades FROM cajas WHERE id=1;` devuelve 11.
+
+</details>
+
+---
+
+### Ejercicio 9. Retira solo las cajas vacías
+
+Comprueba qué fila se eliminará y retírala sin tocar la caja con unidades.
+
+<details><summary>Mostrar solución</summary>
+
+`SELECT id FROM cajas WHERE unidades=0;` identifica el id 2. Usa la misma condición en `DELETE FROM cajas WHERE unidades=0;`.
+
+</details>
+
+---
+
+### Ejercicio 10. Copia un saldo a otra fila
+
+Crea la caja 3 con las unidades que tenga la caja 1, sin copiar el valor a mano.
+
+<details><summary>Mostrar solución</summary>
+
+`INSERT INTO cajas (id,unidades) SELECT 3,unidades FROM cajas WHERE id=1;` deja saldos iguales en las cajas 1 y 3.
 
 </details>

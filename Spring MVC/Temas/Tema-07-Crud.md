@@ -2280,3 +2280,9 @@ MySQL
 ```
 
 Con esto, la aplicación Spring MVC queda mucho más completa y cercana a un proyecto real.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-Crud-Completo.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-07-Crud)

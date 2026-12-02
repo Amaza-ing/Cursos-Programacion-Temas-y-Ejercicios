@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 20: Uso de REPEAT y LOOP en MySQL**
 
-A continuación, encontrarás 6 ejercicios prácticos para trabajar con los bucles **REPEAT** y **LOOP** en MySQL.
+A continuación, encontrarás 10 ejercicios prácticos para trabajar con los bucles **REPEAT** y **LOOP** en MySQL.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -165,5 +165,55 @@ BEGIN
 END $$
 DELIMITER ;
 ```
+
+</details>
+
+---
+
+Usa estos fragmentos dentro de procedimientos almacenados. Declara las variables locales al inicio de `BEGIN … END` y prueba cada caso con una llamada independiente.
+
+### Ejercicio 7. Comprueba la primera vuelta
+
+Un `REPEAT` comienza con `n=5` y suma uno antes de comprobar `UNTIL n>=5`. Predice el resultado.
+
+<details><summary>Mostrar solución</summary>
+
+`REPEAT SET n=n+1; UNTIL n>=5 END REPEAT;` deja `n` en 6. La primera iteración se ejecuta antes de comprobar la salida.
+
+</details>
+
+---
+
+### Ejercicio 8. Alcanza la primera potencia suficiente
+
+Parte de 1 y duplica en un `REPEAT` hasta alcanzar o superar 20.
+
+<details><summary>Mostrar solución</summary>
+
+`REPEAT SET n=n*2; UNTIL n>=20 END REPEAT;` termina en 32. Los valores anteriores son 2, 4, 8 y 16.
+
+</details>
+
+---
+
+### Ejercicio 9. Sal sin procesar un valor
+
+Usa un `LOOP` para sumar 1, 2 y 3. Haz que abandone el bucle antes de sumar 4.
+
+<details><summary>Mostrar solución</summary>
+
+Con `i=1` y `total=0` usa `cuenta: LOOP IF i=4 THEN LEAVE cuenta; END IF; SET total=total+i; SET i=i+1; END LOOP;`. El total queda en 6.
+
+</details>
+
+---
+
+### Ejercicio 10. Elige según la entrada vacía
+
+Una rutina puede recibir cero registros pendientes. Compara WHILE y REPEAT si el cuerpo supone que existe una fila.
+
+<details><summary>Mostrar solución</summary>
+
+Con `WHILE pendientes>0 DO … END WHILE` el cuerpo se omite cuando no hay filas. Con `REPEAT` necesitarías una comprobación previa para evitar procesar una fila inexistente.
 
 </details>

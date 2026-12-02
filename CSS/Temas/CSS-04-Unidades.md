@@ -77,7 +77,7 @@ p {
 }
 
 div {
-  font-size: 2rem; /* Siempre 32px, sin importar el padre */
+  font-size: 2rem; /* 32px si el tamaño de fuente de la raíz es 16px */
 }
 ```
 
@@ -115,3 +115,9 @@ Estas unidades permiten crear diseños fluidos.
 ---
 
 En el próximo tema, exploraremos **colores y fondos en CSS**, incluyendo distintos formatos de color y cómo aplicarlos a los elementos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-Unidades.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/CSS/Temas/CSS-04-Unidades)

@@ -19,11 +19,12 @@ Define un enrutador con dos rutas: `home` y `about`, y haz que la aplicación ar
 ```ts
 import { Routes } from "@angular/router";
 
-import { HomeComponent } from "./app/home/home.component";
-import { AboutComponent } from "./app/about/about.component";
+import { HomeComponent } from "./home/home.component";
+import { AboutComponent } from "./about/about.component";
 
-export const routes = [
-  { path: "", component: HomeComponent },
+export const routes: Routes = [
+  { path: "", redirectTo: "home", pathMatch: "full" },
+  { path: "home", component: HomeComponent },
   { path: "about", component: AboutComponent },
 ];
 ```
@@ -37,6 +38,8 @@ export const routes = [
 Añade a un componente el código necesario para incluir enlaces de navegación con `RouterLink` y a otro componente `<router-outlet>` para renderizar las páginas.
 
 <details><summary>Mostrar solución</summary>
+
+Importa `RouterOutlet` en el array `imports` del componente raíz y `RouterLink` en el de la cabecera. Incluye la cabecera en la plantilla del componente raíz e impórtala también si es un componente independiente.
 
 #### **Archivo: `app.component.html`**
 
@@ -66,24 +69,34 @@ Crea una nueva ruta `/profile/:id` y un componente `ProfileComponent` que muestr
 #### **Archivo: `app.routes.ts`**
 
 ```ts
-import { ProfileComponent } from "./app/profile/profile.component";
+import { Routes } from "@angular/router";
+import { HomeComponent } from "./home/home.component";
+import { AboutComponent } from "./about/about.component";
+import { ProfileComponent } from "./profile/profile.component";
 
-const routes = [{ path: "profile/:id", component: ProfileComponent }];
+export const routes: Routes = [
+  { path: "", redirectTo: "home", pathMatch: "full" },
+  { path: "home", component: HomeComponent },
+  { path: "about", component: AboutComponent },
+  { path: "profile/:id", component: ProfileComponent },
+];
 ```
 
 #### **Archivo: `profile.component.ts`**
 
 ```ts
+import { AsyncPipe } from "@angular/common";
+import { Component, inject } from "@angular/core";
 import { ActivatedRoute } from "@angular/router";
+import { map } from "rxjs";
 
 @Component({
   selector: "app-profile",
-  template: "<h1>Perfil de usuario: {{ userId }}</h1>",
+  imports: [AsyncPipe],
+  template: "<h1>Perfil de usuario: {{ userId$ | async }}</h1>",
 })
 export class ProfileComponent {
-  userId = this.route.snapshot.paramMap.get("id");
-
-  constructor(private route: ActivatedRoute) {}
+  userId$ = inject(ActivatedRoute).paramMap.pipe(map(params => params.get("id")));
 }
 ```
 
@@ -106,11 +119,10 @@ Configura el Router para que cualquier ruta no definida redirija a `home`.
 #### **Archivo: `app.routes.ts`**
 
 ```ts
-const routes = [
-  { path: "", component: HomeComponent },
-  { path: "about", component: AboutComponent },
-  { path: "**", redirectTo: "", pathMatch: "full" },
-];
+// Añade esta entrada al final del array routes de los ejercicios anteriores.
+// La ruta "home" ya está definida en ese array.
+const rutaDesconocida = { path: "**", redirectTo: "home" };
+routes.push(rutaDesconocida);
 ```
 
 </details>
@@ -119,7 +131,7 @@ const routes = [
 
 ### **Ejercicio 5: Establecer una Ruta Activa con `routerLinkActive`**
 
-Añade una clase CSS para resaltar el enlace activo.
+Añade una clase CSS para resaltar el enlace activo. Importa `RouterLink` y `RouterLinkActive` en el componente de la cabecera.
 
 <details><summary>Mostrar solución</summary>
 
@@ -127,7 +139,7 @@ Añade una clase CSS para resaltar el enlace activo.
 
 ```html
 <nav>
-  <a routerLink="/" routerLinkActive="active">Inicio</a>
+  <a routerLink="/home" routerLinkActive="active">Inicio</a>
   <a routerLink="/about" routerLinkActive="active">Acerca de</a>
 </nav>
 ```
@@ -140,5 +152,65 @@ Añade una clase CSS para resaltar el enlace activo.
   color: blue;
 }
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Ordena rutas que se solapan
+
+Tienes `salas/nueva` y `salas/:id`. Haz que «nueva» abra un formulario y no una ficha.
+
+<details><summary>Mostrar solución</summary>
+
+Sitúa la ruta literal antes de la paramétrica. Angular prueba el listado en orden y selecciona la primera coincidencia.
+
+</details>
+
+---
+
+### Ejercicio 7. Evita una redirección demasiado amplia
+
+Al visitar la raíz se debe ir a `agenda` sin interceptar las demás páginas.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `{ path: '', redirectTo: 'agenda', pathMatch: 'full' }` para exigir que coincida todo el camino vacío.
+
+</details>
+
+---
+
+### Ejercicio 8. Construye un enlace con un id
+
+Desde una lista de salas enlaza la sala con código 17 sin concatenar manualmente las barras.
+
+<details><summary>Mostrar solución</summary>
+
+Importa `RouterLink` y usa `<a [routerLink]="['/salas', 17]">Sala 17</a>`. El destino es `/salas/17`.
+
+</details>
+
+---
+
+### Ejercicio 9. Lee un parámetro cambiante
+
+Desde `/salas/1` navegas a `/salas/2` con el mismo componente. ¿Cómo leerías el nuevo identificador?
+
+<details><summary>Mostrar solución</summary>
+
+Observa `ActivatedRoute.paramMap` y toma `p.get('id')` en cada emisión. Un valor leído exclusivamente de la instantánea inicial no sigue esos cambios.
+
+</details>
+
+---
+
+### Ejercicio 10. Comprueba el destino desconocido
+
+Define un componente de página ausente y predice qué sucede con `/zonas/inexistente`.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `{ path: '**', component: NoEncontradaComponent }` al final. Las rutas válidas siguen resolviéndose antes del comodín.
 
 </details>

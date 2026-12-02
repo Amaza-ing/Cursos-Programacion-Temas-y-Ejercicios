@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 10: Funciones Especiales en JavaScript**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre las funciones especiales en JavaScript.
+A continuación, encontrarás 10 ejercicios prácticos sobre las funciones especiales en JavaScript.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -118,5 +118,65 @@ onType();
 onType();
 onType(); // Solo este último se ejecutará después de 500ms
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Predice el orden de un temporizador
+
+Entre dos mensajes síncronos programa otro con retardo cero. ¿En qué orden aparecerán?
+
+<details><summary>Mostrar solución</summary>
+
+`console.log("A"); setTimeout(() => console.log("B"), 0); console.log("C");` imprime A, C y después B.
+
+</details>
+
+---
+
+### Ejercicio 7. Cancela un cierre automático
+
+Programa el cierre de un aviso mediante `cerrar` y evita que se cierre si la persona pulsa «Mantener».
+
+<details><summary>Mostrar solución</summary>
+
+Guarda `const id = setTimeout(cerrar, 3000);`. En el manejador de «Mantener» usa `clearTimeout(id)` antes de que transcurran los tres segundos.
+
+</details>
+
+---
+
+### Ejercicio 8. Detén un intervalo por condición
+
+Haz sonar un aviso en consola exactamente tres veces y detén su temporizador.
+
+<details><summary>Mostrar solución</summary>
+
+`let n = 0; const id = setInterval(() => { console.log(++n); if (n === 3) clearInterval(id); }, 100);`.
+
+</details>
+
+---
+
+### Ejercicio 9. Cancela un fotograma pendiente
+
+Programa un dibujo para el siguiente fotograma y cancélalo antes de que se ejecute.
+
+<details><summary>Mostrar solución</summary>
+
+`const id = requestAnimationFrame(dibujar); cancelAnimationFrame(id);`. La función `dibujar` puede registrar un mensaje para comprobar que no apareció.
+
+</details>
+
+---
+
+### Ejercicio 10. Elige entre debounce y throttle
+
+Un buscador debe esperar a que dejen de escribir y un visor debe actualizar su posición durante el desplazamiento. Asigna una técnica a cada caso.
+
+<details><summary>Mostrar solución</summary>
+
+Usa debounce al escribir para reiniciar la espera con cada tecla. Usa throttle al desplazarte para limitar la frecuencia y seguir informando mientras dura el gesto.
 
 </details>

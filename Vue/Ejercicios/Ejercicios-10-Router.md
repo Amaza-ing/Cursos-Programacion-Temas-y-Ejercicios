@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 10: Vue Router y Router Links**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre Vue Router y Router Links.
+A continuación, encontrarás 10 ejercicios prácticos sobre Vue Router y Router Links.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -169,5 +169,65 @@ div {
 }
 </style>
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Navega por nombre
+
+Define la ruta `/salas/:id` con nombre `sala` y enlaza la sala 7 usando ese nombre.
+
+<details><summary>Mostrar solución</summary>
+
+Declara `name: 'sala'` en la ruta y usa `<RouterLink :to="{ name: 'sala', params: { id: 7 } }">Sala 7</RouterLink>`.
+
+</details>
+
+---
+
+## Ejercicio 7. Distingue ruta y consulta
+
+Para `/salas/4?dia=lunes`, recupera el id y el día dentro de la vista.
+
+<details><summary>Mostrar solución</summary>
+
+Con `const route = useRoute()` usa `route.params.id` y `route.query.dia`. Los valores recibidos en esa URL son «4» y «lunes».
+
+</details>
+
+---
+
+## Ejercicio 8. Conserva el historial esperado
+
+Un formulario completado debe ir al resumen sustituyendo su entrada actual en el historial.
+
+<details><summary>Mostrar solución</summary>
+
+`router.replace({ name: 'resumen' })` sustituye la ubicación actual. Compruébalo con el botón Atrás.
+
+</details>
+
+---
+
+## Ejercicio 9. Muestra una vista desconocida
+
+Define una vista para una URL que no coincida con ninguna ruta conocida.
+
+<details><summary>Mostrar solución</summary>
+
+Añade `{ path: '/:pathMatch(.*)*', component: NoEncontrada }`. Visita una URL inventada y comprueba la vista.
+
+</details>
+
+---
+
+## Ejercicio 10. Actualiza el detalle sin desmontar
+
+En la misma vista pasas de la sala 2 a la 3. Ajusta la carga para que use el id nuevo.
+
+<details><summary>Mostrar solución</summary>
+
+`watch(() => route.params.id, cargarSala, { immediate: true })` ejecuta la carga inicial y las siguientes cuando cambia el parámetro.
 
 </details>

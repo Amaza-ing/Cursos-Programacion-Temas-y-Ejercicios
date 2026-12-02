@@ -40,7 +40,7 @@ Cada ruta renderiza un componente distinto.
 En un proyecto React:
 
 ```bash
-npm install react-router-dom
+npm install react-router-dom@6
 ```
 
 ---
@@ -210,10 +210,10 @@ Las rutas no funcionarán.
 
 ### **10.3. Usar `component` en lugar de `element`**
 
-En React Router v6 se usa:
+En React Router v6, la propiedad `element` recibe la página que se mostrará al visitar la ruta. Esta línea va dentro de `<Routes>`.
 
-```js
-element={<Home />}
+```jsx
+<Route path="/" element={<Home />} />
 ```
 
 ---
@@ -232,3 +232,9 @@ element={<Home />}
 ---
 
 En el siguiente tema aprenderás a trabajar con **rutas paramétricas**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-18.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-18-Router)

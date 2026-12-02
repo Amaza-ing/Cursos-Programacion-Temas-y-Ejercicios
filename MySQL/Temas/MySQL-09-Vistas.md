@@ -119,3 +119,9 @@ Usa vistas cuando:
 ---
 
 En el siguiente tema aprenderemos a **crear y utilizar índices.**
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-09-vistas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-09-Vistas)

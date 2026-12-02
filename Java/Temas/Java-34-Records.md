@@ -1340,3 +1340,9 @@ Dominar records te ayudará a escribir código moderno, especialmente en aplicac
 ---
 
 En el siguiente tema seguiremos avanzando con Java moderno y veremos **Sealed Classes**, una herramienta que permite controlar qué clases pueden heredar o implementar una jerarquía.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-34-Records.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-34-Records)

@@ -1710,3 +1710,9 @@ El DAO se ocupa de la base de datos.
 El servicio queda en medio, coordinando las operaciones de la aplicación.
 
 Con esta ampliación, el formulario del Tema 3 ya no solo crea objetos en memoria: ahora crea registros reales en una tabla MySQL que pueden consultarse desde DBeaver.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-MySQL.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Spring%20MVC/Temas/Tema-04-MySQL)

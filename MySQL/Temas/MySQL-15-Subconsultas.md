@@ -123,3 +123,9 @@ JOIN pedidos_totales pt ON ca.id = pt.customer_id;
 ---
 
 En el siguiente tema aprenderemos a **utilizar PARTITION BY**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-15-subconsultas.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-15-Subconsultas)

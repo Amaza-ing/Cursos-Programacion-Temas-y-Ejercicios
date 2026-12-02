@@ -124,3 +124,9 @@ GROUP BY customer_id, fecha;
 ---
 
 En el siguiente tema aprenderemos a **unir varias tablas con `JOIN` para consultar datos relacionados.**
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-07-agregacion.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-07-Agregacion)

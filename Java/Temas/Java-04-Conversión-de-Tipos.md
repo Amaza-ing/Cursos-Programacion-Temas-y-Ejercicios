@@ -520,3 +520,9 @@ Sin conversión, `"10" + 5` no hace una suma numérica, hace concatenación.
 ---
 
 En el próximo tema veremos **condicionales** (`if` y `switch`), donde estas conversiones serán muy útiles para comparar valores y tomar decisiones en nuestros programas.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04-Conversión-de-Tipos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-04-Conversi%C3%B3n-de-Tipos)

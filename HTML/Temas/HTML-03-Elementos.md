@@ -19,7 +19,7 @@ Los elementos en bloque generan un nuevo bloque de contenido en la página. Por 
 
 - Se expanden a lo largo del ancho de su contenedor.
 - Inician en una nueva línea.
-- Pueden contener otros elementos en bloque y en línea.
+- Cada etiqueta tiene su propio modelo de contenido. Un `div` admite otros bloques y un `p` admite contenido de frase.
 
 ### **Ejemplos comunes:**
 
@@ -55,7 +55,7 @@ Los elementos en línea no generan un nuevo bloque de contenido, sino que se man
 
 - Solo ocupan el espacio necesario.
 - No generan un salto de línea.
-- Solo pueden contener texto o elementos en línea (no pueden contener elementos en bloque).
+- El contenido permitido depende de la etiqueta. Un `span` admite contenido de frase. Un enlace `a` puede envolver un bloque cuando su contexto lo permite y no contiene otros controles interactivos.
 
 ### **Ejemplos comunes:**
 
@@ -86,7 +86,6 @@ En este caso:
 | ---------------------------------------- | ------------------- | --------------------------- |
 | Ocupa toda la línea                      | Sí                  | No                          |
 | Inicia en nueva línea                    | Sí                  | No                          |
-| Puede contener otros elementos en bloque | Sí                  | No                          |
 | Uso común                                | Estructura y diseño | Formateo de texto y enlaces |
 
 ---
@@ -116,9 +115,15 @@ En este caso:
 
 - Usa **elementos en bloque** para definir la estructura de la página.
 - Usa **elementos en línea** para aplicar estilos o agregar interactividad sin modificar la disposición del contenido.
-- Evita encerrar elementos en bloque dentro de elementos en línea, ya que esto puede causar errores en la visualización.
+- Comprueba el contenido válido de cada etiqueta. Cambiar `display` con CSS altera su presentación, pero las reglas de anidación de HTML siguen siendo las mismas.
 - Aprovecha las etiquetas semánticas de HTML5 (`section`, `article`, `aside`, etc.) para mejorar la accesibilidad y la optimización de motores de búsqueda (**SEO**).
 
 ---
 
 En el próximo tema, aprenderemos sobre **las etiquetas de texto en HTML** y su impacto en la estructura de una página web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-Elementos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-03-Elementos)

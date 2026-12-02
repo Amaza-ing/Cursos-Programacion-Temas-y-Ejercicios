@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre metadatos en HTML y SEO básico.
+A continuación, encontrarás 10 ejercicios prácticos sobre metadatos en HTML y SEO básico.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -85,5 +85,65 @@ Agrega la metaetiqueta adecuada para hacer que una página web sea responsive en
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 ```
+
+</details>
+
+---
+
+### Ejercicio 6. Distingue páginas parecidas
+
+Dos fichas del mismo museo usan el título genérico «Colección». Redacta títulos que identifiquen cada sala.
+
+<details><summary>Mostrar solución</summary>
+
+Usa «Cerámica romana | Museo del Valle» y «Grabados del siglo XIX | Museo del Valle» en sus respectivos `title`.
+
+</details>
+
+---
+
+### Ejercicio 7. Describe una ficha concreta
+
+Redacta una descripción de la ficha de un taller de encuadernación indicando quién puede asistir y qué encontrará.
+
+<details><summary>Mostrar solución</summary>
+
+Un ejemplo es «Taller de encuadernación para principiantes. Consulta materiales, horario y plazas disponibles». Sitúalo en `meta name="description"`.
+
+</details>
+
+---
+
+### Ejercicio 8. Unifica una URL duplicada
+
+La página `/agenda` también se abre con parámetros de campaña. Indica la dirección preferida para la indexación.
+
+<details><summary>Mostrar solución</summary>
+
+En `head` coloca `<link rel="canonical" href="https://example.org/agenda">` en las variantes que presentan el mismo contenido.
+
+</details>
+
+---
+
+### Ejercicio 9. Prepara la imagen social
+
+Un enlace se compartirá en redes. Indica una dirección absoluta para su imagen de vista previa y una descripción.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<meta property="og:image" content="https://example.org/cartel.jpg">` y `<meta property="og:image:alt" content="Cartel de la feria de junio">`.
+
+</details>
+
+---
+
+### Ejercicio 10. Comprueba una portada publicada
+
+El resultado de búsqueda muestra un texto distinto de tu descripción. Explica qué comprobarías en el HTML y qué decide el buscador.
+
+<details><summary>Mostrar solución</summary>
+
+Revisa que la página publicada tenga la descripción correcta y accesible en `head`. El buscador puede elegir otro fragmento del contenido según la búsqueda.
 
 </details>

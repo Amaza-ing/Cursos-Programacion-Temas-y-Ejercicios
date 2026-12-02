@@ -834,3 +834,9 @@ Un buen flujo sería:
 - Getting started with Copilot Chat in your IDE: `https://docs.github.com/copilot/how-tos/chat-with-copilot/get-started-with-chat-in-your-ide`
 - Responsible use of Copilot Chat in your IDE: `https://docs.github.com/copilot/responsible-use/chat-in-your-ide`
 - Writing tests with GitHub Copilot: `https://docs.github.com/copilot/tutorials/write-tests`
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-06-Copilot-Chat.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Copilot/Temas/Copilot-06-Copilot-Chat)

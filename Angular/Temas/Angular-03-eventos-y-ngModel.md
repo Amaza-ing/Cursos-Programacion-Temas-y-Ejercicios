@@ -210,3 +210,9 @@ Sin esta importación, `ngModel` no funcionará.
 ---
 
 En el siguiente tema, exploraremos algunas herramientas de control de flujo de Angular como `@if` y `@for`
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-Eventos.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-03-eventos-y-ngModel)

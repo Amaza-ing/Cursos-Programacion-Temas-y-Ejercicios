@@ -2,7 +2,7 @@
 
 ## **Instrucciones:**
 
-A continuación, encontrarás 8 ejercicios prácticos sobre formularios en HTML.
+A continuación, encontrarás 10 ejercicios prácticos sobre formularios en HTML.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -180,5 +180,29 @@ Diseña un formulario de contacto con nombre, correo, mensaje y un botón de env
   <button type="submit">Enviar</button>
 </form>
 ```
+
+</details>
+
+---
+
+### Ejercicio 9. Envía la opción correcta
+
+Envía la clave `turno` con el valor `t` cuando el usuario elija la etiqueta visible «Tarde».
+
+<details><summary>Mostrar solución</summary>
+
+`<select name="turno"><option value="t">Tarde</option></select>`. En un formulario GET el envío contiene `turno=t`.
+
+</details>
+
+---
+
+### Ejercicio 10. Distingue dos botones
+
+Dentro de un formulario reserva un botón para una vista previa y otro para el envío. El primero debe evitar el envío por defecto.
+
+<details><summary>Mostrar solución</summary>
+
+`<button type="button">Vista previa</button><button type="submit">Guardar</button>`. La vista previa se puede conectar a JavaScript.
 
 </details>

@@ -232,3 +232,9 @@ document.querySelector("#form").addEventListener("submit", (event) => {
 JavaScript permite una manipulación dinámica del DOM, haciendo que las páginas sean interactivas y dinámicas. Con estas técnicas, podemos modificar elementos, agregar eventos y crear nuevas estructuras dentro del documento.
 
 En el siguiente tema veremos cómo podemos utilizar el **localStorage** y el **sessionStorage** para almacenar información en el cliente.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-13-DOM.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/JavaScript/Temas/JavaScript-13-DOM)

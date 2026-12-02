@@ -1285,3 +1285,9 @@ Si trabajas con precios, impuestos, descuentos o importes, `BigDecimal` será ca
 ---
 
 En el siguiente tema seguiremos ampliando el dominio de Java moderno con los tipos de datos genéricos.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-27-BigDecimal.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-27-BigDecimal)

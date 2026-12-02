@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 14: Realizar Tests Unitarios en Vue 3 usando Vitest**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre cómo realizar tests unitarios en Vue 3 usando Vitest.
+A continuación, encontrarás 10 ejercicios prácticos sobre cómo realizar tests unitarios en Vue 3 usando Vitest.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -136,5 +136,65 @@ describe("NameForm", () => {
   });
 });
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Verifica un evento emitido
+
+Un botón ejecuta `emit('elegir', 8)`. Comprueba el dato emitido por el componente.
+
+<details><summary>Mostrar solución</summary>
+
+Tras `await wrapper.get('button').trigger('click')`, usa `expect(wrapper.emitted('elegir')).toEqual([[8]])`.
+
+</details>
+
+---
+
+## Ejercicio 7. Prueba contenido de slot
+
+Un panel recibe su título mediante el slot `cabecera`. Comprueba el texto sin mirar la implementación del componente.
+
+<details><summary>Mostrar solución</summary>
+
+`const w = mount(Panel, { slots: { cabecera: 'Convocatoria' } }); expect(w.text()).toContain('Convocatoria');`.
+
+</details>
+
+---
+
+## Ejercicio 8. Actualiza una prop en la prueba
+
+Una tarjeta se monta con `sala: 'A'`. Comprueba que después muestra la B al cambiar la prop.
+
+<details><summary>Mostrar solución</summary>
+
+`await wrapper.setProps({ sala: 'B' }); expect(wrapper.text()).toContain('B');`.
+
+</details>
+
+---
+
+## Ejercicio 9. Comprueba que no se envía vacío
+
+Una ficha debe omitir el evento `guardar` si su título está vacío. Simula el envío del formulario.
+
+<details><summary>Mostrar solución</summary>
+
+Con el campo vacío usa `await wrapper.get('form').trigger('submit')` y `expect(wrapper.emitted('guardar')).toBeUndefined()`.
+
+</details>
+
+---
+
+## Ejercicio 10. Espera una respuesta simulada
+
+Una lista se llena con una promesa resuelta al montarse. Evita comprobar el HTML antes de que aparezca la primera fila.
+
+<details><summary>Mostrar solución</summary>
+
+Simula la llamada con una promesa que resuelva la lista. Tras montar usa `await flushPromises()` de Vue Test Utils y comprueba el texto de la primera fila.
 
 </details>

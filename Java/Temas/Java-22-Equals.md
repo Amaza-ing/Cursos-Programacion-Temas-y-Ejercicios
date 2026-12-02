@@ -677,3 +677,9 @@ Eso no aporta casi información.
 ---
 
 En el siguiente tema seguiremos avanzando con herramientas para dar robustez a nuestros programas y veremos cómo **gestionar excepciones** en Java.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-22-Equals.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-22-Equals)

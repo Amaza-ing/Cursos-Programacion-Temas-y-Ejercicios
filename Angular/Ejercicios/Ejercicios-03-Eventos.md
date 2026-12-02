@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 3: Eventos y Binding Bidireccional (`ngModel`)**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre eventos y binding bidireccional.
+A continuación, encontrarás 10 ejercicios prácticos sobre eventos y binding bidireccional.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -164,5 +164,65 @@ export class FormComponent {
 <button (click)="validateForm()">Enviar</button>
 <p>{{ message }}</p>
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Escucha Intro
+
+En un campo de búsqueda llama a `buscar()` solo al levantar la tecla Intro.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `<input (keyup.enter)="buscar()">`. Escribir otras letras no llama al método.
+
+</details>
+
+---
+
+## Ejercicio 7. Copia al perder el foco
+
+Un alias se escribe en un campo y solo debe confirmarse al salir. Lee el valor con una referencia de plantilla.
+
+<details><summary>Mostrar solución</summary>
+
+Con `alias = ''` en la clase, usa `<input #campo (blur)="alias = campo.value">` y `<p>{{ alias }}</p>`.
+
+</details>
+
+---
+
+## Ejercicio 8. Reinicia el campo enlazado
+
+Un filtro enlazado con `ngModel` debe volver a vacío al pulsar «Limpiar».
+
+<details><summary>Mostrar solución</summary>
+
+Importa `FormsModule`, declara `filtro = ''` y usa `<input [(ngModel)]="filtro"><button (click)="filtro = ''">Limpiar</button>`.
+
+</details>
+
+---
+
+## Ejercicio 9. Alterna una casilla
+
+Enlaza una casilla de confirmación a un booleano y muestra «Sí» o «No» según se marque.
+
+<details><summary>Mostrar solución</summary>
+
+Con `FormsModule` y `confirmada = false` usa `<input type="checkbox" [(ngModel)]="confirmada">{{ confirmada ? 'Sí' : 'No' }}`.
+
+</details>
+
+---
+
+## Ejercicio 10. Entrega un valor al manejador
+
+Dos botones deben registrar «mañana» y «tarde» mediante un mismo método.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `(click)="elegir('mañana')"` y `(click)="elegir('tarde')"`. El método `elegir(turno: string) { this.turno = turno; }` actualiza una propiedad `turno = ''`.
 
 </details>

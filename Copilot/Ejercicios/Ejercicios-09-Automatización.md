@@ -360,3 +360,39 @@ Después, cuando tenga esos datos, generaremos el archivo main.tf paso a paso.
 Este prompt es útil porque evita que Copilot genere infraestructura inventada o demasiado genérica. En infraestructura como código, una configuración incorrecta puede tener consecuencias importantes, por lo que conviene empezar pidiendo aclaraciones.
 
 </details>
+
+---
+
+## Ejercicio 8. Comprueba una respuesta de API vacía
+
+Pide una prueba para un cliente que recibe `200` con un array vacío. ¿Qué resultado debería esperar?
+
+<details><summary>Mostrar solución</summary>
+
+Indica que el cliente devuelva la colección vacía y muestre «Sin resultados». En el test simula la respuesta para que no dependa de la red.
+
+</details>
+
+---
+
+## Ejercicio 9. Ajusta el contexto de construcción
+
+Un proyecto copia archivos al construir una imagen y está incluyendo `node_modules` y un borrador local. Pide una corrección verificable.
+
+<details><summary>Mostrar solución</summary>
+
+Solicita entradas `node_modules` y el nombre del borrador en `.dockerignore`. Comprueba el contexto empleado y que la aplicación instala sus propias dependencias.
+
+</details>
+
+---
+
+## Ejercicio 10. Especifica cuándo se ejecutan pruebas
+
+Solo quieres ejecutar las pruebas de una propuesta dirigida a `main`. Formula la petición y di qué revisarás en la respuesta.
+
+<details><summary>Mostrar solución</summary>
+
+Pide un workflow de GitHub Actions con el evento `pull_request` y el filtro `branches: [main]`. Comprueba el evento, la rama de destino y la orden de prueba del proyecto.
+
+</details>

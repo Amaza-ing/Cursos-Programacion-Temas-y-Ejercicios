@@ -182,3 +182,63 @@ export class ExampleComponent {
 ```
 
 </details>
+
+---
+
+### Ejercicio 6. Marca un umbral
+
+Una ficha de aforo debe tener la clase `llena` cuando `libres` llegue a cero.
+
+<details><summary>Mostrar solución</summary>
+
+En un componente que importe `NgClass` usa `[ngClass]="{ llena: libres === 0 }"`. Prueba con 1 y con 0.
+
+</details>
+
+---
+
+### Ejercicio 7. Conserva una clase fija
+
+Un elemento siempre debe ser `fila` y solo a veces `seleccionada`. Combina clase fija y condicional.
+
+<details><summary>Mostrar solución</summary>
+
+`<li class="fila" [ngClass]="{ seleccionada: activa }">Turno</li>` conserva `fila` cuando `activa` vale falso.
+
+</details>
+
+---
+
+### Ejercicio 8. Usa un nombre con guion
+
+Aplica `sin-cupo` cuando `agotada` sea verdadera sin que Angular interprete el guion como una resta.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `[ngClass]="{ 'sin-cupo': agotada }"`. Las comillas delimitan el nombre de la clase.
+
+</details>
+
+---
+
+### Ejercicio 9. Alterna clases excluyentes
+
+Una nota debe verse como `pendiente` o `hecha` según `terminada`. Comprueba que no recibe ambas.
+
+<details><summary>Mostrar solución</summary>
+
+`[ngClass]="terminada ? 'hecha' : 'pendiente'"` escoge una sola clase en cada estado.
+
+</details>
+
+---
+
+### Ejercicio 10. Localiza una directiva ausente
+
+El componente standalone no reconoce `ngClass` aunque el nombre esté bien escrito. Repara sus importaciones.
+
+<details><summary>Mostrar solución</summary>
+
+Importa `NgClass` desde `@angular/common` y añádelo a `imports` del componente. Vuelve a probar una clase condicional.
+
+</details>

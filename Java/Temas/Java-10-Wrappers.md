@@ -403,3 +403,9 @@ public class Main {
 ---
 
 En el próximo tema profundizaremos en **sobrecarga de métodos**, y verás cómo Java permite métodos con el mismo nombre pero diferentes parámetros.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-10-Wrappers.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-10-Wrappers)

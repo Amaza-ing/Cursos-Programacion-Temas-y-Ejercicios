@@ -195,3 +195,9 @@ Se resolverá más adelante con **Context**.
 ---
 
 En el siguiente tema aprenderás a usar **Context** para compartir estado sin pasar props manualmente.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-21.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-21-Gestion-de-Estado)

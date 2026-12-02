@@ -251,3 +251,9 @@ Ventajas:
 ---
 
 En el próximo tema veremos **componentes en una línea** y cómo escribir componentes pequeños y reutilizables de forma limpia.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-04.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-04-Estilos)

@@ -250,3 +250,51 @@ Explica cada cambio de forma breve.
 Este prompt file sería útil porque convierte una petición habitual en una plantilla reutilizable. Así se evita escribir la misma instrucción cada vez que se quiere revisar una función.
 
 </details>
+
+---
+
+## Ejercicio 7. Limita una instrucción al repositorio
+
+Un proyecto usa nombres de pruebas en español y otro en inglés. Redacta la instrucción del primero y decide dónde guardarla.
+
+<details><summary>Mostrar solución</summary>
+
+En `.github/copilot-instructions.md` del primer proyecto escribe «Nombra los casos de prueba en español y describe el comportamiento observado». No necesitas cambiar preferencias de todos los proyectos.
+
+</details>
+
+---
+
+## Ejercicio 8. Convierte una preferencia en una regla comprobable
+
+La instrucción «haz código bonito» produce propuestas difíciles de revisar. Sustitúyela por algo que puedas comprobar en un diff.
+
+<details><summary>Mostrar solución</summary>
+
+«En las funciones exportadas, conserva el nombre y la firma de los parámetros salvo que la tarea pida cambiar la API». Compara la declaración anterior con la propuesta.
+
+</details>
+
+---
+
+## Ejercicio 9. Contrasta un plan con el alcance
+
+Se pide cambiar una etiqueta y el plan incluye migrar la base de datos. Redacta una corrección para el agente.
+
+<details><summary>Mostrar solución</summary>
+
+«Localiza la cadena y las pruebas que comprueban su texto. Limita la modificación a esos archivos y muestra el diff». La migración no interviene en ese resultado.
+
+</details>
+
+---
+
+## Ejercicio 10. Reutiliza una petición parametrizada
+
+Dos componentes distintos necesitan una revisión de accesibilidad del teclado. Diseña una plantilla reutilizable.
+
+<details><summary>Mostrar solución</summary>
+
+«Revisa el componente [ruta]. Identifica sus controles, describe el orden de tabulación previsto y propone una prueba con teclado para la acción principal». Sustituye la ruta en cada uso.
+
+</details>

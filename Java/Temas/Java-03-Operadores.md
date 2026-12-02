@@ -620,3 +620,9 @@ double average = (double) a / b; // 3.5
 ---
 
 En el próximo tema aprenderás **conversión de tipos**, donde verás cómo pasar de `int` a `double`, de `String` a número, y por qué algunas operaciones dan resultados inesperados si no conviertes correctamente.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-03-Operadores.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-03-Operadores)

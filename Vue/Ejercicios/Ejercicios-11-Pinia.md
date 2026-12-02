@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 11: Gestión de Estado Global con Pinia**
 
-A continuación, encontrarás 6 ejercicios prácticos sobre la gestión de estado global con Pinia.
+A continuación, encontrarás 10 ejercicios prácticos sobre la gestión de estado global con Pinia.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -191,5 +191,53 @@ export const useUserStore = defineStore("user", {
   },
 });
 ```
+
+</details>
+
+---
+
+## Ejercicio 7. Conserva la reactividad al extraer
+
+Un store ofrece `total` y `sumar`. Extrae `total` para mostrarlo y comprobar sus cambios después de sumar.
+
+<details><summary>Mostrar solución</summary>
+
+`const store = useRegistro(); const { total } = storeToRefs(store);` mantiene reactivo el dato. Llama a `store.sumar()`.
+
+</details>
+
+---
+
+## Ejercicio 8. Reinicia una tienda de opciones
+
+Un option store define `state: () => ({ sala: 'Norte' })`. Tras cambiar a «Sur», vuelve al estado inicial.
+
+<details><summary>Mostrar solución</summary>
+
+`store.$reset()` crea de nuevo el estado inicial del option store. La vista vuelve a mostrar «Norte».
+
+</details>
+
+---
+
+## Ejercicio 9. Actualiza dos campos juntos
+
+Un almacén contiene `sala` y `planta`. Pásalos a «Mar» y 2 con una sola operación.
+
+<details><summary>Mostrar solución</summary>
+
+`store.$patch({ sala: 'Mar', planta: 2 })` aplica ambos cambios.
+
+</details>
+
+---
+
+## Ejercicio 10. Distingue estado de sesión y persistencia
+
+Configura un store sin plugin, cambia una preferencia y recarga. Explica qué resultado puedes esperar.
+
+<details><summary>Mostrar solución</summary>
+
+Pinia mantiene el estado en memoria durante esa ejecución. Al recargar se crea de nuevo desde `state`. Para recuperarlo después necesitas guardar y rehidratar el valor.
 
 </details>

@@ -125,3 +125,9 @@ DELIMITER ;
 ---
 
 En el próximo tema veremos **cómo crear iteraciones usando `while`**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-18-if.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-18-If)

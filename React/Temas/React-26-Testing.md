@@ -86,12 +86,14 @@ Qué instala cada cosa:
 Abre `vite.config.js` y añade el bloque `test`:
 
 ```js
-import { defineConfig } from "vite";
+import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
   test: {
+    globals: true,
+    restoreMocks: true,
     environment: "jsdom",
     setupFiles: "./src/test/setup.js",
   },
@@ -100,7 +102,9 @@ export default defineConfig({
 
 Esto significa:
 
-- `environment: "jsdom"` → React necesita DOM.
+- `globals` habilita `test` y `expect` en los archivos de pruebas. También permite a Testing Library limpiar el DOM después de cada prueba.
+- `restoreMocks` restaura las funciones observadas con `vi.spyOn` antes de cada prueba.
+- `environment: "jsdom"` proporciona el DOM que usan los componentes.
 - `setupFiles` → archivo que se ejecuta antes de los tests (ideal para configurar jest-dom).
 
 ---
@@ -116,7 +120,7 @@ src/test/setup.js
 Y dentro añade:
 
 ```js
-import "@testing-library/jest-dom";
+import "@testing-library/jest-dom/vitest";
 ```
 
 Así ya podrás usar matchers como:
@@ -145,7 +149,7 @@ Qué hace cada uno:
 
 - `npm run test` → modo watch.
 - `npm run test:run` → ejecuta todos los tests una vez.
-- `npm run test:ui` → interfaz visual (si quieres usarla).
+- `npm run test:ui` abre la interfaz visual. Si vas a usarla, instala primero su paquete con `npm install -D @vitest/ui`.
 
 ---
 
@@ -387,7 +391,7 @@ import { vi } from "vitest";
 import UsersLoader from "./UsersLoader";
 
 test("loads users and renders the count", async () => {
-  vi.spyOn(global, "fetch").mockResolvedValue({
+  vi.spyOn(globalThis, "fetch").mockResolvedValue({
     json: async () => [{ id: 1 }, { id: 2 }],
   });
 
@@ -395,7 +399,6 @@ test("loads users and renders the count", async () => {
 
   expect(await screen.findByText("Users: 2")).toBeInTheDocument();
 
-  global.fetch.mockRestore();
 });
 ```
 
@@ -403,7 +406,7 @@ Notas importantes:
 
 - `mockResolvedValue` hace que `fetch` devuelva una promesa resuelta.
 - `findByText` espera a que el texto exista.
-- `mockRestore()` limpia el mock.
+- La opción `restoreMocks` evita que la respuesta simulada llegue a otra prueba.
 
 ---
 
@@ -638,3 +641,9 @@ test("renders users", () => {
 ---
 
 En el siguiente tema verás **Cómo crear una web completa desde 0** (Una aplicación de notas).
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-26.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/React/Temas/React-26-Testing)

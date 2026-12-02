@@ -99,3 +99,9 @@ import MyComponent from "./components/MyComponent.vue";
 ---
 
 En el próximo tema, exploraremos **Variables reactivas, Eventos y Binding en Vue.js**, para aprender a gestionar la interacción del usuario.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-02-Componentes.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Vue/Temas/Vue-02-Componentes)

@@ -102,3 +102,9 @@ Dependiendo de la necesidad, podemos usar distintos formatos de imagen en la web
 ---
 
 En el próximo tema, exploraremos **las tablas en HTML**, su estructura y cómo utilizarlas para organizar información en la web.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-08-Imagenes.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/HTML/Temas/HTML-08-Imagenes)

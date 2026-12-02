@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 1: Empezar con React**
 
-A continuación, encontrarás **5 ejercicios prácticos** sobre los contenidos del Tema 1.
+A continuación, encontrarás **10 ejercicios prácticos** sobre los contenidos del Tema 1.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -120,5 +120,65 @@ function App() {
 
 export default App;
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Prueba una compilación local
+
+Con la aplicación de Vite en marcha ya ves la portada. Genera ahora una versión para distribuir y localiza su entrada.
+
+<details><summary>Mostrar solución</summary>
+
+Ejecuta `npm run build` desde la raíz. La configuración inicial de Vite escribe `dist/index.html` y los archivos que carga.
+
+</details>
+
+---
+
+## Ejercicio 7. Compara dos puertos
+
+Arranca el proyecto en el puerto 4301 y averigua qué dirección debes abrir.
+
+<details><summary>Mostrar solución</summary>
+
+Usa `npm run dev -- --port 4301` y abre la URL indicada por la terminal. Si ese puerto está ocupado, consulta el que asigne Vite.
+
+</details>
+
+---
+
+## Ejercicio 8. Distingue el texto literal
+
+En `App.jsx`, muestra el valor de `const sala = "Norte"` y, debajo, la palabra literal «sala».
+
+<details><summary>Mostrar solución</summary>
+
+Devuelve `<><p>{sala}</p><p>sala</p></>`. El primer párrafo dice «Norte» y el segundo «sala».
+
+</details>
+
+---
+
+## Ejercicio 9. Encuentra el nodo raíz
+
+Cambia el id del contenedor de `index.html` a `agenda` y adapta el punto de entrada para volver a ver la aplicación.
+
+<details><summary>Mostrar solución</summary>
+
+En `main.jsx` recupera `document.getElementById('agenda')` para `createRoot`. Los dos nombres deben coincidir.
+
+</details>
+
+---
+
+## Ejercicio 10. Muestra una operación
+
+En una etiqueta JSX muestra el doble de 14 sin guardar 28 como texto fijo.
+
+<details><summary>Mostrar solución</summary>
+
+`const plazas = 14;` y `<p>{plazas * 2} plazas</p>` producen «28 plazas».
 
 </details>

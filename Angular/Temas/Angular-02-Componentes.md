@@ -51,23 +51,18 @@ Para usar un componente en otro lugar de la aplicación, agrégalo en la plantil
 Y asegúrate de que se ha importado en el .ts del componente padre:
 
 ```ts
+import { Component } from "@angular/core";
 import { MenuComponent } from "./components/menu/menu.component";
 
 @Component({
-  ...
+  selector: "app-root",
   imports: [MenuComponent],
-  ...
+  templateUrl: "./app.component.html",
 })
+export class AppComponent {}
 ```
 
-El selector del componente está definido en el archivo `menu.component.ts`
-
-```ts
-@Component({
-  selector: 'app-menu',
-  ...
-})
-```
+El selector está en el decorador de `MenuComponent`. En este caso, `selector: "app-menu"` permite usar la etiqueta `<app-menu>` en la plantilla del padre.
 
 ---
 
@@ -160,3 +155,9 @@ Aquí, el valor de `src` en la imagen se obtiene desde la variable `image` del c
 ---
 
 En el siguiente tema veremos cómo trabajar con eventos y con data binding bidireccional usando `ngModel`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-01-y-02.md#tema-02)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Angular/Temas/Angular-02-Componentes)

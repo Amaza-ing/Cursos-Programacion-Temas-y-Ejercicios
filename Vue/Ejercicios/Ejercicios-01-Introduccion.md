@@ -1,6 +1,6 @@
 # **Ejercicios - Tema 1: Introducción a Vue.js y Configuración del Entorno**
 
-A continuación, encontrarás 5 ejercicios prácticos sobre los aspectos básicos de Vue.
+A continuación, encontrarás 10 ejercicios prácticos sobre los aspectos básicos de Vue.
 
 Intenta resolverlos antes de consultar la solución.
 
@@ -117,5 +117,65 @@ import HelloWorld from "./components/HelloWorld.vue";
   <HelloWorld />
 </template>
 ```
+
+</details>
+
+---
+
+## Ejercicio 6. Cambia el título de la pestaña
+
+Haz que el proyecto de Vite muestre «Cuaderno de sala» como título de la pestaña sin editar un componente.
+
+<details><summary>Mostrar solución</summary>
+
+Cambia `<title>` en el `index.html` de la raíz y recarga. El texto de `App.vue` puede seguir igual.
+
+</details>
+
+---
+
+## Ejercicio 7. Identifica la versión instalada
+
+Comprueba qué versión de Vue está usando el proyecto local desde su propia carpeta.
+
+<details><summary>Mostrar solución</summary>
+
+`npm ls vue --depth=0` muestra el paquete que ha resuelto la instalación. Compáralo con el rango de `package.json`.
+
+</details>
+
+---
+
+## Ejercicio 8. Abre otro puerto
+
+Arranca el proyecto en el puerto 4400 y comprueba la dirección que indica la terminal.
+
+<details><summary>Mostrar solución</summary>
+
+Ejecuta `npm run dev -- --port 4400`. Si el puerto está disponible, abre `http://localhost:4400`.
+
+</details>
+
+---
+
+## Ejercicio 9. Genera una distribución
+
+Crea los archivos de producción y averigua dónde ha quedado el HTML que carga la aplicación.
+
+<details><summary>Mostrar solución</summary>
+
+Con la configuración habitual de Vite, `npm run build` genera `dist/index.html` y los recursos de la aplicación.
+
+</details>
+
+---
+
+## Ejercicio 10. Sigue el punto de montaje
+
+El HTML contiene `<div id="agenda"></div>`. Ajusta la entrada para montar `App` en ese elemento.
+
+<details><summary>Mostrar solución</summary>
+
+En `main.js` usa `createApp(App).mount('#agenda')` tras importar `createApp` de Vue y el componente raíz.
 
 </details>

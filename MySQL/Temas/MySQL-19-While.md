@@ -32,7 +32,7 @@ END WHILE [etiqueta];
 
 ## **3. Ejemplo básico**
 
-Contar de 1 a 5 e insertar los valores en una tabla `numbers`.
+Vamos a contar de 1 a 5 e insertar cada número. En una base de práctica crea primero la tabla con `CREATE TABLE numbers (value INT);`. Si ya la creaste para otra práctica, puedes reutilizarla.
 
 ```sql
 DELIMITER $$
@@ -52,25 +52,30 @@ DELIMITER ;
 
 ## **4. WHILE con condición dependiente de datos**
 
-Podemos usar `WHILE` para procesar registros mientras haya datos que cumplan ciertas condiciones.
+En la misma base, prepara una cola de pedidos de prueba. El procedimiento actualizará un solo pedido por vuelta, en orden de id, hasta que el último `UPDATE` ya no encuentre pendientes.
+
+```sql
+CREATE TABLE cola_pedidos (id INT PRIMARY KEY, estado VARCHAR(20));
+INSERT INTO cola_pedidos VALUES (1,'PENDING'), (2,'PENDING');
+```
 
 ```sql
 DELIMITER $$
 CREATE PROCEDURE procesar_pedidos()
 BEGIN
-  DECLARE v_pedidos INT;
-  SET v_pedidos = (SELECT COUNT(*) FROM orders WHERE status = 'PENDING');
-
-  WHILE v_pedidos > 0 DO
-    UPDATE orders SET status = 'PROCESSED'
-    WHERE id = (SELECT id FROM orders WHERE status = 'PENDING' LIMIT 1);
-    SET v_pedidos = v_pedidos - 1;
+  DECLARE afectados INT DEFAULT 1;
+  WHILE afectados > 0 DO
+    UPDATE cola_pedidos SET estado = 'PROCESSED'
+    WHERE estado = 'PENDING' ORDER BY id LIMIT 1;
+    SET afectados = ROW_COUNT();
   END WHILE;
 END $$
 DELIMITER ;
 ```
 
 ---
+
+Comprueba el resultado con `CALL procesar_pedidos();` y `SELECT id, estado FROM cola_pedidos ORDER BY id;`. Ambas filas deben figurar como `PROCESSED`.
 
 ## **5. WHILE con etiqueta y LEAVE**
 
@@ -126,3 +131,9 @@ DELIMITER ;
 ---
 
 En el próximo tema aprenderemos a **usar bucles REPEAT y LOOP para iteraciones más flexibles en MySQL**.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-19-while.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/MySQL/Temas/MySQL-19-While)

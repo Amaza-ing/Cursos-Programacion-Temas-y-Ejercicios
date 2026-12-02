@@ -759,3 +759,9 @@ Un `enum` representa un conjunto fijo. No puedes añadir nuevos valores en tiemp
 ---
 
 En el siguiente tema seguiremos avanzando trabajando otras colecciones de datos como los `HashMaps`.
+
+---
+
+[Resolver los ejercicios](../Ejercicios/Ejercicios-24-Enums.md)
+
+[<img src="https://raw.githubusercontent.com/Amaza-ing/images/master/AMazaing/logo_AMazaing_Code.png" width="48" height="48" align="middle" alt=""> Leer en **AMazaing Academy**](https://www.amazaing.com/academy/Java/Temas/Java-24-Enums)
